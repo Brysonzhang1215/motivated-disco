@@ -1,0 +1,970 @@
+{
+  "training_moves": 9000000,
+  "discovery": {
+    "disco103_further": {
+      "physical_steps": 5913870,
+      "meta_updates": 1024,
+      "inner_updates": 10240,
+      "lifetimes": 128,
+      "devices": [
+        "NVIDIA H100 80GB HBM3"
+      ],
+      "support_solves": 2341,
+      "query_solves": 420
+    },
+    "hybrid10": {
+      "physical_steps": 5913870,
+      "meta_updates": 1024,
+      "inner_updates": 10240,
+      "lifetimes": 128,
+      "devices": [
+        "cuda:0"
+      ]
+    }
+  },
+  "final": {
+    "disco103": {
+      "fixed": {
+        "solves": 3069,
+        "episodes": 3072,
+        "percent": 99.90234375,
+        "mean_external_return": 9.990234375
+      },
+      "heldout": {
+        "solves": 35,
+        "episodes": 3072,
+        "percent": 1.1393229166666667,
+        "mean_external_return": 0.11393229166666667
+      }
+    },
+    "disco103_further": {
+      "fixed": {
+        "solves": 3072,
+        "episodes": 3072,
+        "percent": 100.0,
+        "mean_external_return": 10.0
+      },
+      "heldout": {
+        "solves": 61,
+        "episodes": 3072,
+        "percent": 1.9856770833333333,
+        "mean_external_return": 0.19856770833333334
+      }
+    },
+    "hybrid10": {
+      "fixed": {
+        "solves": 2789,
+        "episodes": 3072,
+        "percent": 90.78776041666667,
+        "mean_external_return": 9.078776041666666
+      },
+      "heldout": {
+        "solves": 80,
+        "episodes": 3072,
+        "percent": 2.6041666666666665,
+        "mean_external_return": 0.2604166666666667
+      }
+    },
+    "initial": {
+      "fixed": {
+        "solves": 168,
+        "episodes": 3072,
+        "percent": 5.46875,
+        "mean_external_return": 0.546875
+      },
+      "heldout": {
+        "solves": 87,
+        "episodes": 3072,
+        "percent": 2.83203125,
+        "mean_external_return": 0.283203125
+      }
+    }
+  },
+  "online_training": {
+    "disco103": {
+      "solves": 336807,
+      "episodes": 345230,
+      "percent": 97.56017727312226,
+      "mean_external_return": 9.756017727312226
+    },
+    "disco103_further": {
+      "solves": 262476,
+      "episodes": 271330,
+      "percent": 96.7368149485866,
+      "mean_external_return": 9.67368149485866
+    },
+    "hybrid10": {
+      "solves": 11389,
+      "episodes": 35184,
+      "percent": 32.36982719417917,
+      "mean_external_return": 3.236982719417917
+    }
+  },
+  "percentage_point_differences": {
+    "disco103_further_minus_disco103": {
+      "fixed": 0.09765625,
+      "heldout": 0.8463541666666665
+    },
+    "hybrid10_minus_disco103": {
+      "fixed": -9.114583333333329,
+      "heldout": 1.4648437499999998
+    },
+    "disco103_further_minus_hybrid10": {
+      "fixed": 9.212239583333329,
+      "heldout": -0.6184895833333333
+    }
+  },
+  "paired_seed_evaluations": {
+    "0": {
+      "initial": {
+        "fixed": {
+          "solves": 56,
+          "episodes": 1024,
+          "mean_external_return": 0.546875,
+          "solves_by_bank": [
+            9,
+            9,
+            7,
+            9,
+            4,
+            7,
+            4,
+            7
+          ]
+        },
+        "heldout": {
+          "solves": 30,
+          "episodes": 1024,
+          "mean_external_return": 0.29296875,
+          "solves_by_bank": [
+            3,
+            6,
+            5,
+            1,
+            3,
+            2,
+            6,
+            4
+          ]
+        }
+      },
+      "disco103": {
+        "fixed": {
+          "solves": 1021,
+          "episodes": 1024,
+          "mean_external_return": 9.970703125,
+          "solves_by_bank": [
+            128,
+            128,
+            127,
+            128,
+            128,
+            128,
+            126,
+            128
+          ]
+        },
+        "heldout": {
+          "solves": 12,
+          "episodes": 1024,
+          "mean_external_return": 0.1171875,
+          "solves_by_bank": [
+            2,
+            2,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2
+          ]
+        }
+      },
+      "disco103_further": {
+        "fixed": {
+          "solves": 1024,
+          "episodes": 1024,
+          "mean_external_return": 10.0,
+          "solves_by_bank": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        "heldout": {
+          "solves": 21,
+          "episodes": 1024,
+          "mean_external_return": 0.205078125,
+          "solves_by_bank": [
+            2,
+            4,
+            4,
+            4,
+            2,
+            2,
+            0,
+            3
+          ]
+        }
+      },
+      "hybrid10": {
+        "fixed": {
+          "solves": 946,
+          "episodes": 1024,
+          "mean_external_return": 9.23828125,
+          "solves_by_bank": [
+            118,
+            119,
+            119,
+            120,
+            121,
+            115,
+            113,
+            121
+          ]
+        },
+        "heldout": {
+          "solves": 23,
+          "episodes": 1024,
+          "mean_external_return": 0.224609375,
+          "solves_by_bank": [
+            2,
+            6,
+            2,
+            4,
+            4,
+            2,
+            2,
+            1
+          ]
+        }
+      }
+    },
+    "1": {
+      "initial": {
+        "fixed": {
+          "solves": 45,
+          "episodes": 1024,
+          "mean_external_return": 0.439453125,
+          "solves_by_bank": [
+            7,
+            8,
+            2,
+            3,
+            6,
+            7,
+            8,
+            4
+          ]
+        },
+        "heldout": {
+          "solves": 29,
+          "episodes": 1024,
+          "mean_external_return": 0.283203125,
+          "solves_by_bank": [
+            3,
+            5,
+            2,
+            5,
+            4,
+            2,
+            6,
+            2
+          ]
+        }
+      },
+      "disco103": {
+        "fixed": {
+          "solves": 1024,
+          "episodes": 1024,
+          "mean_external_return": 10.0,
+          "solves_by_bank": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        "heldout": {
+          "solves": 16,
+          "episodes": 1024,
+          "mean_external_return": 0.15625,
+          "solves_by_bank": [
+            1,
+            3,
+            1,
+            6,
+            3,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      "disco103_further": {
+        "fixed": {
+          "solves": 1024,
+          "episodes": 1024,
+          "mean_external_return": 10.0,
+          "solves_by_bank": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        "heldout": {
+          "solves": 18,
+          "episodes": 1024,
+          "mean_external_return": 0.17578125,
+          "solves_by_bank": [
+            3,
+            2,
+            1,
+            1,
+            1,
+            3,
+            4,
+            3
+          ]
+        }
+      },
+      "hybrid10": {
+        "fixed": {
+          "solves": 910,
+          "episodes": 1024,
+          "mean_external_return": 8.88671875,
+          "solves_by_bank": [
+            117,
+            110,
+            109,
+            114,
+            108,
+            121,
+            120,
+            111
+          ]
+        },
+        "heldout": {
+          "solves": 29,
+          "episodes": 1024,
+          "mean_external_return": 0.283203125,
+          "solves_by_bank": [
+            4,
+            3,
+            3,
+            5,
+            4,
+            4,
+            3,
+            3
+          ]
+        }
+      }
+    },
+    "2": {
+      "initial": {
+        "fixed": {
+          "solves": 67,
+          "episodes": 1024,
+          "mean_external_return": 0.654296875,
+          "solves_by_bank": [
+            9,
+            7,
+            8,
+            10,
+            6,
+            6,
+            8,
+            13
+          ]
+        },
+        "heldout": {
+          "solves": 28,
+          "episodes": 1024,
+          "mean_external_return": 0.2734375,
+          "solves_by_bank": [
+            4,
+            5,
+            4,
+            3,
+            2,
+            1,
+            6,
+            3
+          ]
+        }
+      },
+      "disco103": {
+        "fixed": {
+          "solves": 1024,
+          "episodes": 1024,
+          "mean_external_return": 10.0,
+          "solves_by_bank": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        "heldout": {
+          "solves": 7,
+          "episodes": 1024,
+          "mean_external_return": 0.068359375,
+          "solves_by_bank": [
+            1,
+            0,
+            2,
+            0,
+            2,
+            0,
+            1,
+            1
+          ]
+        }
+      },
+      "disco103_further": {
+        "fixed": {
+          "solves": 1024,
+          "episodes": 1024,
+          "mean_external_return": 10.0,
+          "solves_by_bank": [
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128,
+            128
+          ]
+        },
+        "heldout": {
+          "solves": 22,
+          "episodes": 1024,
+          "mean_external_return": 0.21484375,
+          "solves_by_bank": [
+            1,
+            7,
+            1,
+            2,
+            3,
+            2,
+            3,
+            3
+          ]
+        }
+      },
+      "hybrid10": {
+        "fixed": {
+          "solves": 933,
+          "episodes": 1024,
+          "mean_external_return": 9.111328125,
+          "solves_by_bank": [
+            118,
+            115,
+            113,
+            119,
+            123,
+            119,
+            116,
+            110
+          ]
+        },
+        "heldout": {
+          "solves": 28,
+          "episodes": 1024,
+          "mean_external_return": 0.2734375,
+          "solves_by_bank": [
+            3,
+            7,
+            1,
+            1,
+            3,
+            1,
+            7,
+            5
+          ]
+        }
+      }
+    }
+  },
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "further_rule_change_l2": 3.374284029006958,
+  "discovery_sha256": {
+    "disco103_further": "29d2bd9f68eb1b8831b48d699c6305d70a97c73e9a7b7cbb84a0f874f196c6db",
+    "hybrid10": "06f657ac1de50253ceb662935ddd5de7622d3f428f98d82c2a419cb4a3e6acef"
+  },
+  "checkpoint_curve": {
+    "disco103": [
+      {
+        "threshold": 0,
+        "mean_actual_moves": 0.0,
+        "fixed": {
+          "solves": 28,
+          "episodes": 384,
+          "percent": 7.291666666666667,
+          "mean_external_return": 0.7291666666666666
+        },
+        "heldout": {
+          "solves": 9,
+          "episodes": 384,
+          "percent": 2.34375,
+          "mean_external_return": 0.234375
+        }
+      },
+      {
+        "threshold": 25000,
+        "mean_actual_moves": 25040.0,
+        "fixed": {
+          "solves": 28,
+          "episodes": 384,
+          "percent": 7.291666666666667,
+          "mean_external_return": 0.7291666666666666
+        },
+        "heldout": {
+          "solves": 6,
+          "episodes": 384,
+          "percent": 1.5625,
+          "mean_external_return": 0.15625
+        }
+      },
+      {
+        "threshold": 100000,
+        "mean_actual_moves": 100028.33333333333,
+        "fixed": {
+          "solves": 29,
+          "episodes": 384,
+          "percent": 7.552083333333333,
+          "mean_external_return": 0.7552083333333334
+        },
+        "heldout": {
+          "solves": 8,
+          "episodes": 384,
+          "percent": 2.0833333333333335,
+          "mean_external_return": 0.20833333333333334
+        }
+      },
+      {
+        "threshold": 250000,
+        "mean_actual_moves": 250017.33333333334,
+        "fixed": {
+          "solves": 141,
+          "episodes": 384,
+          "percent": 36.71875,
+          "mean_external_return": 3.671875
+        },
+        "heldout": {
+          "solves": 11,
+          "episodes": 384,
+          "percent": 2.8645833333333335,
+          "mean_external_return": 0.2864583333333333
+        }
+      },
+      {
+        "threshold": 500000,
+        "mean_actual_moves": 500022.3333333333,
+        "fixed": {
+          "solves": 382,
+          "episodes": 384,
+          "percent": 99.47916666666667,
+          "mean_external_return": 9.947916666666666
+        },
+        "heldout": {
+          "solves": 7,
+          "episodes": 384,
+          "percent": 1.8229166666666667,
+          "mean_external_return": 0.18229166666666666
+        }
+      },
+      {
+        "threshold": 750000,
+        "mean_actual_moves": 750024.6666666666,
+        "fixed": {
+          "solves": 381,
+          "episodes": 384,
+          "percent": 99.21875,
+          "mean_external_return": 9.921875
+        },
+        "heldout": {
+          "solves": 3,
+          "episodes": 384,
+          "percent": 0.78125,
+          "mean_external_return": 0.078125
+        }
+      },
+      {
+        "threshold": 1000000,
+        "mean_actual_moves": 1000000.0,
+        "fixed": {
+          "solves": 384,
+          "episodes": 384,
+          "percent": 100.0,
+          "mean_external_return": 10.0
+        },
+        "heldout": {
+          "solves": 5,
+          "episodes": 384,
+          "percent": 1.3020833333333333,
+          "mean_external_return": 0.13020833333333334
+        }
+      }
+    ],
+    "disco103_further": [
+      {
+        "threshold": 0,
+        "mean_actual_moves": 0.0,
+        "fixed": {
+          "solves": 28,
+          "episodes": 384,
+          "percent": 7.291666666666667,
+          "mean_external_return": 0.7291666666666666
+        },
+        "heldout": {
+          "solves": 9,
+          "episodes": 384,
+          "percent": 2.34375,
+          "mean_external_return": 0.234375
+        }
+      },
+      {
+        "threshold": 25000,
+        "mean_actual_moves": 25037.333333333332,
+        "fixed": {
+          "solves": 30,
+          "episodes": 384,
+          "percent": 7.8125,
+          "mean_external_return": 0.78125
+        },
+        "heldout": {
+          "solves": 7,
+          "episodes": 384,
+          "percent": 1.8229166666666667,
+          "mean_external_return": 0.18229166666666666
+        }
+      },
+      {
+        "threshold": 100000,
+        "mean_actual_moves": 100042.66666666667,
+        "fixed": {
+          "solves": 30,
+          "episodes": 384,
+          "percent": 7.8125,
+          "mean_external_return": 0.78125
+        },
+        "heldout": {
+          "solves": 7,
+          "episodes": 384,
+          "percent": 1.8229166666666667,
+          "mean_external_return": 0.18229166666666666
+        }
+      },
+      {
+        "threshold": 250000,
+        "mean_actual_moves": 250037.33333333334,
+        "fixed": {
+          "solves": 46,
+          "episodes": 384,
+          "percent": 11.979166666666666,
+          "mean_external_return": 1.1979166666666667
+        },
+        "heldout": {
+          "solves": 8,
+          "episodes": 384,
+          "percent": 2.0833333333333335,
+          "mean_external_return": 0.20833333333333334
+        }
+      },
+      {
+        "threshold": 500000,
+        "mean_actual_moves": 500011.3333333333,
+        "fixed": {
+          "solves": 384,
+          "episodes": 384,
+          "percent": 100.0,
+          "mean_external_return": 10.0
+        },
+        "heldout": {
+          "solves": 7,
+          "episodes": 384,
+          "percent": 1.8229166666666667,
+          "mean_external_return": 0.18229166666666666
+        }
+      },
+      {
+        "threshold": 750000,
+        "mean_actual_moves": 750027.3333333334,
+        "fixed": {
+          "solves": 384,
+          "episodes": 384,
+          "percent": 100.0,
+          "mean_external_return": 10.0
+        },
+        "heldout": {
+          "solves": 5,
+          "episodes": 384,
+          "percent": 1.3020833333333333,
+          "mean_external_return": 0.13020833333333334
+        }
+      },
+      {
+        "threshold": 1000000,
+        "mean_actual_moves": 1000000.0,
+        "fixed": {
+          "solves": 384,
+          "episodes": 384,
+          "percent": 100.0,
+          "mean_external_return": 10.0
+        },
+        "heldout": {
+          "solves": 7,
+          "episodes": 384,
+          "percent": 1.8229166666666667,
+          "mean_external_return": 0.18229166666666666
+        }
+      }
+    ],
+    "hybrid10": [
+      {
+        "threshold": 0,
+        "mean_actual_moves": 0.0,
+        "fixed": {
+          "solves": 28,
+          "episodes": 384,
+          "percent": 7.291666666666667,
+          "mean_external_return": 0.7291666666666666
+        },
+        "heldout": {
+          "solves": 9,
+          "episodes": 384,
+          "percent": 2.34375,
+          "mean_external_return": 0.234375
+        }
+      },
+      {
+        "threshold": 25000,
+        "mean_actual_moves": 25037.666666666668,
+        "fixed": {
+          "solves": 31,
+          "episodes": 384,
+          "percent": 8.072916666666666,
+          "mean_external_return": 0.8072916666666666
+        },
+        "heldout": {
+          "solves": 8,
+          "episodes": 384,
+          "percent": 2.0833333333333335,
+          "mean_external_return": 0.20833333333333334
+        }
+      },
+      {
+        "threshold": 100000,
+        "mean_actual_moves": 100039.33333333333,
+        "fixed": {
+          "solves": 29,
+          "episodes": 384,
+          "percent": 7.552083333333333,
+          "mean_external_return": 0.7552083333333334
+        },
+        "heldout": {
+          "solves": 8,
+          "episodes": 384,
+          "percent": 2.0833333333333335,
+          "mean_external_return": 0.20833333333333334
+        }
+      },
+      {
+        "threshold": 250000,
+        "mean_actual_moves": 250044.33333333334,
+        "fixed": {
+          "solves": 31,
+          "episodes": 384,
+          "percent": 8.072916666666666,
+          "mean_external_return": 0.8072916666666666
+        },
+        "heldout": {
+          "solves": 8,
+          "episodes": 384,
+          "percent": 2.0833333333333335,
+          "mean_external_return": 0.20833333333333334
+        }
+      },
+      {
+        "threshold": 500000,
+        "mean_actual_moves": 500024.3333333333,
+        "fixed": {
+          "solves": 24,
+          "episodes": 384,
+          "percent": 6.25,
+          "mean_external_return": 0.625
+        },
+        "heldout": {
+          "solves": 8,
+          "episodes": 384,
+          "percent": 2.0833333333333335,
+          "mean_external_return": 0.20833333333333334
+        }
+      },
+      {
+        "threshold": 750000,
+        "mean_actual_moves": 750026.6666666666,
+        "fixed": {
+          "solves": 54,
+          "episodes": 384,
+          "percent": 14.0625,
+          "mean_external_return": 1.40625
+        },
+        "heldout": {
+          "solves": 9,
+          "episodes": 384,
+          "percent": 2.34375,
+          "mean_external_return": 0.234375
+        }
+      },
+      {
+        "threshold": 1000000,
+        "mean_actual_moves": 1000000.0,
+        "fixed": {
+          "solves": 348,
+          "episodes": 384,
+          "percent": 90.625,
+          "mean_external_return": 9.0625
+        },
+        "heldout": {
+          "solves": 8,
+          "episodes": 384,
+          "percent": 2.0833333333333335,
+          "mean_external_return": 0.20833333333333334
+        }
+      }
+    ]
+  },
+  "independent_bank_seed_base": 1711900,
+  "runs": {
+    "disco103_seed0": {
+      "physical_steps": 1000000,
+      "collections": 19481,
+      "updates": 19450,
+      "training_solves": 87341,
+      "training_episodes": 90986,
+      "tail_moves": 46,
+      "last_learning_collection_steps": 999954,
+      "policy_sha256": "9bdd4d2611caedf00814c5ef11c2e022920ff639e200d1b8cdc9c263ed461392",
+      "parameter_change_l2": 103.05980682373047,
+      "seconds": 431.21935179200955
+    },
+    "disco103_further_seed0": {
+      "physical_steps": 1000000,
+      "collections": 19142,
+      "updates": 19111,
+      "training_solves": 68678,
+      "training_episodes": 71974,
+      "tail_moves": 20,
+      "last_learning_collection_steps": 999980,
+      "policy_sha256": "3059c0b245ead9efc664d7d8c69d51764bb4c34068c4e7f5a1447889893b922e",
+      "parameter_change_l2": 88.14559173583984,
+      "seconds": 391.020876621129
+    },
+    "hybrid10_seed0": {
+      "physical_steps": 1000000,
+      "collections": 18113,
+      "updates": 18082,
+      "training_solves": 6602,
+      "training_episodes": 14346,
+      "tail_moves": 17,
+      "last_learning_collection_steps": 999983,
+      "policy_sha256": "ba835756afba22b398e463ec95e113aa949181d0b065ccf7c899882ac9a13e6c",
+      "parameter_change_l2": 89.52214813232422,
+      "seconds": 382.99124007695355
+    },
+    "disco103_seed1": {
+      "physical_steps": 1000000,
+      "collections": 19880,
+      "updates": 19849,
+      "training_solves": 110733,
+      "training_episodes": 113335,
+      "tail_moves": 45,
+      "last_learning_collection_steps": 999955,
+      "policy_sha256": "5056ab80aaa9ee6fa63ae18f87a27036895e319e13647905a46af2ab57bc29c4",
+      "parameter_change_l2": 107.91207885742188,
+      "seconds": 387.98795606498607
+    },
+    "disco103_further_seed1": {
+      "physical_steps": 1000000,
+      "collections": 19635,
+      "updates": 19604,
+      "training_solves": 96594,
+      "training_episodes": 99585,
+      "tail_moves": 21,
+      "last_learning_collection_steps": 999979,
+      "policy_sha256": "ba15ca22a619c134e04975e58746f52912964e1bfeb0311e4698b44b0859fb1d",
+      "parameter_change_l2": 97.77804565429688,
+      "seconds": 403.7186983060092
+    },
+    "hybrid10_seed1": {
+      "physical_steps": 1000000,
+      "collections": 18045,
+      "updates": 18014,
+      "training_solves": 2552,
+      "training_episodes": 10558,
+      "tail_moves": 38,
+      "last_learning_collection_steps": 999962,
+      "policy_sha256": "97e4a0bd428b5da88b8852af67acc07fce628f24af03f4e4cc7c22dbf1290384",
+      "parameter_change_l2": 88.02816772460938,
+      "seconds": 368.8362998960074
+    },
+    "disco103_seed2": {
+      "physical_steps": 1000000,
+      "collections": 20373,
+      "updates": 20342,
+      "training_solves": 138733,
+      "training_episodes": 140909,
+      "tail_moves": 17,
+      "last_learning_collection_steps": 999983,
+      "policy_sha256": "b23c7a9465a8735d9fab5fbd5397653e6f1d7937bf7e2e639c7a1e5f0920ebf1",
+      "parameter_change_l2": 132.51193237304688,
+      "seconds": 420.700433364138
+    },
+    "disco103_further_seed2": {
+      "physical_steps": 1000000,
+      "collections": 19638,
+      "updates": 19607,
+      "training_solves": 97204,
+      "training_episodes": 99771,
+      "tail_moves": 36,
+      "last_learning_collection_steps": 999964,
+      "policy_sha256": "15e4626b8cd083b854f936e2732cfbded3628b857d68db08f881cac0a9ed80ed",
+      "parameter_change_l2": 103.40015411376953,
+      "seconds": 337.91358212498017
+    },
+    "hybrid10_seed2": {
+      "physical_steps": 1000000,
+      "collections": 18040,
+      "updates": 18009,
+      "training_solves": 2235,
+      "training_episodes": 10280,
+      "tail_moves": 40,
+      "last_learning_collection_steps": 999960,
+      "policy_sha256": "99d1e5ce4d7dc1b041949e2a86d9067bd6199d0abb4af559862e4ce118633c64",
+      "parameter_change_l2": 92.49210357666016,
+      "seconds": 322.96786812110804
+    }
+  }
+}

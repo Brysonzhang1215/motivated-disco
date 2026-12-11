@@ -1,0 +1,56 @@
+{
+  "early": {
+    "episodes": 3889,
+    "successes": 244,
+    "steps": 150112,
+    "updates": 2657,
+    "early_deadlocks": 3329,
+    "timeouts": 316,
+    "replay_success_exposures": 7082,
+    "success_target_logp_delta": -0.0017547797853087975,
+    "success_logp_delta": -0.00039643060506296525,
+    "entropy": 1.3754112829065521,
+    "pi_hat_entropy": 1.375190326043166,
+    "policy_kl": 0.00016738873478426978,
+    "pi_loss": 0.0013593028360890588,
+    "y_loss": 0.17633348836440496,
+    "z_loss": 0.14062671649427844,
+    "global_gradient_norm": 0.3259872903652688,
+    "actual_parameter_delta_norm": 0.03880176713566079
+  },
+  "control": {
+    "episodes": 1300,
+    "successes": 76,
+    "steps": 150068,
+    "updates": 2610,
+    "replay_success_exposures": 2231,
+    "success_target_logp_delta": 0.023462836089397265,
+    "success_logp_delta": -0.000530467092020241,
+    "entropy": 1.3644085877585685,
+    "pi_hat_entropy": 1.3645903780999311,
+    "policy_kl": 0.0003028752521905037,
+    "pi_loss": 0.003044195707275931,
+    "y_loss": 0.15844963420667754,
+    "z_loss": 0.12254869968798082,
+    "global_gradient_norm": 0.34331745527670415,
+    "actual_parameter_delta_norm": 0.033621625865584814
+  },
+  "fixed_solves": {
+    "initial": 174,
+    "control": 159,
+    "early": 174,
+    "early870": 176
+  },
+  "held_out_solves": {
+    "initial": 37,
+    "control": 39,
+    "early": 40,
+    "early870": 41
+  },
+  "extend_to_200k": false,
+  "mean_fatal_push_probability": {
+    "initial": 0.29862492583914063,
+    "control": 0.2951471863879893,
+    "early": 0.29519803735672095
+  }
+}

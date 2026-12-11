@@ -1,0 +1,17 @@
+# Use the same verified CUDA stack as the DoorKey baseline.
+jax[cuda12-local]==0.6.2
+numpy==2.2.6
+dm-haiku==0.0.14
+optax==0.2.5
+chex==0.1.90
+rlax==0.1.7
+distrax==0.1.5
+tensorflow-probability==0.25.0
+dm-env==1.6
+ml_collections==1.1.0
+immutabledict==4.2.1
+minatar @ git+https://github.com/kenjyoung/MinAtar.git@4241f24685622cfb52f843cab9bbcf385a53484a
+matplotlib
+psutil
+pandas
+seaborn

@@ -1,0 +1,22 @@
+{
+  "game": "asterix",
+  "seed": 0,
+  "training_steps": 100000000,
+  "actor_streams": 2,
+  "rollout_length": 28,
+  "replay_batch": 64,
+  "replay_capacity": 1024,
+  "learning_rate": 0.0003,
+  "training_seed_start": 1000000,
+  "development_seed_start": 2000000,
+  "development_episodes": 32,
+  "final_seed_start": 3000000,
+  "final_episodes": 256,
+  "evaluation_batch": 32,
+  "evaluation_episode_cap": 10000,
+  "evaluation_every": 1000000,
+  "checkpoint_every": 250000,
+  "minatar_commit": "4241f24685622cfb52f843cab9bbcf385a53484a",
+  "sticky_action_probability": 0.1,
+  "difficulty_ramping": true
+}

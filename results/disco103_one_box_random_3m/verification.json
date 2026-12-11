@@ -1,0 +1,617 @@
+{
+  "config": {
+    "task": "randomized_one",
+    "methods": [
+      "disco103"
+    ],
+    "seeds": [
+      0,
+      1
+    ],
+    "agent_learning_rate": 0.0003,
+    "actor_streams": 2,
+    "rollout_length": 28,
+    "replay_batch": 64,
+    "replay_capacity": 1024,
+    "hidden_size": 32,
+    "evaluation_episodes": 128,
+    "training_steps": 3000000,
+    "training_evaluate_at": [
+      0,
+      25000,
+      100000,
+      250000,
+      500000,
+      1000000,
+      2000000,
+      3000000
+    ],
+    "train_levels": 256,
+    "validation_levels": 128,
+    "source_dataset_sha256": "6d55e9f8e12cc888a99a290f6490586cadefb87acee6a4e09072cb9391a6faf9",
+    "dataset_sha256": "e96f941a61033e01047fe4e6e94ed62fa263ce1ff75c7be968f432115ad33508"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "discovery_moves": 0,
+  "training_moves": 6000000,
+  "disco103_sha256": "dac840a15b81e8805326363458c33979626172618f620d9e6e170315388530aa",
+  "additional_training_moves": 4000000,
+  "continuation": {
+    "config": {
+      "task": "randomized_one",
+      "methods": [
+        "disco103"
+      ],
+      "seeds": [
+        0,
+        1
+      ],
+      "agent_learning_rate": 0.0003,
+      "actor_streams": 2,
+      "rollout_length": 28,
+      "replay_batch": 64,
+      "replay_capacity": 1024,
+      "hidden_size": 32,
+      "evaluation_episodes": 128,
+      "training_steps": 3000000,
+      "training_evaluate_at": [
+        0,
+        25000,
+        100000,
+        250000,
+        500000,
+        1000000,
+        2000000,
+        3000000
+      ],
+      "train_levels": 256,
+      "validation_levels": 128,
+      "source_dataset_sha256": "6d55e9f8e12cc888a99a290f6490586cadefb87acee6a4e09072cb9391a6faf9",
+      "dataset_sha256": "e96f941a61033e01047fe4e6e94ed62fa263ce1ff75c7be968f432115ad33508"
+    },
+    "device": "NVIDIA GeForce RTX 4090",
+    "parent_directory": "results/disco103_one_box_random_1m",
+    "starting_moves_per_seed": 1000000,
+    "target_moves_per_seed": 3000000,
+    "added_moves_per_seed": 2000000,
+    "checkpoints": [
+      {
+        "seed": 0,
+        "starting_moves": 1000000,
+        "added_moves": 2000000,
+        "parent_checkpoint_sha256": "716e7e1fc78a02b92b8c05becf2097bcd37264e28cf84c35982223116fe46a36",
+        "resumed_checkpoint_sha256": "a7c7ccc066740e4a2c7d43c35e6a3531f28c3e84c4823ea8c8545f41f1fafd1f",
+        "unchanged_training_payload_sha256": "2e0e626ef0cc1b25e42ebe76178811d9200739a8696e50e89493db847d98b1ae",
+        "parent_tail_moves": 18,
+        "parent_updates": 17993,
+        "parent_protocol": {
+          "arm": "disco103",
+          "seed": 0,
+          "target": 1000000,
+          "source_sha256": "dac840a15b81e8805326363458c33979626172618f620d9e6e170315388530aa",
+          "config": {
+            "task": "randomized_one",
+            "methods": [
+              "disco103"
+            ],
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "agent_learning_rate": 0.0003,
+            "actor_streams": 2,
+            "rollout_length": 28,
+            "replay_batch": 64,
+            "replay_capacity": 1024,
+            "hidden_size": 32,
+            "evaluation_episodes": 128,
+            "training_steps": 1000000,
+            "training_evaluate_at": [
+              0,
+              25000,
+              100000,
+              250000,
+              500000,
+              1000000
+            ],
+            "train_levels": 256,
+            "validation_levels": 128,
+            "source_dataset_sha256": "6d55e9f8e12cc888a99a290f6490586cadefb87acee6a4e09072cb9391a6faf9",
+            "dataset_sha256": "e96f941a61033e01047fe4e6e94ed62fa263ce1ff75c7be968f432115ad33508"
+          },
+          "device": "NVIDIA GeForce RTX 5090",
+          "jax": "0.6.2",
+          "runner_sha256": "d02fa0a9b558a26896b4ee441ff115337b17ef1d8aaa60e78400a5f55af0c8d5"
+        },
+        "parent_evaluation": {
+          "train": {
+            "solves": 358,
+            "episodes": 2048,
+            "mean_external_return": 1.748046875,
+            "solves_by_bank": [
+              47,
+              47,
+              36,
+              47,
+              48,
+              36,
+              54,
+              43
+            ]
+          },
+          "heldout": {
+            "solves": 203,
+            "episodes": 1024,
+            "mean_external_return": 1.982421875,
+            "solves_by_bank": [
+              17,
+              29,
+              28,
+              25,
+              25,
+              23,
+              25,
+              31
+            ]
+          }
+        }
+      },
+      {
+        "seed": 1,
+        "starting_moves": 1000000,
+        "added_moves": 2000000,
+        "parent_checkpoint_sha256": "2fd7f5a902201d05683ce63fa729be6b93ff5934216024cac3f6e29278163cb3",
+        "resumed_checkpoint_sha256": "bffab4df95c74b0c41e22a40fb0c489f6bba019b355b46b39c123d085fced0ac",
+        "unchanged_training_payload_sha256": "01b21afdb48839cdd56cfbea84ffe33d2e03fc56a0187d25aa0bd7b3e81ffc24",
+        "parent_tail_moves": 53,
+        "parent_updates": 17992,
+        "parent_protocol": {
+          "arm": "disco103",
+          "seed": 1,
+          "target": 1000000,
+          "source_sha256": "dac840a15b81e8805326363458c33979626172618f620d9e6e170315388530aa",
+          "config": {
+            "task": "randomized_one",
+            "methods": [
+              "disco103"
+            ],
+            "seeds": [
+              0,
+              1,
+              2
+            ],
+            "agent_learning_rate": 0.0003,
+            "actor_streams": 2,
+            "rollout_length": 28,
+            "replay_batch": 64,
+            "replay_capacity": 1024,
+            "hidden_size": 32,
+            "evaluation_episodes": 128,
+            "training_steps": 1000000,
+            "training_evaluate_at": [
+              0,
+              25000,
+              100000,
+              250000,
+              500000,
+              1000000
+            ],
+            "train_levels": 256,
+            "validation_levels": 128,
+            "source_dataset_sha256": "6d55e9f8e12cc888a99a290f6490586cadefb87acee6a4e09072cb9391a6faf9",
+            "dataset_sha256": "e96f941a61033e01047fe4e6e94ed62fa263ce1ff75c7be968f432115ad33508"
+          },
+          "device": "NVIDIA GeForce RTX 5090",
+          "jax": "0.6.2",
+          "runner_sha256": "d02fa0a9b558a26896b4ee441ff115337b17ef1d8aaa60e78400a5f55af0c8d5"
+        },
+        "parent_evaluation": {
+          "train": {
+            "solves": 327,
+            "episodes": 2048,
+            "mean_external_return": 1.5966796875,
+            "solves_by_bank": [
+              38,
+              40,
+              40,
+              52,
+              35,
+              43,
+              44,
+              35
+            ]
+          },
+          "heldout": {
+            "solves": 207,
+            "episodes": 1024,
+            "mean_external_return": 2.021484375,
+            "solves_by_bank": [
+              27,
+              22,
+              27,
+              30,
+              30,
+              18,
+              30,
+              23
+            ]
+          }
+        }
+      }
+    ],
+    "preserved": "Agent, optimizer, rule memory, replay, environment, actor, RNG, counters and history",
+    "parent_verification_sha256": "863d5a56bdfd51e1e593b1626c7be24760863514715d7012f7aa72faed5fd874"
+  },
+  "source_sha256": {
+    "diagnostics/env.py": "48c49fdb07e3efa83b4405101114a04da5a641143700ab194e0ac06b6414a0fc",
+    "disco_experiments/intrinsic_experiment.py": "6a8219b3aec9a623202b938de888b66c45ccc2d029a6a1327aacc3b62dcd68a3",
+    "disco_experiments/intrinsic_scale.py": "d02fa0a9b558a26896b4ee441ff115337b17ef1d8aaa60e78400a5f55af0c8d5",
+    "disco_experiments/one_box_data.py": "3d5206b11309075cb37c3c2bfa7872b2615259641f9bb3e123c2c9614ce0f83e",
+    "disco_experiments/one_box_report.py": "ceba23722a145b5563d76ad9ff34345da7ad27f5a623fbcb2f7e43d957a54b16",
+    "vendor/disco_rl/disco_rl/agent.py": "8125bd67b7479d2b28db02195ce91fa5616cf29610e89a7d48cff312fa0b9ed9",
+    "vendor/disco_rl/disco_rl/networks/nets.py": "a337aa38538a8006ac5fa8f5a76feaea1329b07e644f377e0270b8dbf76cace5",
+    "vendor/disco_rl/disco_rl/update_rules/disco.py": "b4161be1fe2977e57b13d49d4a25d914d0c9a6dabf544bbf3f10a14c3911ad47"
+  },
+  "final": {
+    "initial": {
+      "train": {
+        "solves": 645,
+        "episodes": 4096,
+        "percent": 15.7470703125
+      },
+      "heldout": {
+        "solves": 393,
+        "episodes": 2048,
+        "percent": 19.189453125
+      }
+    },
+    "previous": {
+      "train": {
+        "solves": 685,
+        "episodes": 4096,
+        "percent": 16.7236328125
+      },
+      "heldout": {
+        "solves": 410,
+        "episodes": 2048,
+        "percent": 20.01953125
+      }
+    },
+    "disco103": {
+      "train": {
+        "solves": 796,
+        "episodes": 4096,
+        "percent": 19.43359375
+      },
+      "heldout": {
+        "solves": 408,
+        "episodes": 2048,
+        "percent": 19.921875
+      }
+    }
+  },
+  "per_seed": {
+    "0": {
+      "initial": {
+        "train": {
+          "solves": 340,
+          "episodes": 2048,
+          "mean_external_return": 1.66015625,
+          "solves_by_bank": [
+            43,
+            41,
+            36,
+            46,
+            44,
+            38,
+            44,
+            48
+          ]
+        },
+        "heldout": {
+          "solves": 188,
+          "episodes": 1024,
+          "mean_external_return": 1.8359375,
+          "solves_by_bank": [
+            20,
+            25,
+            25,
+            22,
+            23,
+            20,
+            23,
+            30
+          ]
+        }
+      },
+      "disco103": {
+        "train": {
+          "solves": 396,
+          "episodes": 2048,
+          "mean_external_return": 1.93359375,
+          "solves_by_bank": [
+            50,
+            57,
+            48,
+            52,
+            45,
+            46,
+            53,
+            45
+          ]
+        },
+        "heldout": {
+          "solves": 203,
+          "episodes": 1024,
+          "mean_external_return": 1.982421875,
+          "solves_by_bank": [
+            23,
+            28,
+            22,
+            27,
+            21,
+            27,
+            24,
+            31
+          ]
+        }
+      },
+      "previous": {
+        "train": {
+          "solves": 358,
+          "episodes": 2048,
+          "mean_external_return": 1.748046875,
+          "solves_by_bank": [
+            47,
+            47,
+            36,
+            47,
+            48,
+            36,
+            54,
+            43
+          ]
+        },
+        "heldout": {
+          "solves": 203,
+          "episodes": 1024,
+          "mean_external_return": 1.982421875,
+          "solves_by_bank": [
+            17,
+            29,
+            28,
+            25,
+            25,
+            23,
+            25,
+            31
+          ]
+        }
+      }
+    },
+    "1": {
+      "initial": {
+        "train": {
+          "solves": 305,
+          "episodes": 2048,
+          "mean_external_return": 1.4892578125,
+          "solves_by_bank": [
+            36,
+            40,
+            34,
+            46,
+            39,
+            37,
+            36,
+            37
+          ]
+        },
+        "heldout": {
+          "solves": 205,
+          "episodes": 1024,
+          "mean_external_return": 2.001953125,
+          "solves_by_bank": [
+            22,
+            22,
+            31,
+            28,
+            30,
+            20,
+            29,
+            23
+          ]
+        }
+      },
+      "disco103": {
+        "train": {
+          "solves": 400,
+          "episodes": 2048,
+          "mean_external_return": 1.953125,
+          "solves_by_bank": [
+            48,
+            41,
+            53,
+            53,
+            55,
+            51,
+            51,
+            48
+          ]
+        },
+        "heldout": {
+          "solves": 205,
+          "episodes": 1024,
+          "mean_external_return": 2.001953125,
+          "solves_by_bank": [
+            22,
+            25,
+            25,
+            30,
+            30,
+            20,
+            30,
+            23
+          ]
+        }
+      },
+      "previous": {
+        "train": {
+          "solves": 327,
+          "episodes": 2048,
+          "mean_external_return": 1.5966796875,
+          "solves_by_bank": [
+            38,
+            40,
+            40,
+            52,
+            35,
+            43,
+            44,
+            35
+          ]
+        },
+        "heldout": {
+          "solves": 207,
+          "episodes": 1024,
+          "mean_external_return": 2.021484375,
+          "solves_by_bank": [
+            27,
+            22,
+            27,
+            30,
+            30,
+            18,
+            30,
+            23
+          ]
+        }
+      }
+    }
+  },
+  "checkpoint_curve": [
+    {
+      "threshold": 0,
+      "train": {
+        "solves": 75,
+        "episodes": 512,
+        "percent": 14.6484375
+      },
+      "heldout": {
+        "solves": 58,
+        "episodes": 256,
+        "percent": 22.65625
+      }
+    },
+    {
+      "threshold": 25000,
+      "train": {
+        "solves": 77,
+        "episodes": 512,
+        "percent": 15.0390625
+      },
+      "heldout": {
+        "solves": 59,
+        "episodes": 256,
+        "percent": 23.046875
+      }
+    },
+    {
+      "threshold": 100000,
+      "train": {
+        "solves": 80,
+        "episodes": 512,
+        "percent": 15.625
+      },
+      "heldout": {
+        "solves": 61,
+        "episodes": 256,
+        "percent": 23.828125
+      }
+    },
+    {
+      "threshold": 250000,
+      "train": {
+        "solves": 83,
+        "episodes": 512,
+        "percent": 16.2109375
+      },
+      "heldout": {
+        "solves": 58,
+        "episodes": 256,
+        "percent": 22.65625
+      }
+    },
+    {
+      "threshold": 500000,
+      "train": {
+        "solves": 78,
+        "episodes": 512,
+        "percent": 15.234375
+      },
+      "heldout": {
+        "solves": 56,
+        "episodes": 256,
+        "percent": 21.875
+      }
+    },
+    {
+      "threshold": 1000000,
+      "train": {
+        "solves": 80,
+        "episodes": 512,
+        "percent": 15.625
+      },
+      "heldout": {
+        "solves": 62,
+        "episodes": 256,
+        "percent": 24.21875
+      }
+    },
+    {
+      "threshold": 2000000,
+      "train": {
+        "solves": 91,
+        "episodes": 512,
+        "percent": 17.7734375
+      },
+      "heldout": {
+        "solves": 58,
+        "episodes": 256,
+        "percent": 22.65625
+      }
+    },
+    {
+      "threshold": 3000000,
+      "train": {
+        "solves": 110,
+        "episodes": 512,
+        "percent": 21.484375
+      },
+      "heldout": {
+        "solves": 67,
+        "episodes": 256,
+        "percent": 26.171875
+      }
+    }
+  ],
+  "checks": "Policies and full checkpoints reloaded; all eight evaluation banks reproduced",
+  "runs": {
+    "0": {
+      "physical_steps": 3000000,
+      "updates": 54047,
+      "training_solves": 4883,
+      "training_episodes": 28417,
+      "policy_sha256": "a3c950d71aee1af2dc1e8e0f8f96d3ab1cc53fef52ab9d00d7d4e5766ffdfc64",
+      "seconds": 750.6411327089882
+    },
+    "1": {
+      "physical_steps": 3000000,
+      "updates": 54047,
+      "training_solves": 4893,
+      "training_episodes": 28441,
+      "policy_sha256": "6a43ff93a382dd0a6a1e720f3e6e4479d01c540ec60c6d26ebaf0292180c82e3",
+      "seconds": 750.1830058090127
+    }
+  }
+}

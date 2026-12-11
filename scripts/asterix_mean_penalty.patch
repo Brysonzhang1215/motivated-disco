@@ -1,0 +1,172 @@
+--- a/disco_experiments/asterix_intrinsic.py
++++ b/disco_experiments/asterix_intrinsic.py
+@@ -78,7 +78,7 @@
+         discounts=jnp.ones((t, b), bool), states={}, agent_outs={'logits': logits}, logits=logits)
+ 
+ 
+-def history_network(width, actions, *, lifetime_value=False):
++def history_network(width, actions, *, lifetime_value=False, raw_scores=False):
+     """Same causal LSTM as intrinsic.history_network, with an explicit tail mask.
+ 
+ The separate active mask handles an exact action-budget boundary without turning
+@@ -104,7 +104,8 @@
+             history = jnp.concatenate((memory.hidden[None], hiddens), 0)
+             values = hk.Linear(1, name='lifetime_value')(jnp.concatenate((history, encoded), -1))
+             return values[..., 0], memory_out
+-        rewards = jnp.tanh(hk.Linear(1, name='intrinsic_reward')(hiddens)[..., 0])
++        raw = hk.Linear(1, name='intrinsic_reward')(hiddens)[..., 0]
++        rewards = raw if raw_scores else jnp.tanh(raw)
+         return jnp.where(active, rewards, 0.), memory_out
+     return hk.without_apply_rng(hk.transform(unroll))
+ 
+@@ -151,6 +152,25 @@
+         self.width = config['hidden_size']
+         self.reward = history_network(self.width, 6)
+         self.lifetime = history_network(self.width, 6, lifetime_value=True)
++        coefficient = config.get('mean_raw_penalty', 0.)
++        if coefficient < 0 or not np.isfinite(coefficient):
++            raise ValueError('mean_raw_penalty must be finite and nonnegative')
++        if coefficient:
++            raw_network = history_network(self.width, 6, raw_scores=True)
++
++            def penalty(params, rollout, start_memory, active):
++                memory = jax.tree.map(jax.lax.stop_gradient, start_memory)
++                raw, _ = raw_network.apply(params, rollout, memory, active)
++                mean = masked_mean(raw, active)
++                rewards = jnp.tanh(raw)
++                reward_mean = masked_mean(rewards, active)
++                return coefficient * jnp.square(mean), dict(
++                    mean_raw_score=mean, raw_score_std=jnp.sqrt(masked_mean((raw - mean)**2, active)),
++                    window_reward_mean=reward_mean,
++                    window_reward_std=jnp.sqrt(masked_mean((rewards - reward_mean)**2, active)),
++                    window_saturated_fraction=masked_mean((jnp.abs(rewards) > .99).astype(raw.dtype), active))
++
++            self.mean_penalty = jax.jit(jax.value_and_grad(penalty, has_aux=True))
+         self.reward_opt = optax.chain(optax.clip_by_global_norm(config['outer_gradient_clip']),
+                                      optax.adam(config['reward_learning_rate']))
+         self.value_opt = optax.chain(optax.clip_by_global_norm(config['outer_gradient_clip']),
+@@ -308,6 +328,7 @@
+         maximum = (c['inner_steps'] - deferred + c['query_chunks']) * c['rollout_length'] * c['actor_streams']
+         assert target - before >= maximum
+         initial = self.state.learner
++        start_reward_memory = self.state.reward_memory
+         support, support_masks, batches, memories, keys, pullbacks = [], [], [], [], [], []
+         for inner in range(c['inner_steps']):
+             if inner >= deferred:
+@@ -339,7 +360,8 @@
+         query_active = jnp.concatenate(query_masks)
+         policy_cotangent, value, value_memory, logs = self.engine.outer_value(
+             self.models, self.state.learner.params,
+-            all_data, all_active, query_data, query_active, self.state.value_memory, self.env.steps == target)
++            all_data, all_active, query_data, query_active, self.state.value_memory,
++            self.env.steps == c.get('lifetime_bootstrap_horizon', target))
+         def zero_cotangent(x):
+             if jnp.issubdtype(x.dtype, jnp.inexact): return jnp.zeros_like(x)
+             return np.zeros(x.shape, dtype=jax.dtypes.float0)
+@@ -348,6 +370,13 @@
+         for pullback in reversed(pullbacks):
+             gradient, cotangent = pullback(cotangent)
+             reward_grad = self.engine.add_gradients(reward_grad, gradient)
++        if c.get('mean_raw_penalty', 0.):
++            (penalty_loss, statistics), penalty_grad = self.engine.mean_penalty(
++                self.models.reward.params, all_data, start_reward_memory, all_active)
++            logs.update(statistics, raw_penalty_loss=penalty_loss,
++                        task_grad_norm=optax.global_norm(reward_grad),
++                        penalty_grad_norm=optax.global_norm(penalty_grad))
++            reward_grad = self.engine.add_gradients(reward_grad, penalty_grad)
+         reward, reward_norm = self.engine.finish_reward(self.models.reward, reward_grad)
+         updated = IntrinsicModels(self.models.rule, reward, value)
+         logs['reward_grad'] = reward_norm
+--- a/disco_experiments/asterix_intrinsic_discover.py
++++ b/disco_experiments/asterix_intrinsic_discover.py
+@@ -86,6 +86,9 @@
+                 row = dict(lifetime=index, lifetime_steps=runner.env.steps, physical_steps=total_steps(),
+                            seconds=elapsed(), evaluation=score, metrics=logs)
+                 history.append(row)
++                if config.get('mean_raw_penalty', 0.) and len(history) == 1:
++                    atomic_pickle(output / 'first_evaluation.pkl', dict(
++                        life=runner.snapshot(), models=jax.device_get(models)))
+                 print('DEVELOPMENT', json.dumps({**row, 'evaluation': compact_score(score)}), flush=True)
+                 next_eval = (runner.env.steps // config['discovery_evaluation_every'] + 1) * config['discovery_evaluation_every']
+             if runner.env.steps >= next_save or runner.env.steps == config['lifetime_steps']:
+--- a/disco_experiments/asterix_intrinsic_train.py
++++ b/disco_experiments/asterix_intrinsic_train.py
+@@ -9,6 +9,7 @@
+ from pathlib import Path
+ 
+ import jax
++import jax.numpy as jnp
+ import numpy as np
+ 
+ from disco_experiments.asterix_env import AsterixBatch, collector
+@@ -17,11 +18,11 @@
+ from disco_experiments.compact_replay import CompactReplay
+ from disco_experiments.doorkey_train import digest, mirror_checkpoint, save_json
+ from disco_experiments.frozen_intrinsic import verify_frozen_rule
+-from disco_experiments.intrinsic import zero_memory
++from disco_experiments.intrinsic import learning_rollout, zero_memory
+ from disco_experiments.release_train import atomic_pickle
+ 
+ 
+-def train(config, output, durable, discovery, baseline):
++def train(config, output, durable, discovery, baseline, constant_reward=None):
+     output.mkdir(parents=True, exist_ok=True)
+     discovered = json.loads((discovery / 'result.json').read_text())
+     assert discovered['completed'] and discovered['physical_steps'] == config['discovery_steps']
+@@ -36,6 +37,14 @@
+     engine = IntrinsicEngine(agent, config)
+     verify_frozen_rule(models, engine.eta)
+     meta = manifest(config, 'frozen_reward_training')
++    if constant_reward is not None:
++        if not np.isfinite(constant_reward) or abs(constant_reward) > 1.:
++            raise ValueError('Expected a finite constant in [-1, 1]')
++        meta['constant_reward'] = constant_reward
++
++        @jax.jit
++        def label_constant(raw):
++            return learning_rollout(raw, jnp.where(raw.discounts[:-1] > 0, constant_reward, 0.))
+     meta.update(discovery_sha256=discovered['discovery_sha256'], reward_digest=reward_digest,
+                 lifetime_digest=value_digest, outer_updates=0,
+                 baseline_result_sha256=digest(baseline / 'result.json'))
+@@ -116,6 +125,8 @@
+             key, ckey, lkey = jax.random.split(key, 3)
+             actor, ts, raw = collect(learner.params, actor, ts, ckey)
+             labelled, memory = engine.label(models.reward.params, raw, memory, raw.discounts[:-1] > 0)
++            if constant_reward is not None:
++                labelled = label_constant(raw)
+             replay.add(labelled)
+             if replay.size >= config['replay_batch']:
+                 learner, metrics = learn(learner, replay.sample(config['replay_batch']), lkey)
+@@ -164,10 +175,12 @@
+     parser = argparse.ArgumentParser(description=__doc__)
+     for name in ('config', 'output', 'discovery', 'baseline'): parser.add_argument('--' + name, type=Path, required=True)
+     parser.add_argument('--durable', type=Path)
++    parser.add_argument('--constant-reward', type=float)
+     args = parser.parse_args(); args.output.mkdir(parents=True, exist_ok=True)
+     with (args.output / '.lock').open('a') as lock:
+         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+-        train(json.loads(args.config.read_text()), args.output, args.durable, args.discovery, args.baseline)
++        train(json.loads(args.config.read_text()), args.output, args.durable, args.discovery,
++              args.baseline, args.constant_reward)
+ 
+ 
+ if __name__ == '__main__': main()
+--- a/disco_experiments/asterix_intrinsic_verify.py
++++ b/disco_experiments/asterix_intrinsic_verify.py
+@@ -254,8 +254,15 @@
+         original_reproduced=comparison['original_reproduced'], fresh_seed0_initialization_verified=True,
+         frozen_rule_verified=True, frozen_reward_verified=True, same_agent_settings=True,
+         policy_sha256=result['policy_sha256'], checkpoint_sha256=result['checkpoint_sha256'])
++    if 'constant_reward' in meta:
++        replay = checkpoint['replay']
++        valid = replay.data['discounts'][:replay.size, :-1] > 0
++        expected = np.where(valid, np.float32(meta['constant_reward']), np.float32(0.))
++        np.testing.assert_array_equal(replay.data['rewards'][:replay.size, 1:], expected)
++        proof['verified_constant_reward'] = meta['constant_reward']
++    else:
++        render_report(output, discovery, baseline, comparison)
+     save_json(output / 'verification.json', proof)
+-    render_report(output, discovery, baseline, comparison)
+     print('FINAL_VERIFIED', json.dumps(proof), flush=True)
+ 
+ 

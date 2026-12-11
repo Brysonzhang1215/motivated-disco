@@ -1,0 +1,76 @@
+{
+  "verified": true,
+  "production_actions_added": 0,
+  "paused_at": 20000000,
+  "diagnostic_physical_actions_on_copies": 26831,
+  "checkpoints": [
+    {
+      "steps": 5000540,
+      "tested_forks": 16,
+      "game_gradient_raising_mean": 5,
+      "adam_updates_raising_mean": 16,
+      "penalty_reduced_mean_change": 16,
+      "mean_raw_change_game_only": 0.0009224899113178253,
+      "mean_raw_change_with_penalty": 0.0009037032723426819,
+      "mean_raw_change_from_optimizer_memory_alone": 0.00107229175652827,
+      "replay_moves": 28627,
+      "fraction_rising_from_optimizer_memory_alone": 1.0,
+      "reference_mean_reward": 0.6515004561446062,
+      "reference_calibrated_shift_error": 8.326672684688674e-16
+    },
+    {
+      "steps": 10000000,
+      "tested_forks": 16,
+      "game_gradient_raising_mean": 8,
+      "adam_updates_raising_mean": 16,
+      "penalty_reduced_mean_change": 16,
+      "mean_raw_change_game_only": 0.004145268350839615,
+      "mean_raw_change_with_penalty": 0.004113823175430298,
+      "mean_raw_change_from_optimizer_memory_alone": 0.004381694767794258,
+      "replay_moves": 28621,
+      "fraction_rising_from_optimizer_memory_alone": 1.0,
+      "reference_mean_reward": 0.6862868573730652,
+      "reference_calibrated_shift_error": 8.326672684688674e-16
+    },
+    {
+      "steps": 20000000,
+      "tested_forks": 16,
+      "game_gradient_raising_mean": 8,
+      "adam_updates_raising_mean": 16,
+      "penalty_reduced_mean_change": 16,
+      "mean_raw_change_game_only": 0.001833699643611908,
+      "mean_raw_change_with_penalty": 0.0017699673771858215,
+      "mean_raw_change_from_optimizer_memory_alone": 0.0018565753523412144,
+      "replay_moves": 28641,
+      "fraction_rising_from_optimizer_memory_alone": 1.0,
+      "reference_mean_reward": 0.8344546366344666,
+      "reference_calibrated_shift_error": 5.551115123125783e-16
+    }
+  ],
+  "seed0_fresh_players_at_10m": {
+    "original_game_reward": {
+      "episodes": 256,
+      "points_per_episode": 1.359375,
+      "moves_per_episode": 100.87109375,
+      "points_per_thousand_moves": 13.476358285249583
+    },
+    "constant": {
+      "episodes": 256,
+      "points_per_episode": 11.390625,
+      "moves_per_episode": 823.23046875,
+      "points_per_thousand_moves": 13.836495893179974
+    },
+    "learned": {
+      "episodes": 256,
+      "points_per_episode": 9.73046875,
+      "moves_per_episode": 829.9375,
+      "points_per_thousand_moves": 11.724339182167332
+    }
+  },
+  "frozen_policy_targets_at_20m": {
+    "count": 28641,
+    "fraction_argmax_changed": 0.0,
+    "mean_total_variation": 0.0004294146762224993,
+    "mean_q_target_abs_difference": 0.1483833617073735
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "native": {
+    "version": "1.0.15",
+    "commit": "4241f24685622cfb52f843cab9bbcf385a53484a",
+    "sources": {
+      "minatar.environment": "b2dbb5e63bc6f7f80b41127dabbbb45c9fdf83993053e8ff6ff040df73612680",
+      "minatar.environments.asterix": "ce6a4a854bbf6104868644ef364b2bb90a61e0e27ac358f242bc7be91457026a"
+    }
+  },
+  "native_physical_transitions": 16145,
+  "reset_slots": 239,
+  "terminal_transitions": 241,
+  "collector_transition_slots": 280,
+  "warm_collector_seconds": 0.03249048604629934,
+  "warm_collector_slots": 224,
+  "checks": [
+    "native reward/observation/termination/sticky-action parity",
+    "nonphysical reset slots",
+    "absorbing evaluation",
+    "28 transitions plus bootstrap alignment",
+    "lossless replay checkpoint",
+    "exact collector continuation including native RNG"
+  ]
+}

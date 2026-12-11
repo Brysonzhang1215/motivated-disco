@@ -1,0 +1,85 @@
+{
+  "status": "Original 5M continuation live; paper-informed full-architecture calibration verified and ready after completion",
+  "wall_target_hours_per_run": 2,
+  "current": {
+    "task": "10x10 four-box Boxoban / Jumanji Sokoban",
+    "config": "configs/sokoban_5m.json",
+    "architecture": "Full released MLP512x512, action-LSTM128, all Disco103 heads and learned rule retained",
+    "budget": 5000000,
+    "seeds": [
+      0
+    ],
+    "train_levels": 256,
+    "validation_levels": 128,
+    "compute_reduction": "Eight actor streams; replay batch64; nominal reuse8",
+    "continuation_from": "results/sokoban/checkpoint.pkl",
+    "output": "results/sokoban_5m",
+    "architecture_caveat": "Exact released example MLP; not verified as the paper Sokoban encoder"
+  },
+  "next": "Assess duration-only continuation, then calibrate paper training settings; freeze a working baseline before paired multi-seed architecture comparison",
+  "later": "Original Crafter on profiled rented hardware",
+  "autonomy": {
+    "goal": "Establish a working four-box Sokoban Disco103 baseline without requiring another prompt for each experiment",
+    "success": "Nonzero held-out solves and improvement over random/untrained controls, reproduced on at least three seeds",
+    "preserve": [
+      "frozen official Disco103 weights",
+      "all required heads",
+      "meta-RNN and target state",
+      "raw failed experiments",
+      "fixed task and held-out split"
+    ],
+    "compute": "One sustained training run at a time; approximately two hours per run; no paid compute",
+    "current_action": "Finite sequential pipeline supervises the original 5M run, verified calibration if needed, then two replication seeds only after a working development result. Inspect its live PID before starting any training job.",
+    "notify": "Meaningful result, failure requiring user action, or demonstrated baseline; keep updates concise",
+    "pipeline_state": "results/baseline_pipeline.json",
+    "pipeline_log": "results/baseline_pipeline.log"
+  },
+  "calibration_ready": {
+    "config": "configs/sokoban_calibrated.json",
+    "pending_checks": "None: 21 tests and 5,112-step smoke passed. See results/sokoban_calibration_readiness.json",
+    "launch_after": "current unchanged 5M run completes",
+    "changes": [
+      "four symbolic observation frames",
+      "batch80 = eight fresh + 72 replay trajectories",
+      "decoupled weight decay 0.1, all agent parameters",
+      "cosine learning rate from 0.0003, horizon90030 learner updates (~20M physical steps)",
+      "lossless bit-packed binary replay and stored behaviour logits only; all current/target heads recomputed",
+      "31,429 trajectories (~880K transitions including reset moves), replacing the pilot's 1,024 trajectories (~28K)"
+    ],
+    "unchanged": [
+      "four boxes, 10x10 levels, native rewards, 120-step horizon",
+      "256 train /128 validation levels and split seeds",
+      "release MLP512x512 and action-LSTM128",
+      "600-dimensional y/z,601-bin q, auxiliary policy",
+      "full frozen Disco103 meta-network and meta-state"
+    ],
+    "paper_caveats": [
+      "released MLP is not verified paper Sokoban encoder",
+      "symbolic observation instead of published image preprocessing",
+      "smaller replay buffer and batch",
+      "shortened cosine horizon; no claim of exact paper reproduction"
+    ],
+    "final_test": "Reserved official test levels remain unscored during baseline calibration; use later for the frozen baseline-versus-hybrid comparison.",
+    "evidence": "21 project checks passed; full-versus-compact learner/optimizer/target/meta-state equality across three updates; four-frame and winning-transition tests pass.",
+    "development_gate": "At fixed end budget, validation sampled solve rate >=5% and better than random/untrained; freeze config before running seeds1/2. Goal completion still requires improvement and nonzero held-out solves in all three seeds."
+  },
+  "runtime": {
+    "preferred_python": "/private/tmp/disco-sokoban-native/bin/python",
+    "lock": "requirements-sokoban.lock.txt",
+    "reason": "Repeated dependency-file read stalls under Documents; same pinned packages reinstalled in temporary local directory",
+    "training_current_python": ".venv-sokoban/bin/python; do not restart the live 5M continuation",
+    "installation_log": "results/native_runtime_setup.log",
+    "project_installation_log": "results/native_runtime_project.log"
+  },
+  "spatial_fallback": {
+    "status": "Integration check passed; brief CPU profile in progress. Not selected for sustained training.",
+    "implementation": "disco_experiments/spatial_policy.py",
+    "architecture": "Four IMPALA-family residual groups, two residual blocks each; initial profile widths16/24/24/16, FC192, action-LSTM128; no rule/head truncation",
+    "source": "https://github.com/google-deepmind/scalable_agent/blob/master/experiment.py",
+    "fidelity": "Explicit encoder adaptation based on the documented IMPALA family; not a verified copy of the published Sokoban backbone",
+    "observation": "Same four-frame symbolic Sokoban state; nearest-neighbour expansion of each cell to2x2 adds no information",
+    "gate": "Consider only after original5M and verified protocol calibration; keep current pipeline unchanged",
+    "tests": "results/spatial_policy_tests.log",
+    "profile": "results/spatial_profile_width16.json"
+  }
+}

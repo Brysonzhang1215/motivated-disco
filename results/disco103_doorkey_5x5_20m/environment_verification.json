@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "minigrid_version": "2.3.1",
+  "gymnasium_version": "0.29.1",
+  "transition_cases": 9072,
+  "native_initial_configs": 48,
+  "native_reset_seeds_checked": 4096,
+  "checks": [
+    "all seven actions",
+    "key pickup/drop",
+    "locked/closed/open door",
+    "goal reward",
+    "timeout boundary",
+    "fully observable image parity",
+    "physical counters",
+    "reset and absorbing lanes"
+  ],
+  "native_sources": {
+    "/opt/doorkey-venv/lib/python3.12/site-packages/minigrid/envs/doorkey.py": "071d912081fa941c38404e21e4cd41e92e31e8ffb75a6564973a3b16b44aecc2"
+  }
+}

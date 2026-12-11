@@ -1,0 +1,13 @@
+{
+  "pid": 2172,
+  "settings": {
+    "JAX_PLATFORMS": "cuda",
+    "XLA_FLAGS": "--xla_gpu_enable_command_buffer=",
+    "XLA_PYTHON_CLIENT_PREALLOCATE": "true",
+    "XLA_PYTHON_CLIENT_MEM_FRACTION": "0.5",
+    "LD_LIBRARY_PATH": "/usr/local/lib/python3.12/dist-packages/torch/lib:/usr/local/cuda/lib64",
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "recorded_at": "2026-11-20T12:46:14.878651+00:00"
+}

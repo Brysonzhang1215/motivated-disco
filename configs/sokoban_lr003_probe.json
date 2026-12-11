@@ -1,0 +1,13 @@
+{
+  "seed": 0,
+  "train_levels": 256,
+  "validation_levels": 128,
+  "physical_steps": 250000,
+  "actor_streams": 8,
+  "training_transitions": 28,
+  "replay_batch": 64,
+  "replay_capacity": 1024,
+  "learning_rate": 0.003,
+  "evaluate_every_steps": 50000,
+  "wall_limit_seconds": 7200
+}

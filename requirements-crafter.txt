@@ -1,0 +1,16 @@
+crafter==1.8.3
+numpy==1.26.4
+numba==0.61.2
+opensimplex==0.4.5.1
+pillow==11.0.0
+ruamel.yaml==0.19.1
+jax[cuda12_local]==0.6.2
+dm-haiku==0.0.14
+optax==0.2.5
+rlax==0.1.7
+distrax==0.1.5
+chex==0.1.90
+dm-env==1.6
+ml-collections==1.1.0
+immutabledict==4.3.1
+cloudpickle==3.1.2

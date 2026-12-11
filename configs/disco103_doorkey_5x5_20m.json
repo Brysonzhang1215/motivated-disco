@@ -1,0 +1,15 @@
+{
+  "env_id": "MiniGrid-DoorKey-5x5-v0",
+  "minigrid_version": "2.3.1",
+  "observation": "fully_observable_one_hot",
+  "seed": 0,
+  "training_steps": 20000000,
+  "actor_streams": 2,
+  "rollout_length": 28,
+  "replay_batch": 64,
+  "replay_capacity": 1024,
+  "learning_rate": 0.0003,
+  "evaluation_banks": 32,
+  "evaluation_every": 1000000,
+  "checkpoint_every": 1000000
+}

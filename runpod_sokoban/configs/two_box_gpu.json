@@ -1,0 +1,18 @@
+{
+  "seed": 0,
+  "train_levels": 256,
+  "validation_levels": 128,
+  "physical_steps": 5000000,
+  "actor_streams": 2,
+  "training_transitions": 28,
+  "replay_batch": 64,
+  "replay_capacity": 1024,
+  "learning_rate": 0.0003,
+  "evaluate_every_steps": 100000,
+  "wall_limit_seconds": 7200,
+  "frame_stack": 4,
+  "compact_replay": true,
+  "num_boxes": 2,
+  "terminal_observation_reset": true,
+  "train_sampled_evaluation": true
+}

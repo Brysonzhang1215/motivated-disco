@@ -1,0 +1,56 @@
+{
+  "records": [
+    {
+      "seed": 0,
+      "source": "/workspace/disco-replay-staleness/results/replay_staleness/extended/fixed_two__fresh0__seed0/updates.json",
+      "updates": 894,
+      "maximum_logged_q": 12.73017692565918,
+      "final_metrics": {
+        "steps": 200084,
+        "agent_q_mean": 0.14751087129116058,
+        "global_gradient_norm": 0.09390360116958618,
+        "global_update_norm": 0.01805233024060726,
+        "policy_kl": 9.861493310836522e-08,
+        "entropy": 1.3862618207931519,
+        "pi_hat_entropy": 1.3862754106521606,
+        "q_loss": 0.20998534560203552,
+        "q_target": 0.1099836528301239
+      }
+    },
+    {
+      "seed": 1,
+      "source": "/workspace/disco-replay-staleness/results/replay_staleness/extended/fixed_two__fresh0__seed1/updates.json",
+      "updates": 894,
+      "maximum_logged_q": 6.088491439819336,
+      "final_metrics": {
+        "steps": 200076,
+        "agent_q_mean": 0.07156668603420258,
+        "global_gradient_norm": 0.03602622076869011,
+        "global_update_norm": 0.011860381811857224,
+        "policy_kl": 4.274902654088919e-09,
+        "entropy": 1.386289358139038,
+        "pi_hat_entropy": 1.3862910270690918,
+        "q_loss": 0.14348188042640686,
+        "q_target": 0.06242939084768295
+      }
+    },
+    {
+      "seed": 2,
+      "source": "/workspace/disco-replay-staleness/results/replay_staleness/extended/fixed_two__fresh0__seed2/updates.json",
+      "updates": 894,
+      "maximum_logged_q": 74.56297302246094,
+      "final_metrics": {
+        "steps": 200086,
+        "agent_q_mean": 0.35504767298698425,
+        "global_gradient_norm": 0.06743654608726501,
+        "global_update_norm": 0.020714839920401573,
+        "policy_kl": 3.8543652181033394e-07,
+        "entropy": 1.3862566947937012,
+        "pi_hat_entropy": 1.3862299919128418,
+        "q_loss": 0.45383086800575256,
+        "q_target": 0.41318437457084656
+      }
+    }
+  ],
+  "note": "Previously executed training, read only. agent_q_mean includes all action heads and LAST/bootstrap states; no new training steps."
+}

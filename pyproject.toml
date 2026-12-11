@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "disco-gridworld-experiments"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["disco_rl==1.0.0", "psutil", "pytest"]
+
+[tool.setuptools.packages.find]
+include = ["disco_experiments*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

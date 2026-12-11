@@ -1,0 +1,28 @@
+{
+  "python": "3.12.3",
+  "official_commit": "9059a29f7121d60948f25ef165e08e050e9399c8",
+  "official_source_files_identical": 26,
+  "weights_sha256": "dac840a15b81e8805326363458c33979626172618f620d9e6e170315388530aa",
+  "runtime_versions": {
+    "jax": "0.6.2",
+    "jaxlib": "0.6.2",
+    "rlax": "0.1.7",
+    "dm-haiku": "0.0.14",
+    "gymnasium": "1.4.0",
+    "ale-py": "0.12.1",
+    "numpy": "2.5.4"
+  },
+  "source_sha256": {
+    "diagnostics/atari_provenance.py": "6ad84b919af52f19173c55858f726150a08735d6e9f2cc1634878ce68a3553ee",
+    "diagnostics/atari_report.py": "685a19ede75a3ab001fec55c9880a5d475ca79cd7800b517951e13fd6631b454",
+    "diagnostics/test_atari_env.py": "f583cb4430ddd0fe6e9e8db0b47893def0cc9c11393fdb3ea03f8605aee8b8ff",
+    "diagnostics/atari_train.py": "ce54ef57c36d3bf8e42762d398b7bfae8ddf7c987a466d5c0083ef973cc6a1a6",
+    "diagnostics/atari_env.py": "da6ac79b6785b39629c0502203e2e12a07494f80b85189352e4a9525bbbfebae"
+  },
+  "pod_id": "archived",
+  "volume_id": "archived",
+  "emulator_smoke": "A.L.E: Arcade Learning Environment (version 0.12.1+8a8fafb)\n[Powered by Stella]\n0.12.1 1.4.0 [CudaDevice(id=0)] ['NOOP', 'FIRE', 'RIGHT', 'LEFT', 'RIGHTFIRE', 'LEFTFIRE'] (1, 512)\n1 4\n",
+  "adapter_tests": "......                                                                   [100%]\n=============================== warnings summary ===============================\n../disco-diagnostics/venv/lib/python3.12/site-packages/haiku/_src/transform.py:341\n  /workspace/disco-diagnostics/venv/lib/python3.12/site-packages/haiku/_src/transform.py:341: DeprecationWarning: jax.lib.xla_extension.PjitFunction is deprecated.\n    COMPILED_FN_TYPES = (jax.lib.xla_extension.PjitFunction,\n\n../disco-diagnostics/venv/lib/python3.12/site-packages/haiku/_src/transform.py:342\n  /workspace/disco-diagnostics/venv/lib/python3.12/site-packages/haiku/_src/transform.py:342: DeprecationWarning: jax.lib.xla_extension.PmapFunction is deprecated.\n    jax.lib.xla_extension.PmapFunction)  # pytype: disable=name-error\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n6 passed, 2 warnings in 8.34s\n",
+  "protocol": "Actual ALE SpaceInvaders-v5,128 RAMbytes/255,stack4,frameskip4,sticky.25,6minimalactions,native unclipped rewards,full-game terminals",
+  "algorithm": "Released architecture/heads,42 frozen Disco103 tensors,original loss/optimizer,learning_rate3e-4,uniform trajectory replay"
+}

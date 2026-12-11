@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "physical_steps": 20000000,
+  "updates": 391712,
+  "rule_sha256": "dac840a15b81e8805326363458c33979626172618f620d9e6e170315388530aa",
+  "policy_sha256": "b13a461d1ef46d4835e9ffedfca1f31ed9ce4bd80250ec6d5034fc2c0c760974",
+  "checkpoint_sha256": "a7978fe8339a4ea301caac4ae65bacd9d91cb4109fcafc3abd99c07eb2fadedf",
+  "native_policy_check": {
+    "episodes": 48,
+    "solves": 48,
+    "mean_return": 0.9642249999999999,
+    "all_native_trajectories_match": true
+  },
+  "reproduced_evaluation_banks": true,
+  "seed": 0,
+  "device": "NVIDIA GeForce RTX 4090"
+}

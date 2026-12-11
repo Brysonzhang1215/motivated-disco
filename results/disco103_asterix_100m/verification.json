@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "physical_steps": 100000000,
+  "updates": 1795923,
+  "seed": 0,
+  "reproduced_final_evaluations": true,
+  "native_policy_episodes": 32,
+  "native_policy_trajectories_match": true,
+  "rule_sha256": "dac840a15b81e8805326363458c33979626172618f620d9e6e170315388530aa",
+  "policy_sha256": "a2bdcbb2e24e90b5fdd69e7f49839afafdc4223a5ffd87830794eb5caf65546f",
+  "checkpoint_sha256": "8625fbf328b2b8e6b4c404fd7ffb3bc4caa3bcb1a77ce1a60bee2e91378f825e",
+  "device": "NVIDIA GeForce RTX 4090"
+}

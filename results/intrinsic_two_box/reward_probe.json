@@ -1,0 +1,25 @@
+{
+  "seed": 709113,
+  "physical_steps": 16245,
+  "groups": {
+    "ordinary_move": {
+      "count": 16106,
+      "mean": 0.8559943105746511,
+      "sd": 0.018376031277171554,
+      "mean_abs_change_with_zero_external": 0.0002486540040924847
+    },
+    "solve": {
+      "count": 14,
+      "mean": 0.6784161371844155,
+      "sd": 0.005259586264044535,
+      "mean_abs_change_with_zero_external": 0.16949627654893057
+    },
+    "timeout": {
+      "count": 125,
+      "mean": 0.8547970037460327,
+      "sd": 0.007320227900303734,
+      "mean_abs_change_with_zero_external": 3.719329833984375e-08
+    }
+  },
+  "protocol": "Identical trajectories of a separate untrained actor on the fixed puzzle. The counterfactual zeroes all external inputs to the frozen generator."
+}

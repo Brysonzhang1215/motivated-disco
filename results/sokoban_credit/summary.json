@@ -1,0 +1,3672 @@
+[
+  {
+    "case": "fixed_initial__seed0",
+    "episodes": 512,
+    "successful_episodes": 32,
+    "metrics": {
+      "whole_path_target_log_lift": {
+        "n": 32,
+        "mean": -0.9932024292647839,
+        "median": -0.8089166283607483,
+        "fraction_positive": 0.0625,
+        "min": -3.8995447158813477,
+        "max": 0.48616087436676025,
+        "episode_bootstrap_95_ci": [
+          -1.2959760865196586,
+          -0.7319419188424946
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -1.1701399818543465,
+          -0.8734615024398354
+        ]
+      },
+      "setup_sum_target_log_lift": {
+        "n": 32,
+        "mean": -1.144523099064827,
+        "median": -0.9693127274513245,
+        "fraction_positive": 0.03125,
+        "min": -4.08361291885376,
+        "max": 0.3651636838912964,
+        "episode_bootstrap_95_ci": [
+          -1.4514354824088513,
+          -0.8801630274392664
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -1.3303843991596158,
+          -1.0196532001320102
+        ]
+      },
+      "setup_mean_target_log_lift": {
+        "n": 32,
+        "mean": -0.058256992324459134,
+        "median": -0.04222051426768303,
+        "fraction_positive": 0.03125,
+        "min": -0.1650669425725937,
+        "max": 0.02808951400220394,
+        "episode_bootstrap_95_ci": [
+          -0.07344121714149879,
+          -0.043907158700403674
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.07583360160545756,
+          -0.04527583456401772
+        ]
+      },
+      "final_push_target_log_lift": {
+        "n": 32,
+        "mean": 0.1513206772506237,
+        "median": 0.1499914526939392,
+        "fraction_positive": 1.0,
+        "min": 0.10048091411590576,
+        "max": 0.23227250576019287,
+        "episode_bootstrap_95_ci": [
+          0.1414576970040798,
+          0.16182214654982088
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          0.13931301975982233,
+          0.1679881095465633
+        ]
+      },
+      "retained_setup_sum_target_log_lift": {
+        "n": 32,
+        "mean": -0.4086235575377941,
+        "median": -0.371640145778656,
+        "fraction_positive": 0.0,
+        "min": -1.0732765197753906,
+        "max": -0.1004941463470459,
+        "episode_bootstrap_95_ci": [
+          -0.4830475052818656,
+          -0.34385240646079185
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.5265225321054459,
+          -0.33176079142642667
+        ]
+      },
+      "retained_setup_mean_target_log_lift": {
+        "n": 32,
+        "mean": -0.07920269190799445,
+        "median": -0.08592478930950165,
+        "fraction_positive": 0.0,
+        "min": -0.14236001670360565,
+        "max": -0.01518312655389309,
+        "episode_bootstrap_95_ci": [
+          -0.08965878988819895,
+          -0.06829031710949493
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.09265343626417841,
+          -0.069106933940202
+        ]
+      },
+      "loop_erased_path_target_log_lift": {
+        "n": 32,
+        "mean": -0.2573028802871704,
+        "median": -0.21669071912765503,
+        "fraction_positive": 0.0625,
+        "min": -0.861082911491394,
+        "max": 0.04709017276763916,
+        "episode_bootstrap_95_ci": [
+          -0.3254553795792162,
+          -0.19674093322828415
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.36157496732593786,
+          -0.18953929191980606
+        ]
+      },
+      "removed_loop_sum_target_log_lift": {
+        "n": 32,
+        "mean": -0.735899556428194,
+        "median": -0.5607714653015137,
+        "fraction_positive": 0.09375,
+        "min": -3.763272762298584,
+        "max": 0.6029094457626343,
+        "episode_bootstrap_95_ci": [
+          -1.041488823387772,
+          -0.47363875731825833
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.8493468434465203,
+          -0.6400986631603346
+        ]
+      }
+    },
+    "action_role_descriptions": {
+      "push_onto_goal": {
+        "n": 32,
+        "mean": 0.1319245882332325,
+        "median": 0.12940752506256104,
+        "fraction_positive": 1.0,
+        "min": 0.05220293998718262,
+        "max": 0.2075899839401245
+      },
+      "walk": {
+        "n": 600,
+        "mean": -0.06507861614227295,
+        "median": -0.03233754634857178,
+        "fraction_positive": 0.44166666666666665,
+        "min": -0.4767705202102661,
+        "max": 0.21846413612365723
+      },
+      "blocked": {
+        "n": 153,
+        "mean": -0.011759193114985049,
+        "median": 0.029144644737243652,
+        "fraction_positive": 0.6274509803921569,
+        "min": -0.44599080085754395,
+        "max": 0.259487509727478
+      },
+      "solving_push": {
+        "n": 32,
+        "mean": 0.1513206772506237,
+        "median": 0.1499914526939392,
+        "fraction_positive": 1.0,
+        "min": 0.10048091411590576,
+        "max": 0.23227250576019287
+      }
+    },
+    "matched_success_failure": {
+      "groups": 101,
+      "success_transition_exposures": 165,
+      "unweighted_group_mean_lift_difference": -0.003049964965006945,
+      "success_exposure_weighted_lift_difference": -0.00014122774437930937,
+      "fraction_groups_higher_on_success": 0.45544554455445546,
+      "caveat": "Matched four-frame observation/action/time, conditional realized outcome; batch and future context differ. Groups are correlated; no IID confidence claim."
+    },
+    "target_context": "Original frozen native28x64 target outputs; checkpoint meta-state held fixed for each original window",
+    "interpretation": "Summed target log lift is a path credit diagnostic, not the probability of a single deployable policy; targets depend on future context. Loop erasure labels a subset of actual actions, not an optimality proof.",
+    "optimizer_steps_taken": 0,
+    "shortest_actual_success": {
+      "episode": 256,
+      "length": 5,
+      "steps": [
+        {
+          "episode": 256,
+          "step": 0,
+          "steps_before_solve": 4,
+          "action": 1,
+          "action_name": "right",
+          "role": "push_onto_goal",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2771610915660858,
+          "target_probability": 0.32046496868133545,
+          "target_logp_lift": 0.1451740264892578,
+          "advantage": 7.432121753692627,
+          "q_target": 8.533459663391113,
+          "taken_q": 1.3015615940093994,
+          "native_window": 0,
+          "offset_in_window": 0
+        },
+        {
+          "episode": 256,
+          "step": 1,
+          "steps_before_solve": 3,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24328504502773285,
+          "target_probability": 0.17976421117782593,
+          "target_logp_lift": -0.30258774757385254,
+          "advantage": 7.625699043273926,
+          "q_target": 8.66180419921875,
+          "taken_q": 0.7428221702575684,
+          "native_window": 0,
+          "offset_in_window": 1
+        },
+        {
+          "episode": 256,
+          "step": 2,
+          "steps_before_solve": 2,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24704590439796448,
+          "target_probability": 0.25017249584198,
+          "target_logp_lift": 0.012576460838317871,
+          "advantage": 7.992639541625977,
+          "q_target": 9.143985748291016,
+          "taken_q": 1.2108044624328613,
+          "native_window": 0,
+          "offset_in_window": 2
+        },
+        {
+          "episode": 256,
+          "step": 3,
+          "steps_before_solve": 1,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24010542035102844,
+          "target_probability": 0.18672820925712585,
+          "target_logp_lift": -0.2514239549636841,
+          "advantage": 8.627190589904785,
+          "q_target": 9.365437507629395,
+          "taken_q": 0.4883284568786621,
+          "native_window": 0,
+          "offset_in_window": 3
+        },
+        {
+          "episode": 256,
+          "step": 4,
+          "steps_before_solve": 0,
+          "action": 1,
+          "action_name": "right",
+          "role": "solving_push",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2782951891422272,
+          "target_probability": 0.313172847032547,
+          "target_logp_lift": 0.11807286739349365,
+          "advantage": 9.070389747619629,
+          "q_target": 10.0,
+          "taken_q": 1.0905163288116455,
+          "native_window": 0,
+          "offset_in_window": 4
+        }
+      ]
+    }
+  },
+  {
+    "case": "fixed_initial__seed1",
+    "episodes": 512,
+    "successful_episodes": 29,
+    "metrics": {
+      "whole_path_target_log_lift": {
+        "n": 29,
+        "mean": -0.48770684209363213,
+        "median": -0.14820623397827148,
+        "fraction_positive": 0.4827586206896552,
+        "min": -6.080925464630127,
+        "max": 1.8675812482833862,
+        "episode_bootstrap_95_ci": [
+          -1.097522915951137,
+          0.03547362263860363
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.9709425582843166,
+          -0.04707968579923795
+        ]
+      },
+      "setup_sum_target_log_lift": {
+        "n": 29,
+        "mean": -0.48910846792418383,
+        "median": -0.15312373638153076,
+        "fraction_positive": 0.4827586206896552,
+        "min": -6.061158180236816,
+        "max": 1.860803246498108,
+        "episode_bootstrap_95_ci": [
+          -1.0977692658531255,
+          0.034734732631978946
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.9739071164812361,
+          -0.047293420006801076
+        ]
+      },
+      "setup_mean_target_log_lift": {
+        "n": 29,
+        "mean": 0.001820262232474212,
+        "median": -0.006865756586194038,
+        "fraction_positive": 0.4827586206896552,
+        "min": -0.06860586255788803,
+        "max": 0.07921421527862549,
+        "episode_bootstrap_95_ci": [
+          -0.01271316026465903,
+          0.016252157114976053
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.010977179673802736,
+          0.011776655388530344
+        ]
+      },
+      "final_push_target_log_lift": {
+        "n": 29,
+        "mean": 0.0014016381625471443,
+        "median": -0.000634312629699707,
+        "fraction_positive": 0.4482758620689655,
+        "min": -0.019985675811767578,
+        "max": 0.02445518970489502,
+        "episode_bootstrap_95_ci": [
+          -0.0028632591510641165,
+          0.005802389465529342
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.0007062958132836127,
+          0.0038526653340368562
+        ]
+      },
+      "retained_setup_sum_target_log_lift": {
+        "n": 29,
+        "mean": 0.18759923967821845,
+        "median": 0.1932063102722168,
+        "fraction_positive": 0.8620689655172413,
+        "min": -0.32354986667633057,
+        "max": 0.6530765295028687,
+        "episode_bootstrap_95_ci": [
+          0.11427242468143332,
+          0.2553105020317538
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          0.13909076690673827,
+          0.241361508002648
+        ]
+      },
+      "retained_setup_mean_target_log_lift": {
+        "n": 29,
+        "mean": 0.03640003602977858,
+        "median": 0.043150246143341064,
+        "fraction_positive": 0.8620689655172413,
+        "min": -0.026962488889694214,
+        "max": 0.12857231497764587,
+        "episode_bootstrap_95_ci": [
+          0.02495511033099821,
+          0.04776123428925749
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          0.030890663960599342,
+          0.04340381068074747
+        ]
+      },
+      "loop_erased_path_target_log_lift": {
+        "n": 29,
+        "mean": 0.18900087784076558,
+        "median": 0.19279146194458008,
+        "fraction_positive": 0.896551724137931,
+        "min": -0.30948543548583984,
+        "max": 0.6628609895706177,
+        "episode_bootstrap_95_ci": [
+          0.11824365443196791,
+          0.25470160071192116
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          0.14011324403816433,
+          0.24330284477848754
+        ]
+      },
+      "removed_loop_sum_target_log_lift": {
+        "n": 29,
+        "mean": -0.6767076952704068,
+        "median": -0.13131284713745117,
+        "fraction_positive": 0.3793103448275862,
+        "min": -6.451050758361816,
+        "max": 1.741618037223816,
+        "episode_bootstrap_95_ci": [
+          -1.3013351415765697,
+          -0.14810209377058622
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -1.1826928714459592,
+          -0.20856494506200154
+        ]
+      }
+    },
+    "action_role_descriptions": {
+      "push_onto_goal": {
+        "n": 30,
+        "mean": 0.0068455656369527185,
+        "median": 0.0073899030685424805,
+        "fraction_positive": 0.9,
+        "min": -0.030421137809753418,
+        "max": 0.02628493309020996
+      },
+      "walk": {
+        "n": 735,
+        "mean": -0.01652937940999764,
+        "median": 0.01591634750366211,
+        "fraction_positive": 0.6204081632653061,
+        "min": -0.7580153942108154,
+        "max": 0.41665029525756836
+      },
+      "blocked": {
+        "n": 158,
+        "mean": -0.015038733995413478,
+        "median": 0.037918806076049805,
+        "fraction_positive": 0.6392405063291139,
+        "min": -0.755821704864502,
+        "max": 0.4054741859436035
+      },
+      "solving_push": {
+        "n": 29,
+        "mean": 0.0014016381625471443,
+        "median": -0.000634312629699707,
+        "fraction_positive": 0.4482758620689655,
+        "min": -0.019985675811767578,
+        "max": 0.02445518970489502
+      },
+      "other_push": {
+        "n": 4,
+        "mean": 0.00654640793800354,
+        "median": 0.022638261318206787,
+        "fraction_positive": 0.75,
+        "min": -0.3143651485443115,
+        "max": 0.2952742576599121
+      },
+      "push_off_goal": {
+        "n": 1,
+        "mean": 0.10951554775238037,
+        "median": 0.10951554775238037,
+        "fraction_positive": 1.0,
+        "min": 0.10951554775238037,
+        "max": 0.10951554775238037
+      }
+    },
+    "matched_success_failure": {
+      "groups": 85,
+      "success_transition_exposures": 145,
+      "unweighted_group_mean_lift_difference": 0.021948045450912824,
+      "success_exposure_weighted_lift_difference": 0.012142862152135465,
+      "fraction_groups_higher_on_success": 0.5882352941176471,
+      "caveat": "Matched four-frame observation/action/time, conditional realized outcome; batch and future context differ. Groups are correlated; no IID confidence claim."
+    },
+    "target_context": "Original frozen native28x64 target outputs; checkpoint meta-state held fixed for each original window",
+    "interpretation": "Summed target log lift is a path credit diagnostic, not the probability of a single deployable policy; targets depend on future context. Loop erasure labels a subset of actual actions, not an optimality proof.",
+    "optimizer_steps_taken": 0,
+    "shortest_actual_success": {
+      "episode": 54,
+      "length": 5,
+      "steps": [
+        {
+          "episode": 54,
+          "step": 0,
+          "steps_before_solve": 4,
+          "action": 1,
+          "action_name": "right",
+          "role": "push_onto_goal",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.26614880561828613,
+          "target_probability": 0.26782113313674927,
+          "target_logp_lift": 0.00626373291015625,
+          "advantage": 7.795186519622803,
+          "q_target": 7.8250813484191895,
+          "taken_q": 0.05537247657775879,
+          "native_window": 0,
+          "offset_in_window": 0
+        },
+        {
+          "episode": 54,
+          "step": 1,
+          "steps_before_solve": 3,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.25775784254074097,
+          "target_probability": 0.260619580745697,
+          "target_logp_lift": 0.01104128360748291,
+          "advantage": 8.199889183044434,
+          "q_target": 8.288174629211426,
+          "taken_q": 0.11939346790313721,
+          "native_window": 0,
+          "offset_in_window": 1
+        },
+        {
+          "episode": 54,
+          "step": 2,
+          "steps_before_solve": 2,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.23982097208499908,
+          "target_probability": 0.3129367232322693,
+          "target_logp_lift": 0.26610827445983887,
+          "advantage": 8.792235374450684,
+          "q_target": 8.922533988952637,
+          "taken_q": 0.3090437650680542,
+          "native_window": 0,
+          "offset_in_window": 2
+        },
+        {
+          "episode": 54,
+          "step": 3,
+          "steps_before_solve": 1,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.25778403878211975,
+          "target_probability": 0.26655101776123047,
+          "target_logp_lift": 0.033443570137023926,
+          "advantage": 9.395508766174316,
+          "q_target": 9.460531234741211,
+          "taken_q": 0.10857093334197998,
+          "native_window": 0,
+          "offset_in_window": 3
+        },
+        {
+          "episode": 54,
+          "step": 4,
+          "steps_before_solve": 0,
+          "action": 1,
+          "action_name": "right",
+          "role": "solving_push",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.26585811376571655,
+          "target_probability": 0.263468474149704,
+          "target_logp_lift": -0.009029030799865723,
+          "advantage": 9.728529930114746,
+          "q_target": 10.0,
+          "taken_q": 0.29733824729919434,
+          "native_window": 0,
+          "offset_in_window": 4
+        }
+      ]
+    }
+  },
+  {
+    "case": "fixed_initial__seed2",
+    "episodes": 512,
+    "successful_episodes": 36,
+    "metrics": {
+      "whole_path_target_log_lift": {
+        "n": 36,
+        "mean": -0.43589561846521163,
+        "median": -0.05350834131240845,
+        "fraction_positive": 0.4444444444444444,
+        "min": -4.522177219390869,
+        "max": 3.7495718002319336,
+        "episode_bootstrap_95_ci": [
+          -0.946583239071899,
+          0.052923277351591316
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.8727247959528214,
+          0.13429047148073833
+        ]
+      },
+      "setup_sum_target_log_lift": {
+        "n": 36,
+        "mean": -0.25604721903800964,
+        "median": 0.10539430379867554,
+        "fraction_positive": 0.5555555555555556,
+        "min": -4.321341037750244,
+        "max": 3.935058832168579,
+        "episode_bootstrap_95_ci": [
+          -0.7644036575324006,
+          0.2330912172794341
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.6863114269156205,
+          0.31739978118985035
+        ]
+      },
+      "setup_mean_target_log_lift": {
+        "n": 36,
+        "mean": 0.006804062509521221,
+        "median": 0.006650463445112109,
+        "fraction_positive": 0.5555555555555556,
+        "min": -0.047133903950452805,
+        "max": 0.1229705885052681,
+        "episode_bootstrap_95_ci": [
+          -0.005426905084621264,
+          0.01961771231670152
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -8.294662368292254e-05,
+          0.018491679848090786
+        ]
+      },
+      "final_push_target_log_lift": {
+        "n": 36,
+        "mean": -0.17984840273857117,
+        "median": -0.17342370748519897,
+        "fraction_positive": 0.0,
+        "min": -0.2950495481491089,
+        "max": -0.09491920471191406,
+        "episode_bootstrap_95_ci": [
+          -0.1945663301481141,
+          -0.16603334157003297
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.2013165927534078,
+          -0.16170992976640497
+        ]
+      },
+      "retained_setup_sum_target_log_lift": {
+        "n": 36,
+        "mean": 0.0837290386358897,
+        "median": 0.11968111991882324,
+        "fraction_positive": 0.6388888888888888,
+        "min": -0.7302567958831787,
+        "max": 0.6813838481903076,
+        "episode_bootstrap_95_ci": [
+          -0.007297603785991666,
+          0.16733549079961238
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          0.006972209336437708,
+          0.15606232712397702
+        ]
+      },
+      "retained_setup_mean_target_log_lift": {
+        "n": 36,
+        "mean": 0.022446844178678777,
+        "median": 0.019242964684963226,
+        "fraction_positive": 0.6388888888888888,
+        "min": -0.07302568107843399,
+        "max": 0.11356397718191147,
+        "episode_bootstrap_95_ci": [
+          0.009599284927834458,
+          0.03493875163310602
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          0.013529630271659699,
+          0.03166808967504558
+        ]
+      },
+      "loop_erased_path_target_log_lift": {
+        "n": 36,
+        "mean": -0.09611936410268147,
+        "median": -0.031246542930603027,
+        "fraction_positive": 0.3888888888888889,
+        "min": -1.0253063440322876,
+        "max": 0.41071105003356934,
+        "episode_bootstrap_95_ci": [
+          -0.1919382284912798,
+          -0.009986825535694778
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.1775211064439071,
+          -0.02429299605520148
+        ]
+      },
+      "removed_loop_sum_target_log_lift": {
+        "n": 36,
+        "mean": -0.33977628085348344,
+        "median": -0.04764682054519653,
+        "fraction_positive": 0.3888888888888889,
+        "min": -4.317233562469482,
+        "max": 3.7201929092407227,
+        "episode_bootstrap_95_ci": [
+          -0.8379682876997524,
+          0.14211164688070593
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.8028229697283197,
+          0.2574654108711645
+        ]
+      }
+    },
+    "action_role_descriptions": {
+      "push_onto_goal": {
+        "n": 36,
+        "mean": -0.17455545398924086,
+        "median": -0.1708303689956665,
+        "fraction_positive": 0.0,
+        "min": -0.4311429262161255,
+        "max": -0.11627459526062012
+      },
+      "walk": {
+        "n": 874,
+        "mean": -0.005458909805088349,
+        "median": -0.07869863510131836,
+        "fraction_positive": 0.3157894736842105,
+        "min": -0.46846890449523926,
+        "max": 0.5348145961761475
+      },
+      "blocked": {
+        "n": 251,
+        "mean": 0.006866546266107445,
+        "median": -0.05122971534729004,
+        "fraction_positive": 0.24302788844621515,
+        "min": -0.36569130420684814,
+        "max": 0.5242006778717041
+      },
+      "solving_push": {
+        "n": 36,
+        "mean": -0.17984840273857117,
+        "median": -0.17342370748519897,
+        "fraction_positive": 0.0,
+        "min": -0.2950495481491089,
+        "max": -0.09491920471191406
+      },
+      "other_push": {
+        "n": 6,
+        "mean": 0.018980006376902264,
+        "median": -0.09730476140975952,
+        "fraction_positive": 0.3333333333333333,
+        "min": -0.15082383155822754,
+        "max": 0.3114945888519287
+      }
+    },
+    "matched_success_failure": {
+      "groups": 127,
+      "success_transition_exposures": 198,
+      "unweighted_group_mean_lift_difference": 0.0036692616515918465,
+      "success_exposure_weighted_lift_difference": 0.003413494203038611,
+      "fraction_groups_higher_on_success": 0.5669291338582677,
+      "caveat": "Matched four-frame observation/action/time, conditional realized outcome; batch and future context differ. Groups are correlated; no IID confidence claim."
+    },
+    "target_context": "Original frozen native28x64 target outputs; checkpoint meta-state held fixed for each original window",
+    "interpretation": "Summed target log lift is a path credit diagnostic, not the probability of a single deployable policy; targets depend on future context. Loop erasure labels a subset of actual actions, not an optimality proof.",
+    "optimizer_steps_taken": 0,
+    "shortest_actual_success": {
+      "episode": 114,
+      "length": 5,
+      "steps": [
+        {
+          "episode": 114,
+          "step": 0,
+          "steps_before_solve": 4,
+          "action": 1,
+          "action_name": "right",
+          "role": "push_onto_goal",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24731531739234924,
+          "target_probability": 0.21026453375816345,
+          "target_logp_lift": -0.16229772567749023,
+          "advantage": 7.164445877075195,
+          "q_target": 7.816926002502441,
+          "taken_q": 0.526168942451477,
+          "native_window": 0,
+          "offset_in_window": 0
+        },
+        {
+          "episode": 114,
+          "step": 1,
+          "steps_before_solve": 3,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.249525785446167,
+          "target_probability": 0.33069929480552673,
+          "target_logp_lift": 0.2816472053527832,
+          "advantage": 7.872066974639893,
+          "q_target": 8.498064994812012,
+          "taken_q": 0.9039081335067749,
+          "native_window": 0,
+          "offset_in_window": 1
+        },
+        {
+          "episode": 114,
+          "step": 2,
+          "steps_before_solve": 2,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2536715567111969,
+          "target_probability": 0.24448111653327942,
+          "target_logp_lift": -0.03690230846405029,
+          "advantage": 8.163275718688965,
+          "q_target": 8.92955493927002,
+          "taken_q": 0.763916015625,
+          "native_window": 0,
+          "offset_in_window": 2
+        },
+        {
+          "episode": 114,
+          "step": 3,
+          "steps_before_solve": 1,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.25046420097351074,
+          "target_probability": 0.31289833784103394,
+          "target_logp_lift": 0.22256231307983398,
+          "advantage": 8.740936279296875,
+          "q_target": 9.612960815429688,
+          "taken_q": 1.1030664443969727,
+          "native_window": 0,
+          "offset_in_window": 3
+        },
+        {
+          "episode": 114,
+          "step": 4,
+          "steps_before_solve": 0,
+          "action": 1,
+          "action_name": "right",
+          "role": "solving_push",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24758093059062958,
+          "target_probability": 0.2117239236831665,
+          "target_logp_lift": -0.15645432472229004,
+          "advantage": 9.38286018371582,
+          "q_target": 10.0,
+          "taken_q": 0.5002660751342773,
+          "native_window": 0,
+          "offset_in_window": 4
+        }
+      ]
+    }
+  },
+  {
+    "case": "fixed_matched50k__seed0",
+    "episodes": 512,
+    "successful_episodes": 30,
+    "metrics": {
+      "whole_path_target_log_lift": {
+        "n": 30,
+        "mean": -1.1827918767929078,
+        "median": -1.0215763449668884,
+        "fraction_positive": 0.0,
+        "min": -2.7327826023101807,
+        "max": -0.05405235290527344,
+        "episode_bootstrap_95_ci": [
+          -1.456899893184503,
+          -0.9182500841220221
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -1.4063933772199295,
+          -0.9413006883019058
+        ]
+      },
+      "setup_sum_target_log_lift": {
+        "n": 30,
+        "mean": -1.1459811449050903,
+        "median": -0.9850107431411743,
+        "fraction_positive": 0.0,
+        "min": -2.6954169273376465,
+        "max": -0.017078399658203125,
+        "episode_bootstrap_95_ci": [
+          -1.4201448424657186,
+          -0.881413065592448
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -1.3696363533244413,
+          -0.904415797117429
+        ]
+      },
+      "setup_mean_target_log_lift": {
+        "n": 30,
+        "mean": -0.03947761176774899,
+        "median": -0.030847379006445408,
+        "fraction_positive": 0.0,
+        "min": -0.08275443315505981,
+        "max": -0.0028464000206440687,
+        "episode_bootstrap_95_ci": [
+          -0.04731973920483142,
+          -0.03188370127230883
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.050410473987889975,
+          -0.028116421971935777
+        ]
+      },
+      "final_push_target_log_lift": {
+        "n": 30,
+        "mean": -0.036810735861460366,
+        "median": -0.03691798448562622,
+        "fraction_positive": 0.0,
+        "min": -0.03761088848114014,
+        "max": -0.03552412986755371,
+        "episode_bootstrap_95_ci": [
+          -0.03695595214764277,
+          -0.036655297974745434
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.03701179135929455,
+          -0.036673024287729554
+        ]
+      },
+      "retained_setup_sum_target_log_lift": {
+        "n": 30,
+        "mean": -0.2056554675102234,
+        "median": -0.17527997493743896,
+        "fraction_positive": 0.0,
+        "min": -0.6290731430053711,
+        "max": -0.021614551544189453,
+        "episode_bootstrap_95_ci": [
+          -0.2655993650356928,
+          -0.1514452569683393
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.27283404702725617,
+          -0.1387319564819336
+        ]
+      },
+      "retained_setup_mean_target_log_lift": {
+        "n": 30,
+        "mean": -0.03641777833302816,
+        "median": -0.02974468469619751,
+        "fraction_positive": 0.0,
+        "min": -0.10532984137535095,
+        "max": -0.005403637886047363,
+        "episode_bootstrap_95_ci": [
+          -0.04727485398451487,
+          -0.026843014334638923
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.052205370552837846,
+          -0.023187865152955057
+        ]
+      },
+      "loop_erased_path_target_log_lift": {
+        "n": 30,
+        "mean": -0.24246620337168376,
+        "median": -0.21194273233413696,
+        "fraction_positive": 0.0,
+        "min": -0.6654782295227051,
+        "max": -0.058588504791259766,
+        "episode_bootstrap_95_ci": [
+          -0.3023313186566035,
+          -0.1883065100510915
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.3096279942471048,
+          -0.17555128865771824
+        ]
+      },
+      "removed_loop_sum_target_log_lift": {
+        "n": 30,
+        "mean": -0.9403256932894389,
+        "median": -0.6759231090545654,
+        "fraction_positive": 0.06666666666666667,
+        "min": -2.6683921813964844,
+        "max": 0.0049419403076171875,
+        "episode_bootstrap_95_ci": [
+          -1.190817240178585,
+          -0.703341465095679
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -1.1038795411586761,
+          -0.7580338219801585
+        ]
+      }
+    },
+    "action_role_descriptions": {
+      "walk": {
+        "n": 654,
+        "mean": -0.03988643523749955,
+        "median": -0.031081736087799072,
+        "fraction_positive": 0.09938837920489296,
+        "min": -0.16902601718902588,
+        "max": 0.029915571212768555
+      },
+      "blocked": {
+        "n": 182,
+        "mean": -0.03730074520949479,
+        "median": -0.035916268825531006,
+        "fraction_positive": 0.06593406593406594,
+        "min": -0.1710207462310791,
+        "max": 0.0282517671585083
+      },
+      "push_onto_goal": {
+        "n": 30,
+        "mean": -0.04861916303634643,
+        "median": -0.04059118032455444,
+        "fraction_positive": 0.0,
+        "min": -0.07401573657989502,
+        "max": -0.03487133979797363
+      },
+      "solving_push": {
+        "n": 30,
+        "mean": -0.036810735861460366,
+        "median": -0.03691798448562622,
+        "fraction_positive": 0.0,
+        "min": -0.03761088848114014,
+        "max": -0.03552412986755371
+      },
+      "other_push": {
+        "n": 2,
+        "mean": -0.023197531700134277,
+        "median": -0.023197531700134277,
+        "fraction_positive": 0.0,
+        "min": -0.023946404457092285,
+        "max": -0.02244865894317627
+      }
+    },
+    "matched_success_failure": {
+      "groups": 102,
+      "success_transition_exposures": 154,
+      "unweighted_group_mean_lift_difference": -0.016303643018064116,
+      "success_exposure_weighted_lift_difference": -0.019146944749521128,
+      "fraction_groups_higher_on_success": 0.2647058823529412,
+      "caveat": "Matched four-frame observation/action/time, conditional realized outcome; batch and future context differ. Groups are correlated; no IID confidence claim."
+    },
+    "target_context": "Original frozen native28x64 target outputs; checkpoint meta-state held fixed for each original window",
+    "interpretation": "Summed target log lift is a path credit diagnostic, not the probability of a single deployable policy; targets depend on future context. Loop erasure labels a subset of actual actions, not an optimality proof.",
+    "optimizer_steps_taken": 0,
+    "shortest_actual_success": {
+      "episode": 102,
+      "length": 7,
+      "steps": [
+        {
+          "episode": 102,
+          "step": 0,
+          "steps_before_solve": 6,
+          "action": 1,
+          "action_name": "right",
+          "role": "push_onto_goal",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.25625208020210266,
+          "target_probability": 0.2460675835609436,
+          "target_logp_lift": -0.040555477142333984,
+          "advantage": 6.101015567779541,
+          "q_target": 7.615664482116699,
+          "taken_q": 1.4490416049957275,
+          "native_window": 0,
+          "offset_in_window": 0
+        },
+        {
+          "episode": 102,
+          "step": 1,
+          "steps_before_solve": 5,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2430867850780487,
+          "target_probability": 0.23856611549854279,
+          "target_logp_lift": -0.018772006034851074,
+          "advantage": 6.448281288146973,
+          "q_target": 7.962205410003662,
+          "taken_q": 1.4517168998718262,
+          "native_window": 0,
+          "offset_in_window": 1
+        },
+        {
+          "episode": 102,
+          "step": 2,
+          "steps_before_solve": 4,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24737989902496338,
+          "target_probability": 0.24997065961360931,
+          "target_logp_lift": 0.010418295860290527,
+          "advantage": 6.804100513458252,
+          "q_target": 8.318119049072266,
+          "taken_q": 1.4417877197265625,
+          "native_window": 0,
+          "offset_in_window": 2
+        },
+        {
+          "episode": 102,
+          "step": 3,
+          "steps_before_solve": 3,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24313656985759735,
+          "target_probability": 0.24873234331607819,
+          "target_logp_lift": 0.02275407314300537,
+          "advantage": 7.18863582611084,
+          "q_target": 8.703804016113281,
+          "taken_q": 1.4531505107879639,
+          "native_window": 0,
+          "offset_in_window": 3
+        },
+        {
+          "episode": 102,
+          "step": 4,
+          "steps_before_solve": 2,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": false,
+          "policy_probability": 0.24228276312351227,
+          "target_probability": 0.24869462847709656,
+          "target_logp_lift": 0.02612018585205078,
+          "advantage": 7.599078178405762,
+          "q_target": 9.111302375793457,
+          "taken_q": 1.4501879215240479,
+          "native_window": 0,
+          "offset_in_window": 4
+        },
+        {
+          "episode": 102,
+          "step": 5,
+          "steps_before_solve": 1,
+          "action": 0,
+          "action_name": "up",
+          "role": "walk",
+          "retained_after_loop_erasure": false,
+          "policy_probability": 0.2540922462940216,
+          "target_probability": 0.24876758456230164,
+          "target_logp_lift": -0.021178245544433594,
+          "advantage": 8.033493041992188,
+          "q_target": 9.548399925231934,
+          "taken_q": 1.4593682289123535,
+          "native_window": 0,
+          "offset_in_window": 5
+        },
+        {
+          "episode": 102,
+          "step": 6,
+          "steps_before_solve": 0,
+          "action": 1,
+          "action_name": "right",
+          "role": "solving_push",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2562429904937744,
+          "target_probability": 0.24695515632629395,
+          "target_logp_lift": -0.036919355392456055,
+          "advantage": 8.485269546508789,
+          "q_target": 10.0,
+          "taken_q": 1.4490416049957275,
+          "native_window": 0,
+          "offset_in_window": 6
+        }
+      ]
+    }
+  },
+  {
+    "case": "fixed_matched50k__seed1",
+    "episodes": 512,
+    "successful_episodes": 32,
+    "metrics": {
+      "whole_path_target_log_lift": {
+        "n": 32,
+        "mean": -0.10213964805006981,
+        "median": -0.07328176498413086,
+        "fraction_positive": 0.03125,
+        "min": -0.45278894901275635,
+        "max": 0.019002795219421387,
+        "episode_bootstrap_95_ci": [
+          -0.13733222372829915,
+          -0.07147715510800481
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.1395871827476903,
+          -0.06095569580793381
+        ]
+      },
+      "setup_sum_target_log_lift": {
+        "n": 32,
+        "mean": -0.09831210225820541,
+        "median": -0.06962078809738159,
+        "fraction_positive": 0.03125,
+        "min": -0.44823145866394043,
+        "max": 0.024215221405029297,
+        "episode_bootstrap_95_ci": [
+          -0.13348302291706204,
+          -0.06757720950990916
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.13584661483764648,
+          -0.057092905044555664
+        ]
+      },
+      "setup_mean_target_log_lift": {
+        "n": 32,
+        "mean": -0.0030981360241639777,
+        "median": -0.0026798531180247664,
+        "fraction_positive": 0.03125,
+        "min": -0.011073071509599686,
+        "max": 0.0018627092940732837,
+        "episode_bootstrap_95_ci": [
+          -0.003920455101047082,
+          -0.0023390621388216463
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.0036954040584674516,
+          -0.002693013729205144
+        ]
+      },
+      "final_push_target_log_lift": {
+        "n": 32,
+        "mean": -0.003827545791864395,
+        "median": -0.003758668899536133,
+        "fraction_positive": 0.0,
+        "min": -0.00521242618560791,
+        "max": -0.0027649402618408203,
+        "episode_bootstrap_95_ci": [
+          -0.004016459453850985,
+          -0.0036463041789829734
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.003970645092151783,
+          -0.003677440610002069
+        ]
+      },
+      "retained_setup_sum_target_log_lift": {
+        "n": 32,
+        "mean": -0.008864142000675201,
+        "median": -0.009501993656158447,
+        "fraction_positive": 0.21875,
+        "min": -0.04683327674865723,
+        "max": 0.02443873882293701,
+        "episode_bootstrap_95_ci": [
+          -0.01410343861207366,
+          -0.0035463033244013814
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.014120260874430338,
+          -0.0024772015484896574
+        ]
+      },
+      "retained_setup_mean_target_log_lift": {
+        "n": 32,
+        "mean": -0.001623572415610397,
+        "median": -0.002109736204147339,
+        "fraction_positive": 0.21875,
+        "min": -0.00843048095703125,
+        "max": 0.003621697425842285,
+        "episode_bootstrap_95_ci": [
+          -0.00251686894073373,
+          -0.000748546481452195
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.0024965461222493375,
+          -0.0006242125807736611
+        ]
+      },
+      "loop_erased_path_target_log_lift": {
+        "n": 32,
+        "mean": -0.012691687792539597,
+        "median": -0.013529658317565918,
+        "fraction_positive": 0.1875,
+        "min": -0.050013184547424316,
+        "max": 0.02072298526763916,
+        "episode_bootstrap_95_ci": [
+          -0.01790015883743763,
+          -0.007331569865345956
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.017921613795416697,
+          -0.0063931411485393455
+        ]
+      },
+      "removed_loop_sum_target_log_lift": {
+        "n": 32,
+        "mean": -0.08944796025753021,
+        "median": -0.05850780010223389,
+        "fraction_positive": 0.03125,
+        "min": -0.42920970916748047,
+        "max": 0.029081225395202637,
+        "episode_bootstrap_95_ci": [
+          -0.12390857571735978,
+          -0.05921373553574087
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.12416152246296407,
+          -0.04843096435070038
+        ]
+      }
+    },
+    "action_role_descriptions": {
+      "walk": {
+        "n": 860,
+        "mean": -0.0024102583874103635,
+        "median": -0.0020679831504821777,
+        "fraction_positive": 0.3383720930232558,
+        "min": -0.06013345718383789,
+        "max": 0.027640819549560547
+      },
+      "push_onto_goal": {
+        "n": 33,
+        "mean": -0.003805294181361343,
+        "median": -0.0020793676376342773,
+        "fraction_positive": 0.06060606060606061,
+        "min": -0.014944076538085938,
+        "max": 0.0030946731567382812
+      },
+      "blocked": {
+        "n": 222,
+        "mean": -0.004198524329039428,
+        "median": -0.0040149688720703125,
+        "fraction_positive": 0.22072072072072071,
+        "min": -0.042662620544433594,
+        "max": 0.023438572883605957
+      },
+      "solving_push": {
+        "n": 32,
+        "mean": -0.003827545791864395,
+        "median": -0.003758668899536133,
+        "fraction_positive": 0.0,
+        "min": -0.00521242618560791,
+        "max": -0.0027649402618408203
+      },
+      "other_push": {
+        "n": 4,
+        "mean": -0.0035936832427978516,
+        "median": -0.0027447938919067383,
+        "fraction_positive": 0.0,
+        "min": -0.008228898048400879,
+        "max": -0.0006562471389770508
+      },
+      "push_off_goal": {
+        "n": 1,
+        "mean": -0.0011432170867919922,
+        "median": -0.0011432170867919922,
+        "fraction_positive": 0.0,
+        "min": -0.0011432170867919922,
+        "max": -0.0011432170867919922
+      }
+    },
+    "matched_success_failure": {
+      "groups": 90,
+      "success_transition_exposures": 153,
+      "unweighted_group_mean_lift_difference": -0.0014789446322788244,
+      "success_exposure_weighted_lift_difference": -0.0010264013888500428,
+      "fraction_groups_higher_on_success": 0.4888888888888889,
+      "caveat": "Matched four-frame observation/action/time, conditional realized outcome; batch and future context differ. Groups are correlated; no IID confidence claim."
+    },
+    "target_context": "Original frozen native28x64 target outputs; checkpoint meta-state held fixed for each original window",
+    "interpretation": "Summed target log lift is a path credit diagnostic, not the probability of a single deployable policy; targets depend on future context. Loop erasure labels a subset of actual actions, not an optimality proof.",
+    "optimizer_steps_taken": 0,
+    "shortest_actual_success": {
+      "episode": 54,
+      "length": 5,
+      "steps": [
+        {
+          "episode": 54,
+          "step": 0,
+          "steps_before_solve": 4,
+          "action": 1,
+          "action_name": "right",
+          "role": "push_onto_goal",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.25016307830810547,
+          "target_probability": 0.24970091879367828,
+          "target_logp_lift": -0.001849055290222168,
+          "advantage": 8.015743255615234,
+          "q_target": 8.05472183227539,
+          "taken_q": 0.03720498085021973,
+          "native_window": 0,
+          "offset_in_window": 0
+        },
+        {
+          "episode": 54,
+          "step": 1,
+          "steps_before_solve": 3,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24986116588115692,
+          "target_probability": 0.24966838955879211,
+          "target_logp_lift": -0.0007717609405517578,
+          "advantage": 8.463163375854492,
+          "q_target": 8.502203941345215,
+          "taken_q": 0.03732931613922119,
+          "native_window": 0,
+          "offset_in_window": 1
+        },
+        {
+          "episode": 54,
+          "step": 2,
+          "steps_before_solve": 2,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.25222527980804443,
+          "target_probability": 0.2498820722103119,
+          "target_logp_lift": -0.009333610534667969,
+          "advantage": 8.935807228088379,
+          "q_target": 8.974754333496094,
+          "taken_q": 0.03732931613922119,
+          "native_window": 0,
+          "offset_in_window": 2
+        },
+        {
+          "episode": 54,
+          "step": 3,
+          "steps_before_solve": 1,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2492460459470749,
+          "target_probability": 0.249616339802742,
+          "target_logp_lift": 0.0014846324920654297,
+          "advantage": 9.434473037719727,
+          "q_target": 9.473482131958008,
+          "taken_q": 0.03732931613922119,
+          "native_window": 0,
+          "offset_in_window": 3
+        },
+        {
+          "episode": 54,
+          "step": 4,
+          "steps_before_solve": 0,
+          "action": 1,
+          "action_name": "right",
+          "role": "solving_push",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2509109079837799,
+          "target_probability": 0.24981948733329773,
+          "target_logp_lift": -0.004359245300292969,
+          "advantage": 9.960835456848145,
+          "q_target": 10.0,
+          "taken_q": 0.037453651428222656,
+          "native_window": 0,
+          "offset_in_window": 4
+        }
+      ]
+    }
+  },
+  {
+    "case": "fixed_matched50k__seed2",
+    "episodes": 512,
+    "successful_episodes": 30,
+    "metrics": {
+      "whole_path_target_log_lift": {
+        "n": 30,
+        "mean": -0.7357993205388387,
+        "median": -0.5633711814880371,
+        "fraction_positive": 0.0,
+        "min": -2.0398757457733154,
+        "max": -0.060346364974975586,
+        "episode_bootstrap_95_ci": [
+          -0.9259917058547338,
+          -0.5677485180894535
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.9729167819023132,
+          -0.5691866278648376
+        ]
+      },
+      "setup_sum_target_log_lift": {
+        "n": 30,
+        "mean": -0.8071659684181214,
+        "median": -0.6398670077323914,
+        "fraction_positive": 0.0,
+        "min": -2.111273765563965,
+        "max": -0.14091205596923828,
+        "episode_bootstrap_95_ci": [
+          -0.9954004476467768,
+          -0.6397550073266031
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -1.044625665460314,
+          -0.6400165818631649
+        ]
+      },
+      "setup_mean_target_log_lift": {
+        "n": 30,
+        "mean": -0.031907932522396244,
+        "median": -0.029051179997622967,
+        "fraction_positive": 0.0,
+        "min": -0.05834925174713135,
+        "max": -0.013418691232800484,
+        "episode_bootstrap_95_ci": [
+          -0.036343203570383294,
+          -0.027682927362620836
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.03545898369823893,
+          -0.02755413103538255
+        ]
+      },
+      "final_push_target_log_lift": {
+        "n": 30,
+        "mean": 0.07136664787928264,
+        "median": 0.07101631164550781,
+        "fraction_positive": 1.0,
+        "min": 0.046103477478027344,
+        "max": 0.08738565444946289,
+        "episode_bootstrap_95_ci": [
+          0.06785412311553955,
+          0.07472437530755997
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          0.06817210038503012,
+          0.07473588374753792
+        ]
+      },
+      "retained_setup_sum_target_log_lift": {
+        "n": 30,
+        "mean": -0.19780007203420003,
+        "median": -0.1732279658317566,
+        "fraction_positive": 0.0,
+        "min": -0.6189429759979248,
+        "max": -0.05120372772216797,
+        "episode_bootstrap_95_ci": [
+          -0.24227469235658644,
+          -0.15985015044609707
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.22285948055131094,
+          -0.17866952825958532
+        ]
+      },
+      "retained_setup_mean_target_log_lift": {
+        "n": 30,
+        "mean": -0.03324173608173927,
+        "median": -0.030676057562232018,
+        "fraction_positive": 0.0,
+        "min": -0.0598759651184082,
+        "max": -0.008533954620361328,
+        "episode_bootstrap_95_ci": [
+          -0.038019469153756896,
+          -0.02829719962241749
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.038563710857490455,
+          -0.026631253887899227
+        ]
+      },
+      "loop_erased_path_target_log_lift": {
+        "n": 30,
+        "mean": -0.1264334241549174,
+        "median": -0.10662060976028442,
+        "fraction_positive": 0.06666666666666667,
+        "min": -0.5728394985198975,
+        "max": 0.03139793872833252,
+        "episode_bootstrap_95_ci": [
+          -0.1731169513861338,
+          -0.08674557228883109
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.1522891937310879,
+          -0.10546298963682992
+        ]
+      },
+      "removed_loop_sum_target_log_lift": {
+        "n": 30,
+        "mean": -0.6093658924102783,
+        "median": -0.48414409160614014,
+        "fraction_positive": 0.0,
+        "min": -1.8841941356658936,
+        "max": 0.0,
+        "episode_bootstrap_95_ci": [
+          -0.7889907283584277,
+          -0.45130684723456704
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.8461034766265324,
+          -0.4400535598397255
+        ]
+      }
+    },
+    "action_role_descriptions": {
+      "walk": {
+        "n": 712,
+        "mean": -0.025134912702474702,
+        "median": -0.019921958446502686,
+        "fraction_positive": 0.14325842696629212,
+        "min": -0.14490199089050293,
+        "max": 0.08282554149627686
+      },
+      "push_onto_goal": {
+        "n": 31,
+        "mean": -0.022578562459638043,
+        "median": -0.03179216384887695,
+        "fraction_positive": 0.1935483870967742,
+        "min": -0.0584716796875,
+        "max": 0.04391181468963623
+      },
+      "blocked": {
+        "n": 199,
+        "mean": -0.02821090113577531,
+        "median": -0.021550655364990234,
+        "fraction_positive": 0.1306532663316583,
+        "min": -0.12762892246246338,
+        "max": 0.02315843105316162
+      },
+      "solving_push": {
+        "n": 30,
+        "mean": 0.07136664787928264,
+        "median": 0.07101631164550781,
+        "fraction_positive": 1.0,
+        "min": 0.046103477478027344,
+        "max": 0.08738565444946289
+      },
+      "other_push": {
+        "n": 2,
+        "mean": 0.002485036849975586,
+        "median": 0.002485036849975586,
+        "fraction_positive": 0.5,
+        "min": -0.01763129234313965,
+        "max": 0.02260136604309082
+      },
+      "push_off_goal": {
+        "n": 1,
+        "mean": -0.009986400604248047,
+        "median": -0.009986400604248047,
+        "fraction_positive": 0.0,
+        "min": -0.009986400604248047,
+        "max": -0.009986400604248047
+      }
+    },
+    "matched_success_failure": {
+      "groups": 89,
+      "success_transition_exposures": 142,
+      "unweighted_group_mean_lift_difference": -0.01275937264945257,
+      "success_exposure_weighted_lift_difference": -0.00946019826334225,
+      "fraction_groups_higher_on_success": 0.29213483146067415,
+      "caveat": "Matched four-frame observation/action/time, conditional realized outcome; batch and future context differ. Groups are correlated; no IID confidence claim."
+    },
+    "target_context": "Original frozen native28x64 target outputs; checkpoint meta-state held fixed for each original window",
+    "interpretation": "Summed target log lift is a path credit diagnostic, not the probability of a single deployable policy; targets depend on future context. Loop erasure labels a subset of actual actions, not an optimality proof.",
+    "optimizer_steps_taken": 0,
+    "shortest_actual_success": {
+      "episode": 149,
+      "length": 7,
+      "steps": [
+        {
+          "episode": 149,
+          "step": 0,
+          "steps_before_solve": 6,
+          "action": 1,
+          "action_name": "right",
+          "role": "push_onto_goal",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.27149251103401184,
+          "target_probability": 0.2794961631298065,
+          "target_logp_lift": 0.02905404567718506,
+          "advantage": -22.836708068847656,
+          "q_target": 17.899364471435547,
+          "taken_q": 39.082252502441406,
+          "native_window": 0,
+          "offset_in_window": 0
+        },
+        {
+          "episode": 149,
+          "step": 1,
+          "steps_before_solve": 5,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24614430963993073,
+          "target_probability": 0.23481567203998566,
+          "target_logp_lift": -0.04711711406707764,
+          "advantage": -24.0090389251709,
+          "q_target": 16.725515365600586,
+          "taken_q": 39.058685302734375,
+          "native_window": 0,
+          "offset_in_window": 1
+        },
+        {
+          "episode": 149,
+          "step": 2,
+          "steps_before_solve": 4,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24441216886043549,
+          "target_probability": 0.2248886376619339,
+          "target_logp_lift": -0.08325064182281494,
+          "advantage": -25.1961669921875,
+          "q_target": 15.546756744384766,
+          "taken_q": 39.11549377441406,
+          "native_window": 0,
+          "offset_in_window": 2
+        },
+        {
+          "episode": 149,
+          "step": 3,
+          "steps_before_solve": 3,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24528004229068756,
+          "target_probability": 0.22712978720664978,
+          "target_logp_lift": -0.07687890529632568,
+          "advantage": -26.431777954101562,
+          "q_target": 14.304107666015625,
+          "taken_q": 39.11008071899414,
+          "native_window": 0,
+          "offset_in_window": 3
+        },
+        {
+          "episode": 149,
+          "step": 4,
+          "steps_before_solve": 2,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24705269932746887,
+          "target_probability": 0.23605307936668396,
+          "target_logp_lift": -0.045544981956481934,
+          "advantage": -27.810222625732422,
+          "q_target": 12.928074836730957,
+          "taken_q": 39.06177520751953,
+          "native_window": 0,
+          "offset_in_window": 4
+        },
+        {
+          "episode": 149,
+          "step": 5,
+          "steps_before_solve": 1,
+          "action": 1,
+          "action_name": "right",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2743438184261322,
+          "target_probability": 0.29803404211997986,
+          "target_logp_lift": 0.08282554149627686,
+          "advantage": -29.240510940551758,
+          "q_target": 11.502946853637695,
+          "taken_q": 39.088436126708984,
+          "native_window": 0,
+          "offset_in_window": 5
+        },
+        {
+          "episode": 149,
+          "step": 6,
+          "steps_before_solve": 0,
+          "action": 1,
+          "action_name": "right",
+          "role": "solving_push",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.27467289566993713,
+          "target_probability": 0.29771795868873596,
+          "target_logp_lift": 0.0805656909942627,
+          "advantage": -30.74408721923828,
+          "q_target": 10.0,
+          "taken_q": 39.08998107910156,
+          "native_window": 0,
+          "offset_in_window": 6
+        }
+      ]
+    }
+  },
+  {
+    "case": "fixed_original50k__seed0",
+    "episodes": 512,
+    "successful_episodes": 34,
+    "metrics": {
+      "whole_path_target_log_lift": {
+        "n": 34,
+        "mean": -0.11667876734453089,
+        "median": -0.10308617353439331,
+        "fraction_positive": 0.0,
+        "min": -0.36679089069366455,
+        "max": -0.002767324447631836,
+        "episode_bootstrap_95_ci": [
+          -0.14783569697071522,
+          -0.08812742347226424
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.13169806909251522,
+          -0.10560099611450967
+        ]
+      },
+      "setup_sum_target_log_lift": {
+        "n": 34,
+        "mean": -0.11119717710158404,
+        "median": -0.09756016731262207,
+        "fraction_positive": 0.029411764705882353,
+        "min": -0.36108291149139404,
+        "max": 0.002923727035522461,
+        "episode_bootstrap_95_ci": [
+          -0.1423698586576125,
+          -0.08263007472543157
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.1261686501900355,
+          -0.10016471587919763
+        ]
+      },
+      "setup_mean_target_log_lift": {
+        "n": 34,
+        "mean": -0.0031844148213755995,
+        "median": -0.00270382862072438,
+        "fraction_positive": 0.029411764705882353,
+        "min": -0.008075911551713943,
+        "max": 0.0003654658794403076,
+        "episode_bootstrap_95_ci": [
+          -0.003906581455906716,
+          -0.0025026181608315233
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.0037340054521337153,
+          -0.0026899449074710632
+        ]
+      },
+      "final_push_target_log_lift": {
+        "n": 34,
+        "mean": -0.005481590242946849,
+        "median": -0.005468904972076416,
+        "fraction_positive": 0.0,
+        "min": -0.005785584449768066,
+        "max": -0.004862427711486816,
+        "episode_bootstrap_95_ci": [
+          -0.005545891120153314,
+          -0.005411210393204409
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.005558675692807282,
+          -0.005421708611881032
+        ]
+      },
+      "retained_setup_sum_target_log_lift": {
+        "n": 34,
+        "mean": -0.005121718434726491,
+        "median": -0.00494617223739624,
+        "fraction_positive": 0.35294117647058826,
+        "min": -0.026331663131713867,
+        "max": 0.02214813232421875,
+        "episode_bootstrap_95_ci": [
+          -0.008768300010877497,
+          -0.0012992687961634476
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.008932872613271078,
+          -0.0028397676976103536
+        ]
+      },
+      "retained_setup_mean_target_log_lift": {
+        "n": 34,
+        "mean": -0.0008896696415510686,
+        "median": -0.0009339511452708393,
+        "fraction_positive": 0.35294117647058826,
+        "min": -0.0043279328383505344,
+        "max": 0.0036913554649800062,
+        "episode_bootstrap_95_ci": [
+          -0.001528149311985437,
+          -0.0002302678733351915
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.0016992474407223719,
+          -0.00043037602390964016
+        ]
+      },
+      "loop_erased_path_target_log_lift": {
+        "n": 34,
+        "mean": -0.01060330867767334,
+        "median": -0.010622859001159668,
+        "fraction_positive": 0.14705882352941177,
+        "min": -0.031719207763671875,
+        "max": 0.0170133113861084,
+        "episode_bootstrap_95_ci": [
+          -0.014247425601762884,
+          -0.0067745651392375735
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.014426542179925101,
+          -0.008324977513906118
+        ]
+      },
+      "removed_loop_sum_target_log_lift": {
+        "n": 34,
+        "mean": -0.10607545866685755,
+        "median": -0.10158848762512207,
+        "fraction_positive": 0.14705882352941177,
+        "min": -0.36546099185943604,
+        "max": 0.008545637130737305,
+        "episode_bootstrap_95_ci": [
+          -0.13784352085169624,
+          -0.07707131969578127
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.11968657389650204,
+          -0.0960850527412013
+        ]
+      }
+    },
+    "action_role_descriptions": {
+      "push_onto_goal": {
+        "n": 34,
+        "mean": -0.0044284147374770225,
+        "median": -0.0004076957702636719,
+        "fraction_positive": 0.47058823529411764,
+        "min": -0.01869499683380127,
+        "max": 0.002996206283569336
+      },
+      "walk": {
+        "n": 856,
+        "mean": -0.0025750472445354284,
+        "median": -0.0017047524452209473,
+        "fraction_positive": 0.4217289719626168,
+        "min": -0.03469276428222656,
+        "max": 0.016785144805908203
+      },
+      "blocked": {
+        "n": 242,
+        "mean": -0.005882899130671478,
+        "median": -0.0063010454177856445,
+        "fraction_positive": 0.15702479338842976,
+        "min": -0.026552200317382812,
+        "max": 0.02475893497467041
+      },
+      "solving_push": {
+        "n": 34,
+        "mean": -0.005481590242946849,
+        "median": -0.005468904972076416,
+        "fraction_positive": 0.0,
+        "min": -0.005785584449768066,
+        "max": -0.004862427711486816
+      },
+      "other_push": {
+        "n": 2,
+        "mean": -0.0011179447174072266,
+        "median": -0.0011179447174072266,
+        "fraction_positive": 0.0,
+        "min": -0.001964569091796875,
+        "max": -0.0002713203430175781
+      }
+    },
+    "matched_success_failure": {
+      "groups": 114,
+      "success_transition_exposures": 176,
+      "unweighted_group_mean_lift_difference": -0.0016012625976922442,
+      "success_exposure_weighted_lift_difference": -0.002353200517302369,
+      "fraction_groups_higher_on_success": 0.4649122807017544,
+      "caveat": "Matched four-frame observation/action/time, conditional realized outcome; batch and future context differ. Groups are correlated; no IID confidence claim."
+    },
+    "target_context": "Original frozen native28x64 target outputs; checkpoint meta-state held fixed for each original window",
+    "interpretation": "Summed target log lift is a path credit diagnostic, not the probability of a single deployable policy; targets depend on future context. Loop erasure labels a subset of actual actions, not an optimality proof.",
+    "optimizer_steps_taken": 0,
+    "shortest_actual_success": {
+      "episode": 102,
+      "length": 7,
+      "steps": [
+        {
+          "episode": 102,
+          "step": 0,
+          "steps_before_solve": 6,
+          "action": 1,
+          "action_name": "right",
+          "role": "push_onto_goal",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2491147220134735,
+          "target_probability": 0.2493443340063095,
+          "target_logp_lift": 0.0009213685989379883,
+          "advantage": 7.17568302154541,
+          "q_target": 7.232623100280762,
+          "taken_q": 0.06731951236724854,
+          "native_window": 0,
+          "offset_in_window": 0
+        },
+        {
+          "episode": 102,
+          "step": 1,
+          "steps_before_solve": 5,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24872148036956787,
+          "target_probability": 0.24962663650512695,
+          "target_logp_lift": 0.003632664680480957,
+          "advantage": 7.577075004577637,
+          "q_target": 7.634658336639404,
+          "taken_q": 0.07034838199615479,
+          "native_window": 0,
+          "offset_in_window": 1
+        },
+        {
+          "episode": 102,
+          "step": 2,
+          "steps_before_solve": 4,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.25258055329322815,
+          "target_probability": 0.24988093972206116,
+          "target_logp_lift": -0.010745644569396973,
+          "advantage": 7.999111652374268,
+          "q_target": 8.057573318481445,
+          "taken_q": 0.06965386867523193,
+          "native_window": 0,
+          "offset_in_window": 2
+        },
+        {
+          "episode": 102,
+          "step": 3,
+          "steps_before_solve": 3,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24903815984725952,
+          "target_probability": 0.24965567886829376,
+          "target_logp_lift": 0.0024765729904174805,
+          "advantage": 8.445473670959473,
+          "q_target": 8.505694389343262,
+          "taken_q": 0.07357120513916016,
+          "native_window": 0,
+          "offset_in_window": 3
+        },
+        {
+          "episode": 102,
+          "step": 4,
+          "steps_before_solve": 2,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": false,
+          "policy_probability": 0.24851015210151672,
+          "target_probability": 0.2496154010295868,
+          "target_logp_lift": 0.004437685012817383,
+          "advantage": 8.916081428527832,
+          "q_target": 8.978785514831543,
+          "taken_q": 0.07667219638824463,
+          "native_window": 0,
+          "offset_in_window": 4
+        },
+        {
+          "episode": 102,
+          "step": 5,
+          "steps_before_solve": 1,
+          "action": 0,
+          "action_name": "up",
+          "role": "walk",
+          "retained_after_loop_erasure": false,
+          "policy_probability": 0.2503795027732849,
+          "target_probability": 0.24965934455394745,
+          "target_logp_lift": -0.0028803348541259766,
+          "advantage": 9.412178993225098,
+          "q_target": 9.47533893585205,
+          "taken_q": 0.07369768619537354,
+          "native_window": 0,
+          "offset_in_window": 5
+        },
+        {
+          "episode": 102,
+          "step": 6,
+          "steps_before_solve": 0,
+          "action": 1,
+          "action_name": "right",
+          "role": "solving_push",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2481134831905365,
+          "target_probability": 0.24670547246932983,
+          "target_logp_lift": -0.005691051483154297,
+          "advantage": 9.934590339660645,
+          "q_target": 10.0,
+          "taken_q": 0.07705223560333252,
+          "native_window": 0,
+          "offset_in_window": 6
+        }
+      ]
+    }
+  },
+  {
+    "case": "fixed_original50k__seed1",
+    "episodes": 512,
+    "successful_episodes": 31,
+    "metrics": {
+      "whole_path_target_log_lift": {
+        "n": 31,
+        "mean": -0.13661501099986414,
+        "median": -0.10922098159790039,
+        "fraction_positive": 0.0,
+        "min": -0.3629612922668457,
+        "max": -0.016979098320007324,
+        "episode_bootstrap_95_ci": [
+          -0.1724566392360195,
+          -0.10297006637819353
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.18851842703642668,
+          -0.0841650158692809
+        ]
+      },
+      "setup_sum_target_log_lift": {
+        "n": 31,
+        "mean": -0.1312988688868861,
+        "median": -0.10390579700469971,
+        "fraction_positive": 0.0,
+        "min": -0.35713326930999756,
+        "max": -0.011368393898010254,
+        "episode_bootstrap_95_ci": [
+          -0.1671531048513228,
+          -0.09761325784267919
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.18329025639428032,
+          -0.07872913212611757
+        ]
+      },
+      "setup_mean_target_log_lift": {
+        "n": 31,
+        "mean": -0.0038772518295914896,
+        "median": -0.0031815648544579744,
+        "fraction_positive": 0.0,
+        "min": -0.009023363701999187,
+        "max": -0.0017035814234986901,
+        "episode_bootstrap_95_ci": [
+          -0.004560034237651815,
+          -0.0032709840030762396
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.004546360654457074,
+          -0.00333118944860568
+        ]
+      },
+      "final_push_target_log_lift": {
+        "n": 31,
+        "mean": -0.005316142112978043,
+        "median": -0.005406498908996582,
+        "fraction_positive": 0.0,
+        "min": -0.005929827690124512,
+        "max": -0.004121899604797363,
+        "episode_bootstrap_95_ci": [
+          -0.005497882635362686,
+          -0.005116454824324578
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.005478931789596875,
+          -0.0052003984534463215
+        ]
+      },
+      "retained_setup_sum_target_log_lift": {
+        "n": 31,
+        "mean": -0.018180401094498172,
+        "median": -0.013862848281860352,
+        "fraction_positive": 0.0,
+        "min": -0.061374664306640625,
+        "max": -0.004365205764770508,
+        "episode_bootstrap_95_ci": [
+          -0.02345566191980916,
+          -0.013821029086266796
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.023541424009535048,
+          -0.013150482858345766
+        ]
+      },
+      "retained_setup_mean_target_log_lift": {
+        "n": 31,
+        "mean": -0.0029830629956127414,
+        "median": -0.002473294734954834,
+        "fraction_positive": 0.0,
+        "min": -0.009248733520507812,
+        "max": -0.000727534294128418,
+        "episode_bootstrap_95_ci": [
+          -0.0037541534342791795,
+          -0.002340692331762834
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.004064112898263642,
+          -0.002269305543701068
+        ]
+      },
+      "loop_erased_path_target_log_lift": {
+        "n": 31,
+        "mean": -0.023496543207476215,
+        "median": -0.01926898956298828,
+        "fraction_positive": 0.0,
+        "min": -0.06677615642547607,
+        "max": -0.00982522964477539,
+        "episode_bootstrap_95_ci": [
+          -0.02870818107358871,
+          -0.019187614610118253
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.028866852031034583,
+          -0.018461275845766068
+        ]
+      },
+      "removed_loop_sum_target_log_lift": {
+        "n": 31,
+        "mean": -0.11311846779238793,
+        "median": -0.0803217887878418,
+        "fraction_positive": 0.0,
+        "min": -0.341902494430542,
+        "max": 0.0,
+        "episode_bootstrap_95_ci": [
+          -0.14891341866985444,
+          -0.07993030144322304
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.1618116236154354,
+          -0.06368905125242291
+        ]
+      }
+    },
+    "action_role_descriptions": {
+      "walk": {
+        "n": 867,
+        "mean": -0.003516483471880322,
+        "median": -0.0030165910720825195,
+        "fraction_positive": 0.15340253748558247,
+        "min": -0.028590798377990723,
+        "max": 0.007979989051818848
+      },
+      "push_onto_goal": {
+        "n": 33,
+        "mean": -0.002657619389620694,
+        "median": -0.0029120445251464844,
+        "fraction_positive": 0.0,
+        "min": -0.009758949279785156,
+        "max": -0.00020623207092285156
+      },
+      "blocked": {
+        "n": 223,
+        "mean": -0.004091254798820735,
+        "median": -0.0038437843322753906,
+        "fraction_positive": 0.07623318385650224,
+        "min": -0.02075207233428955,
+        "max": 0.004549503326416016
+      },
+      "solving_push": {
+        "n": 31,
+        "mean": -0.005316142112978043,
+        "median": -0.005406498908996582,
+        "fraction_positive": 0.0,
+        "min": -0.005929827690124512,
+        "max": -0.004121899604797363
+      },
+      "other_push": {
+        "n": 4,
+        "mean": -0.004332154989242554,
+        "median": -0.0034798383712768555,
+        "fraction_positive": 0.0,
+        "min": -0.007879853248596191,
+        "max": -0.0024890899658203125
+      },
+      "push_off_goal": {
+        "n": 2,
+        "mean": -0.002046942710876465,
+        "median": -0.002046942710876465,
+        "fraction_positive": 0.5,
+        "min": -0.004094362258911133,
+        "max": 4.76837158203125e-07
+      }
+    },
+    "matched_success_failure": {
+      "groups": 93,
+      "success_transition_exposures": 156,
+      "unweighted_group_mean_lift_difference": -0.002220186922952898,
+      "success_exposure_weighted_lift_difference": -0.0020174414825043833,
+      "fraction_groups_higher_on_success": 0.43010752688172044,
+      "caveat": "Matched four-frame observation/action/time, conditional realized outcome; batch and future context differ. Groups are correlated; no IID confidence claim."
+    },
+    "target_context": "Original frozen native28x64 target outputs; checkpoint meta-state held fixed for each original window",
+    "interpretation": "Summed target log lift is a path credit diagnostic, not the probability of a single deployable policy; targets depend on future context. Loop erasure labels a subset of actual actions, not an optimality proof.",
+    "optimizer_steps_taken": 0,
+    "shortest_actual_success": {
+      "episode": 54,
+      "length": 5,
+      "steps": [
+        {
+          "episode": 54,
+          "step": 0,
+          "steps_before_solve": 4,
+          "action": 1,
+          "action_name": "right",
+          "role": "push_onto_goal",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2507938742637634,
+          "target_probability": 0.2497585266828537,
+          "target_logp_lift": -0.004136800765991211,
+          "advantage": 7.993556499481201,
+          "q_target": 8.065800666809082,
+          "taken_q": 0.06580674648284912,
+          "native_window": 0,
+          "offset_in_window": 0
+        },
+        {
+          "episode": 54,
+          "step": 1,
+          "steps_before_solve": 3,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2502075433731079,
+          "target_probability": 0.2496769279241562,
+          "target_logp_lift": -0.0021228790283203125,
+          "advantage": 8.42962646484375,
+          "q_target": 8.511340141296387,
+          "taken_q": 0.07357120513916016,
+          "native_window": 0,
+          "offset_in_window": 1
+        },
+        {
+          "episode": 54,
+          "step": 2,
+          "steps_before_solve": 2,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.250509649515152,
+          "target_probability": 0.24970810115337372,
+          "target_logp_lift": -0.003204822540283203,
+          "advantage": 8.892915725708008,
+          "q_target": 8.981718063354492,
+          "taken_q": 0.0800313949584961,
+          "native_window": 0,
+          "offset_in_window": 2
+        },
+        {
+          "episode": 54,
+          "step": 3,
+          "steps_before_solve": 1,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2505471706390381,
+          "target_probability": 0.24967750906944275,
+          "target_logp_lift": -0.0034770965576171875,
+          "advantage": 9.371722221374512,
+          "q_target": 9.476584434509277,
+          "taken_q": 0.0967780351638794,
+          "native_window": 0,
+          "offset_in_window": 3
+        },
+        {
+          "episode": 54,
+          "step": 4,
+          "steps_before_solve": 0,
+          "action": 1,
+          "action_name": "right",
+          "role": "solving_push",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.25055333971977234,
+          "target_probability": 0.24908560514450073,
+          "target_logp_lift": -0.005875229835510254,
+          "advantage": 9.893771171569824,
+          "q_target": 10.0,
+          "taken_q": 0.10869944095611572,
+          "native_window": 0,
+          "offset_in_window": 4
+        }
+      ]
+    }
+  },
+  {
+    "case": "fixed_original50k__seed2",
+    "episodes": 512,
+    "successful_episodes": 36,
+    "metrics": {
+      "whole_path_target_log_lift": {
+        "n": 36,
+        "mean": -1.3093481659889221,
+        "median": -1.1114651560783386,
+        "fraction_positive": 0.0,
+        "min": -2.604018211364746,
+        "max": -0.3050285577774048,
+        "episode_bootstrap_95_ci": [
+          -1.5172261368069384,
+          -1.1095955977009404
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -1.5010206209495662,
+          -1.154540439661645
+        ]
+      },
+      "setup_sum_target_log_lift": {
+        "n": 36,
+        "mean": -1.2283625735176935,
+        "median": -1.0299290418624878,
+        "fraction_positive": 0.0,
+        "min": -2.520988941192627,
+        "max": -0.22449982166290283,
+        "episode_bootstrap_95_ci": [
+          -1.4360647867951128,
+          -1.0288386113113828
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -1.4194554924565765,
+          -1.0734000287096568
+        ]
+      },
+      "setup_mean_target_log_lift": {
+        "n": 36,
+        "mean": -0.03959799190569255,
+        "median": -0.037613414227962494,
+        "fraction_positive": 0.0,
+        "min": -0.05186110734939575,
+        "max": -0.02843908593058586,
+        "episode_bootstrap_95_ci": [
+          -0.042044690052150856,
+          -0.03721737304003909
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.04138670471711232,
+          -0.0376461513724291
+        ]
+      },
+      "final_push_target_log_lift": {
+        "n": 36,
+        "mean": -0.08098559578259786,
+        "median": -0.08051818609237671,
+        "fraction_positive": 0.0,
+        "min": -0.08518946170806885,
+        "max": -0.07843255996704102,
+        "episode_bootstrap_95_ci": [
+          -0.08153487129343881,
+          -0.08046688536802928
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.08138901657528347,
+          -0.08055683377307732
+        ]
+      },
+      "retained_setup_sum_target_log_lift": {
+        "n": 36,
+        "mean": -0.2790342933601803,
+        "median": -0.24708795547485352,
+        "fraction_positive": 0.0,
+        "min": -0.6372343301773071,
+        "max": -0.12385845184326172,
+        "episode_bootstrap_95_ci": [
+          -0.3158740460044808,
+          -0.24520391896367075
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.305115635905947,
+          -0.26001633322516154
+        ]
+      },
+      "retained_setup_mean_target_log_lift": {
+        "n": 36,
+        "mean": -0.04257187283494406,
+        "median": -0.04076648689806461,
+        "fraction_positive": 0.0,
+        "min": -0.06171289086341858,
+        "max": -0.028066635131835938,
+        "episode_bootstrap_95_ci": [
+          -0.04548502855468541,
+          -0.03980955568323326
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.0450082765892148,
+          -0.04025919793971947
+        ]
+      },
+      "loop_erased_path_target_log_lift": {
+        "n": 36,
+        "mean": -0.36001988914277816,
+        "median": -0.3268858790397644,
+        "fraction_positive": 0.0,
+        "min": -0.7159819602966309,
+        "max": -0.20388245582580566,
+        "episode_bootstrap_95_ci": [
+          -0.3969460635549492,
+          -0.3260556293858422
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.38608443147392685,
+          -0.3408929026404092
+        ]
+      },
+      "removed_loop_sum_target_log_lift": {
+        "n": 36,
+        "mean": -0.9493282834688822,
+        "median": -0.8078181147575378,
+        "fraction_positive": 0.0,
+        "min": -2.0483345985412598,
+        "max": 0.0,
+        "episode_bootstrap_95_ci": [
+          -1.1485088844266202,
+          -0.7581236520575152
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -1.1199214652884841,
+          -0.8064912012645177
+        ]
+      }
+    },
+    "action_role_descriptions": {
+      "push_onto_goal": {
+        "n": 37,
+        "mean": -0.041151787783648516,
+        "median": -0.03893446922302246,
+        "fraction_positive": 0.0,
+        "min": -0.054717421531677246,
+        "max": -0.025803327560424805
+      },
+      "walk": {
+        "n": 938,
+        "mean": -0.03611816971032604,
+        "median": -0.03367882966995239,
+        "fraction_positive": 0.005330490405117271,
+        "min": -0.08536422252655029,
+        "max": 0.005770444869995117
+      },
+      "blocked": {
+        "n": 244,
+        "mean": -0.035464059133998686,
+        "median": -0.034671783447265625,
+        "fraction_positive": 0.0,
+        "min": -0.0733487606048584,
+        "max": -0.009968757629394531
+      },
+      "solving_push": {
+        "n": 36,
+        "mean": -0.08098559578259786,
+        "median": -0.08051818609237671,
+        "fraction_positive": 0.0,
+        "min": -0.08518946170806885,
+        "max": -0.07843255996704102
+      },
+      "other_push": {
+        "n": 4,
+        "mean": -0.035953640937805176,
+        "median": -0.0338401198387146,
+        "fraction_positive": 0.0,
+        "min": -0.04866206645965576,
+        "max": -0.027472257614135742
+      },
+      "push_off_goal": {
+        "n": 1,
+        "mean": -0.022548317909240723,
+        "median": -0.022548317909240723,
+        "fraction_positive": 0.0,
+        "min": -0.022548317909240723,
+        "max": -0.022548317909240723
+      }
+    },
+    "matched_success_failure": {
+      "groups": 120,
+      "success_transition_exposures": 190,
+      "unweighted_group_mean_lift_difference": -0.005800824174642422,
+      "success_exposure_weighted_lift_difference": -0.005414445901878854,
+      "fraction_groups_higher_on_success": 0.36666666666666664,
+      "caveat": "Matched four-frame observation/action/time, conditional realized outcome; batch and future context differ. Groups are correlated; no IID confidence claim."
+    },
+    "target_context": "Original frozen native28x64 target outputs; checkpoint meta-state held fixed for each original window",
+    "interpretation": "Summed target log lift is a path credit diagnostic, not the probability of a single deployable policy; targets depend on future context. Loop erasure labels a subset of actual actions, not an optimality proof.",
+    "optimizer_steps_taken": 0,
+    "shortest_actual_success": {
+      "episode": 149,
+      "length": 7,
+      "steps": [
+        {
+          "episode": 149,
+          "step": 0,
+          "steps_before_solve": 6,
+          "action": 1,
+          "action_name": "right",
+          "role": "push_onto_goal",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2549370527267456,
+          "target_probability": 0.24485383927822113,
+          "target_logp_lift": -0.04035520553588867,
+          "advantage": 5.507852077484131,
+          "q_target": 7.831158638000488,
+          "taken_q": 2.1628572940826416,
+          "native_window": 0,
+          "offset_in_window": 0
+        },
+        {
+          "episode": 149,
+          "step": 1,
+          "steps_before_solve": 5,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24831071496009827,
+          "target_probability": 0.24112285673618317,
+          "target_logp_lift": -0.029374361038208008,
+          "advantage": 5.791563034057617,
+          "q_target": 8.139361381530762,
+          "taken_q": 2.1824259757995605,
+          "native_window": 0,
+          "offset_in_window": 1
+        },
+        {
+          "episode": 149,
+          "step": 2,
+          "steps_before_solve": 4,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24857839941978455,
+          "target_probability": 0.2447620928287506,
+          "target_logp_lift": -0.015471577644348145,
+          "advantage": 6.123580455780029,
+          "q_target": 8.474032402038574,
+          "taken_q": 2.194523572921753,
+          "native_window": 0,
+          "offset_in_window": 2
+        },
+        {
+          "episode": 149,
+          "step": 3,
+          "steps_before_solve": 3,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24968518316745758,
+          "target_probability": 0.24369238317012787,
+          "target_logp_lift": -0.024294137954711914,
+          "advantage": 6.473187446594238,
+          "q_target": 8.826712608337402,
+          "taken_q": 2.198779344558716,
+          "native_window": 0,
+          "offset_in_window": 3
+        },
+        {
+          "episode": 149,
+          "step": 4,
+          "steps_before_solve": 2,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24933694303035736,
+          "target_probability": 0.23750771582126617,
+          "target_logp_lift": -0.04860508441925049,
+          "advantage": 6.848451614379883,
+          "q_target": 9.190552711486816,
+          "taken_q": 2.1715471744537354,
+          "native_window": 0,
+          "offset_in_window": 4
+        },
+        {
+          "episode": 149,
+          "step": 5,
+          "steps_before_solve": 1,
+          "action": 1,
+          "action_name": "right",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2509327232837677,
+          "target_probability": 0.23481206595897675,
+          "target_logp_lift": -0.0663994550704956,
+          "advantage": 7.258965492248535,
+          "q_target": 9.583659172058105,
+          "taken_q": 2.162640333175659,
+          "native_window": 0,
+          "offset_in_window": 5
+        },
+        {
+          "episode": 149,
+          "step": 6,
+          "steps_before_solve": 0,
+          "action": 1,
+          "action_name": "right",
+          "role": "solving_push",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2508581876754761,
+          "target_probability": 0.23144890367984772,
+          "target_logp_lift": -0.08052873611450195,
+          "advantage": 7.695866584777832,
+          "q_target": 10.0,
+          "taken_q": 2.136643409729004,
+          "native_window": 0,
+          "offset_in_window": 6
+        }
+      ]
+    }
+  },
+  {
+    "case": "fixed_uniform200k__seed0",
+    "episodes": 512,
+    "successful_episodes": 34,
+    "metrics": {
+      "whole_path_target_log_lift": {
+        "n": 34,
+        "mean": -0.30561545666526346,
+        "median": -0.27574974298477173,
+        "fraction_positive": 0.0,
+        "min": -0.8751518726348877,
+        "max": -0.027529239654541016,
+        "episode_bootstrap_95_ci": [
+          -0.3772133184706464,
+          -0.2376620996524306
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.39601470571139763,
+          -0.23695056578692267
+        ]
+      },
+      "setup_sum_target_log_lift": {
+        "n": 34,
+        "mean": -0.3059750304502599,
+        "median": -0.28076958656311035,
+        "fraction_positive": 0.0,
+        "min": -0.8713428974151611,
+        "max": -0.024613261222839355,
+        "episode_bootstrap_95_ci": [
+          -0.37753544370917713,
+          -0.23797776716596938
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.39624778308250286,
+          -0.2377923123156413
+        ]
+      },
+      "setup_mean_target_log_lift": {
+        "n": 34,
+        "mean": -0.01061491486753392,
+        "median": -0.008625288028270006,
+        "fraction_positive": 0.0,
+        "min": -0.022498900070786476,
+        "max": -0.002461326075717807,
+        "episode_bootstrap_95_ci": [
+          -0.012659362844287364,
+          -0.008728451096206246
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.012836487718132875,
+          -0.008513212223096778
+        ]
+      },
+      "final_push_target_log_lift": {
+        "n": 34,
+        "mean": 0.0003595737849964815,
+        "median": -0.00013065338134765625,
+        "fraction_positive": 0.5,
+        "min": -0.009631872177124023,
+        "max": 0.012889385223388672,
+        "episode_bootstrap_95_ci": [
+          -0.0015923614011091344,
+          0.0023720813148161942
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.0006823676866885372,
+          0.0017392949132845658
+        ]
+      },
+      "retained_setup_sum_target_log_lift": {
+        "n": 34,
+        "mean": -0.0600550840882694,
+        "median": -0.040307581424713135,
+        "fraction_positive": 0.0,
+        "min": -0.231620192527771,
+        "max": -0.003220081329345703,
+        "episode_bootstrap_95_ci": [
+          -0.07943663588341544,
+          -0.043300142358331115
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.07963681820377191,
+          -0.04399226610397184
+        ]
+      },
+      "retained_setup_mean_target_log_lift": {
+        "n": 34,
+        "mean": -0.011317354989895487,
+        "median": -0.006691396236419678,
+        "fraction_positive": 0.0,
+        "min": -0.03213587403297424,
+        "max": -0.0005366802215576172,
+        "episode_bootstrap_95_ci": [
+          -0.01442914406019126,
+          -0.008430184160790626
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.014217119579876049,
+          -0.008649700194079074
+        ]
+      },
+      "loop_erased_path_target_log_lift": {
+        "n": 34,
+        "mean": -0.05969551030327292,
+        "median": -0.03911328315734863,
+        "fraction_positive": 0.0,
+        "min": -0.22903811931610107,
+        "max": -0.006803035736083984,
+        "episode_bootstrap_95_ci": [
+          -0.07909638680079405,
+          -0.042883878858650436
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.07992520489725649,
+          -0.04274554021896854
+        ]
+      },
+      "removed_loop_sum_target_log_lift": {
+        "n": 34,
+        "mean": -0.24591994636199055,
+        "median": -0.21467649936676025,
+        "fraction_positive": 0.0,
+        "min": -0.85652756690979,
+        "max": -0.008509278297424316,
+        "episode_bootstrap_95_ci": [
+          -0.3145008666550412,
+          -0.18287950850584936
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.33141634577796575,
+          -0.18220042459892505
+        ]
+      }
+    },
+    "action_role_descriptions": {
+      "walk": {
+        "n": 826,
+        "mean": -0.010232742415790697,
+        "median": -0.007801711559295654,
+        "fraction_positive": 0.13317191283292978,
+        "min": -0.10234642028808594,
+        "max": 0.02850961685180664
+      },
+      "blocked": {
+        "n": 209,
+        "mean": -0.00784869000101774,
+        "median": -0.007119655609130859,
+        "fraction_positive": 0.20574162679425836,
+        "min": -0.08123540878295898,
+        "max": 0.02640819549560547
+      },
+      "push_onto_goal": {
+        "n": 35,
+        "mean": -0.008802437782287597,
+        "median": -0.006632804870605469,
+        "fraction_positive": 0.0,
+        "min": -0.018924713134765625,
+        "max": -0.004239201545715332
+      },
+      "solving_push": {
+        "n": 34,
+        "mean": 0.0003595737849964815,
+        "median": -0.00013065338134765625,
+        "fraction_positive": 0.5,
+        "min": -0.009631872177124023,
+        "max": 0.012889385223388672
+      },
+      "push_off_goal": {
+        "n": 1,
+        "mean": 0.00942683219909668,
+        "median": 0.00942683219909668,
+        "fraction_positive": 1.0,
+        "min": 0.00942683219909668,
+        "max": 0.00942683219909668
+      },
+      "other_push": {
+        "n": 2,
+        "mean": -0.005935549736022949,
+        "median": -0.005935549736022949,
+        "fraction_positive": 0.0,
+        "min": -0.006316065788269043,
+        "max": -0.0055550336837768555
+      }
+    },
+    "matched_success_failure": {
+      "groups": 117,
+      "success_transition_exposures": 177,
+      "unweighted_group_mean_lift_difference": -0.004480231381287061,
+      "success_exposure_weighted_lift_difference": -0.004960014315055173,
+      "fraction_groups_higher_on_success": 0.39316239316239315,
+      "caveat": "Matched four-frame observation/action/time, conditional realized outcome; batch and future context differ. Groups are correlated; no IID confidence claim."
+    },
+    "target_context": "Original frozen native28x64 target outputs; checkpoint meta-state held fixed for each original window",
+    "interpretation": "Summed target log lift is a path credit diagnostic, not the probability of a single deployable policy; targets depend on future context. Loop erasure labels a subset of actual actions, not an optimality proof.",
+    "optimizer_steps_taken": 0,
+    "shortest_actual_success": {
+      "episode": 102,
+      "length": 7,
+      "steps": [
+        {
+          "episode": 102,
+          "step": 0,
+          "steps_before_solve": 6,
+          "action": 1,
+          "action_name": "right",
+          "role": "push_onto_goal",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2505892515182495,
+          "target_probability": 0.24951395392417908,
+          "target_logp_lift": -0.004300355911254883,
+          "advantage": 7.15236234664917,
+          "q_target": 7.384079933166504,
+          "taken_q": 0.29150521755218506,
+          "native_window": 0,
+          "offset_in_window": 0
+        },
+        {
+          "episode": 102,
+          "step": 1,
+          "steps_before_solve": 5,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2535038888454437,
+          "target_probability": 0.2499605119228363,
+          "target_logp_lift": -0.01407623291015625,
+          "advantage": 7.499165058135986,
+          "q_target": 7.784053802490234,
+          "taken_q": 0.3591654300689697,
+          "native_window": 0,
+          "offset_in_window": 1
+        },
+        {
+          "episode": 102,
+          "step": 2,
+          "steps_before_solve": 4,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2455325871706009,
+          "target_probability": 0.2490898072719574,
+          "target_logp_lift": 0.014383792877197266,
+          "advantage": 7.8541460037231445,
+          "q_target": 8.195395469665527,
+          "taken_q": 0.4188671112060547,
+          "native_window": 0,
+          "offset_in_window": 2
+        },
+        {
+          "episode": 102,
+          "step": 3,
+          "steps_before_solve": 3,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2535560429096222,
+          "target_probability": 0.25001052021980286,
+          "target_logp_lift": -0.014081835746765137,
+          "advantage": 8.086634635925293,
+          "q_target": 8.627476692199707,
+          "taken_q": 0.6680611371994019,
+          "native_window": 0,
+          "offset_in_window": 3
+        },
+        {
+          "episode": 102,
+          "step": 4,
+          "steps_before_solve": 2,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": false,
+          "policy_probability": 0.2530496120452881,
+          "target_probability": 0.24975480139255524,
+          "target_logp_lift": -0.013105988502502441,
+          "advantage": 8.192037582397461,
+          "q_target": 9.05952262878418,
+          "taken_q": 1.0352025032043457,
+          "native_window": 0,
+          "offset_in_window": 4
+        },
+        {
+          "episode": 102,
+          "step": 5,
+          "steps_before_solve": 1,
+          "action": 0,
+          "action_name": "up",
+          "role": "walk",
+          "retained_after_loop_erasure": false,
+          "policy_probability": 0.24998155236244202,
+          "target_probability": 0.2495783269405365,
+          "target_logp_lift": -0.0016143321990966797,
+          "advantage": 8.63482666015625,
+          "q_target": 9.517733573913574,
+          "taken_q": 1.072288990020752,
+          "native_window": 0,
+          "offset_in_window": 5
+        },
+        {
+          "episode": 102,
+          "step": 6,
+          "steps_before_solve": 0,
+          "action": 1,
+          "action_name": "right",
+          "role": "solving_push",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.25415709614753723,
+          "target_probability": 0.2554989457130432,
+          "target_logp_lift": 0.005265712738037109,
+          "advantage": 8.752362251281738,
+          "q_target": 10.0,
+          "taken_q": 1.4535329341888428,
+          "native_window": 0,
+          "offset_in_window": 6
+        }
+      ]
+    }
+  },
+  {
+    "case": "fixed_uniform200k__seed1",
+    "episodes": 512,
+    "successful_episodes": 31,
+    "metrics": {
+      "whole_path_target_log_lift": {
+        "n": 31,
+        "mean": -0.15218475557142688,
+        "median": -0.119026780128479,
+        "fraction_positive": 0.0,
+        "min": -0.4030017852783203,
+        "max": -0.012444376945495605,
+        "episode_bootstrap_95_ci": [
+          -0.19127141737168835,
+          -0.11423640626092112
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.20619161369349506,
+          -0.0934274485616973
+        ]
+      },
+      "setup_sum_target_log_lift": {
+        "n": 31,
+        "mean": -0.1469042416541807,
+        "median": -0.11356699466705322,
+        "fraction_positive": 0.0,
+        "min": -0.39754045009613037,
+        "max": -0.006820201873779297,
+        "episode_bootstrap_95_ci": [
+          -0.18602880672101052,
+          -0.10893614599781652
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.2009584129565471,
+          -0.08807190981778232
+        ]
+      },
+      "setup_mean_target_log_lift": {
+        "n": 31,
+        "mean": -0.004188812521827076,
+        "median": -0.00340099330060184,
+        "fraction_positive": 0.0,
+        "min": -0.01024635974317789,
+        "max": -0.0017050504684448242,
+        "episode_bootstrap_95_ci": [
+          -0.005012560134843713,
+          -0.0034348202198030307
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.004944607923629091,
+          -0.0035613908187007983
+        ]
+      },
+      "final_push_target_log_lift": {
+        "n": 31,
+        "mean": -0.005280513917246173,
+        "median": -0.005375862121582031,
+        "fraction_positive": 0.0,
+        "min": -0.005643606185913086,
+        "max": -0.004056453704833984,
+        "episode_bootstrap_95_ci": [
+          -0.005383842222152218,
+          -0.005156430217527574
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.005350280160253698,
+          -0.005217347826276507
+        ]
+      },
+      "retained_setup_sum_target_log_lift": {
+        "n": 31,
+        "mean": -0.018885227941697644,
+        "median": -0.014850616455078125,
+        "fraction_positive": 0.0,
+        "min": -0.062496304512023926,
+        "max": -0.0012121200561523438,
+        "episode_bootstrap_95_ci": [
+          -0.024517756892788796,
+          -0.014076266365666546
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.025252499888020176,
+          -0.012126233296261902
+        ]
+      },
+      "retained_setup_mean_target_log_lift": {
+        "n": 31,
+        "mean": -0.0028997967507870446,
+        "median": -0.0023074448108673096,
+        "fraction_positive": 0.0,
+        "min": -0.00984928011894226,
+        "max": -0.00030303001403808594,
+        "episode_bootstrap_95_ci": [
+          -0.00366937241445656,
+          -0.0022455607711773127
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.003965237746015191,
+          -0.0020070528840549053
+        ]
+      },
+      "loop_erased_path_target_log_lift": {
+        "n": 31,
+        "mean": -0.024165741858943816,
+        "median": -0.020294189453125,
+        "fraction_positive": 0.0,
+        "min": -0.06793928146362305,
+        "max": -0.006670355796813965,
+        "episode_bootstrap_95_ci": [
+          -0.029741668701171876,
+          -0.019379811229244356
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.030479108133623676,
+          -0.017441266124683722
+        ]
+      },
+      "removed_loop_sum_target_log_lift": {
+        "n": 31,
+        "mean": -0.12801901371248306,
+        "median": -0.0876230001449585,
+        "fraction_positive": 0.0,
+        "min": -0.38268983364105225,
+        "max": 0.0,
+        "episode_bootstrap_95_ci": [
+          -0.16608046206735796,
+          -0.09179931927111842
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.17707575102647144,
+          -0.075035782960745
+        ]
+      }
+    },
+    "action_role_descriptions": {
+      "walk": {
+        "n": 885,
+        "mean": -0.0038034125236468125,
+        "median": -0.003193378448486328,
+        "fraction_positive": 0.13898305084745763,
+        "min": -0.031626224517822266,
+        "max": 0.00623631477355957
+      },
+      "push_onto_goal": {
+        "n": 33,
+        "mean": -0.0029750737276944246,
+        "median": -0.002850174903869629,
+        "fraction_positive": 0.0,
+        "min": -0.01476287841796875,
+        "max": -0.0002493858337402344
+      },
+      "blocked": {
+        "n": 230,
+        "mean": -0.004650693354399308,
+        "median": -0.004233062267303467,
+        "fraction_positive": 0.05652173913043478,
+        "min": -0.028158187866210938,
+        "max": 0.002075791358947754
+      },
+      "solving_push": {
+        "n": 31,
+        "mean": -0.005280513917246173,
+        "median": -0.005375862121582031,
+        "fraction_positive": 0.0,
+        "min": -0.005643606185913086,
+        "max": -0.004056453704833984
+      },
+      "other_push": {
+        "n": 4,
+        "mean": -0.003956526517868042,
+        "median": -0.003946959972381592,
+        "fraction_positive": 0.0,
+        "min": -0.005156517028808594,
+        "max": -0.0027756690979003906
+      },
+      "push_off_goal": {
+        "n": 2,
+        "mean": -0.002174198627471924,
+        "median": -0.002174198627471924,
+        "fraction_positive": 0.0,
+        "min": -0.003175497055053711,
+        "max": -0.0011729001998901367
+      }
+    },
+    "matched_success_failure": {
+      "groups": 93,
+      "success_transition_exposures": 156,
+      "unweighted_group_mean_lift_difference": -0.002293259288826084,
+      "success_exposure_weighted_lift_difference": -0.0025146453931534194,
+      "fraction_groups_higher_on_success": 0.45161290322580644,
+      "caveat": "Matched four-frame observation/action/time, conditional realized outcome; batch and future context differ. Groups are correlated; no IID confidence claim."
+    },
+    "target_context": "Original frozen native28x64 target outputs; checkpoint meta-state held fixed for each original window",
+    "interpretation": "Summed target log lift is a path credit diagnostic, not the probability of a single deployable policy; targets depend on future context. Loop erasure labels a subset of actual actions, not an optimality proof.",
+    "optimizer_steps_taken": 0,
+    "shortest_actual_success": {
+      "episode": 54,
+      "length": 5,
+      "steps": [
+        {
+          "episode": 54,
+          "step": 0,
+          "steps_before_solve": 4,
+          "action": 1,
+          "action_name": "right",
+          "role": "push_onto_goal",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2509005069732666,
+          "target_probability": 0.24976371228694916,
+          "target_logp_lift": -0.004541158676147461,
+          "advantage": 7.9860429763793945,
+          "q_target": 8.064141273498535,
+          "taken_q": 0.0792703628540039,
+          "native_window": 0,
+          "offset_in_window": 0
+        },
+        {
+          "episode": 54,
+          "step": 1,
+          "steps_before_solve": 3,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.25034457445144653,
+          "target_probability": 0.2496955543756485,
+          "target_logp_lift": -0.0025959014892578125,
+          "advantage": 8.42825698852539,
+          "q_target": 8.509970664978027,
+          "taken_q": 0.08301472663879395,
+          "native_window": 0,
+          "offset_in_window": 1
+        },
+        {
+          "episode": 54,
+          "step": 2,
+          "steps_before_solve": 2,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2494727075099945,
+          "target_probability": 0.24960801005363464,
+          "target_logp_lift": 0.0005422830581665039,
+          "advantage": 8.89413070678711,
+          "q_target": 8.980117797851562,
+          "taken_q": 0.08746552467346191,
+          "native_window": 0,
+          "offset_in_window": 2
+        },
+        {
+          "episode": 54,
+          "step": 3,
+          "steps_before_solve": 1,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24993500113487244,
+          "target_probability": 0.24964992702007294,
+          "target_logp_lift": -0.0011413097381591797,
+          "advantage": 9.382287979125977,
+          "q_target": 9.476223945617676,
+          "taken_q": 0.09633064270019531,
+          "native_window": 0,
+          "offset_in_window": 3
+        },
+        {
+          "episode": 54,
+          "step": 4,
+          "steps_before_solve": 0,
+          "action": 1,
+          "action_name": "right",
+          "role": "solving_push",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.25060656666755676,
+          "target_probability": 0.24922797083854675,
+          "target_logp_lift": -0.005516171455383301,
+          "advantage": 9.894254684448242,
+          "q_target": 10.0,
+          "taken_q": 0.10972797870635986,
+          "native_window": 0,
+          "offset_in_window": 4
+        }
+      ]
+    }
+  },
+  {
+    "case": "fixed_uniform200k__seed2",
+    "episodes": 512,
+    "successful_episodes": 36,
+    "metrics": {
+      "whole_path_target_log_lift": {
+        "n": 36,
+        "mean": -0.5872888366381327,
+        "median": -0.6443870067596436,
+        "fraction_positive": 0.0,
+        "min": -1.3010320663452148,
+        "max": -0.027153730392456055,
+        "episode_bootstrap_95_ci": [
+          -0.6912640940811898,
+          -0.48472649065984624
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.6999618172645569,
+          -0.49390337920452526
+        ]
+      },
+      "setup_sum_target_log_lift": {
+        "n": 36,
+        "mean": -0.5641301506095462,
+        "median": -0.6214231252670288,
+        "fraction_positive": 0.0,
+        "min": -1.2784479856491089,
+        "max": -0.00407719612121582,
+        "episode_bootstrap_95_ci": [
+          -0.6680460184812546,
+          -0.46161004503568015
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.6769428640604019,
+          -0.4705163160911064
+        ]
+      },
+      "setup_mean_target_log_lift": {
+        "n": 36,
+        "mean": -0.01735235283073659,
+        "median": -0.014356203377246857,
+        "fraction_positive": 0.0,
+        "min": -0.03674548119306564,
+        "max": -0.001019299030303955,
+        "episode_bootstrap_95_ci": [
+          -0.020426865920954797,
+          -0.014488540065617094
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.02023075271041735,
+          -0.014539097365042246
+        ]
+      },
+      "final_push_target_log_lift": {
+        "n": 36,
+        "mean": -0.023158686028586492,
+        "median": -0.023009061813354492,
+        "fraction_positive": 0.0,
+        "min": -0.02495718002319336,
+        "max": -0.022246956825256348,
+        "episode_bootstrap_95_ci": [
+          -0.023382810503244398,
+          -0.022955446690320968
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.023371599387554898,
+          -0.023019152879714965
+        ]
+      },
+      "retained_setup_sum_target_log_lift": {
+        "n": 36,
+        "mean": -0.11999865372975667,
+        "median": -0.10332274436950684,
+        "fraction_positive": 0.0,
+        "min": -0.31420600414276123,
+        "max": -0.00407719612121582,
+        "episode_bootstrap_95_ci": [
+          -0.1500908880598015,
+          -0.09165252322951953
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.1531001835158377,
+          -0.09726059731173546
+        ]
+      },
+      "retained_setup_mean_target_log_lift": {
+        "n": 36,
+        "mean": -0.01804569778161951,
+        "median": -0.013283269014209509,
+        "fraction_positive": 0.0,
+        "min": -0.06451201438903809,
+        "max": -0.001019299030303955,
+        "episode_bootstrap_95_ci": [
+          -0.023089946235025614,
+          -0.013636985639459455
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.022392383451429743,
+          -0.014366882207104937
+        ]
+      },
+      "loop_erased_path_target_log_lift": {
+        "n": 36,
+        "mean": -0.14315733975834316,
+        "median": -0.12616902589797974,
+        "fraction_positive": 0.0,
+        "min": -0.3375285863876343,
+        "max": -0.027153730392456055,
+        "episode_bootstrap_95_ci": [
+          -0.17329191590348877,
+          -0.11479331809613441
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.17612231112532803,
+          -0.12044386115085566
+        ]
+      },
+      "removed_loop_sum_target_log_lift": {
+        "n": 36,
+        "mean": -0.4441314968797896,
+        "median": -0.4015217423439026,
+        "fraction_positive": 0.0,
+        "min": -1.1184074878692627,
+        "max": 0.0,
+        "episode_bootstrap_95_ci": [
+          -0.5424529543353451,
+          -0.3488296157783932
+        ],
+        "native_batch_groups": 8,
+        "native_batch_cluster_bootstrap_95_ci": [
+          -0.5283109148036559,
+          -0.36766274470612753
+        ]
+      }
+    },
+    "action_role_descriptions": {
+      "push_onto_goal": {
+        "n": 37,
+        "mean": -0.027283720068029454,
+        "median": -0.01554405689239502,
+        "fraction_positive": 0.02702702702702703,
+        "min": -0.062302589416503906,
+        "max": 0.0007655620574951172
+      },
+      "walk": {
+        "n": 962,
+        "mean": -0.016143569207736706,
+        "median": -0.012562096118927002,
+        "fraction_positive": 0.07588357588357589,
+        "min": -0.0969768762588501,
+        "max": 0.014360308647155762
+      },
+      "blocked": {
+        "n": 269,
+        "mean": -0.013762298569803344,
+        "median": -0.011889815330505371,
+        "fraction_positive": 0.05947955390334572,
+        "min": -0.05613827705383301,
+        "max": 0.014413595199584961
+      },
+      "solving_push": {
+        "n": 36,
+        "mean": -0.023158686028586492,
+        "median": -0.023009061813354492,
+        "fraction_positive": 0.0,
+        "min": -0.02495718002319336,
+        "max": -0.022246956825256348
+      },
+      "other_push": {
+        "n": 4,
+        "mean": -0.01321631669998169,
+        "median": -0.012712955474853516,
+        "fraction_positive": 0.0,
+        "min": -0.01693403720855713,
+        "max": -0.010505318641662598
+      },
+      "push_off_goal": {
+        "n": 1,
+        "mean": -0.014150619506835938,
+        "median": -0.014150619506835938,
+        "fraction_positive": 0.0,
+        "min": -0.014150619506835938,
+        "max": -0.014150619506835938
+      }
+    },
+    "matched_success_failure": {
+      "groups": 131,
+      "success_transition_exposures": 196,
+      "unweighted_group_mean_lift_difference": -0.007160183298023273,
+      "success_exposure_weighted_lift_difference": -0.007528360751033554,
+      "fraction_groups_higher_on_success": 0.44274809160305345,
+      "caveat": "Matched four-frame observation/action/time, conditional realized outcome; batch and future context differ. Groups are correlated; no IID confidence claim."
+    },
+    "target_context": "Original frozen native28x64 target outputs; checkpoint meta-state held fixed for each original window",
+    "interpretation": "Summed target log lift is a path credit diagnostic, not the probability of a single deployable policy; targets depend on future context. Loop erasure labels a subset of actual actions, not an optimality proof.",
+    "optimizer_steps_taken": 0,
+    "shortest_actual_success": {
+      "episode": 114,
+      "length": 5,
+      "steps": [
+        {
+          "episode": 114,
+          "step": 0,
+          "steps_before_solve": 4,
+          "action": 1,
+          "action_name": "right",
+          "role": "push_onto_goal",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24798619747161865,
+          "target_probability": 0.24817611277103424,
+          "target_logp_lift": 0.0007655620574951172,
+          "advantage": 7.52332878112793,
+          "q_target": 8.1942138671875,
+          "taken_q": 0.626776933670044,
+          "native_window": 0,
+          "offset_in_window": 0
+        },
+        {
+          "episode": 114,
+          "step": 1,
+          "steps_before_solve": 3,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24839642643928528,
+          "target_probability": 0.24894186854362488,
+          "target_logp_lift": 0.002193450927734375,
+          "advantage": 7.937361240386963,
+          "q_target": 8.610943794250488,
+          "taken_q": 0.6290353536605835,
+          "native_window": 0,
+          "offset_in_window": 1
+        },
+        {
+          "episode": 114,
+          "step": 2,
+          "steps_before_solve": 2,
+          "action": 3,
+          "action_name": "left",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24941131472587585,
+          "target_probability": 0.24998152256011963,
+          "target_logp_lift": 0.0022835731506347656,
+          "advantage": 8.363903045654297,
+          "q_target": 9.055558204650879,
+          "taken_q": 0.6561006307601929,
+          "native_window": 0,
+          "offset_in_window": 2
+        },
+        {
+          "episode": 114,
+          "step": 3,
+          "steps_before_solve": 1,
+          "action": 2,
+          "action_name": "down",
+          "role": "walk",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.24887114763259888,
+          "target_probability": 0.24656248092651367,
+          "target_logp_lift": -0.009319782257080078,
+          "advantage": 8.774558067321777,
+          "q_target": 9.515981674194336,
+          "taken_q": 0.7052367925643921,
+          "native_window": 0,
+          "offset_in_window": 3
+        },
+        {
+          "episode": 114,
+          "step": 4,
+          "steps_before_solve": 0,
+          "action": 1,
+          "action_name": "right",
+          "role": "solving_push",
+          "retained_after_loop_erasure": true,
+          "policy_probability": 0.2467048466205597,
+          "target_probability": 0.24107694625854492,
+          "target_logp_lift": -0.023076534271240234,
+          "advantage": 9.212137222290039,
+          "q_target": 10.0,
+          "taken_q": 0.7580842971801758,
+          "native_window": 0,
+          "offset_in_window": 4
+        }
+      ]
+    }
+  }
+]

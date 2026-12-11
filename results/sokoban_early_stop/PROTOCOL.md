@@ -1,0 +1,9 @@
+# Early termination on proven fixed-board deadlocks
+
+Train two conditions from native random initializations, seeds 0, 1 and 2. The control uses the original 120-step sparse two-box training environment. The variant emits LAST, zero discount and zero reward on the move that first reaches a physically irrecoverable board. Lookup membership comes from reverse reachability from solved boards, independent of time remaining. Keep a natural solve or timeout if it occurs on the same step. A separate LAST-to-FIRST reset consumes no physical step. The learner sees the usual observations, actions, external rewards and terminal flags. It receives no distance, action label or mask.
+
+Use the same CPU backend, released architecture, pretrained Disco103, Adam at 3e-4, two actors, 28-transition fragments, uniform replay of 64 trajectories from capacity 1024, and one update per collection after warmup. Record training solves, early deadlocks, timeouts, return and replay exposure in each interval. Assess the 50k-step endpoint and the equal-870-update checkpoint to account for different reset frequencies.
+
+Primary evaluation uses the original fixed start and original 120-step stopping rule for every model. Pair initial, control and variant policies on eight fresh RNG banks of 128 episodes per seed, disjoint from development keys. Also evaluate greedy behavior. As a secondary transfer measurement, evaluate each policy on the 128 previously held-out layouts, with four sampled repeats per layout. No early stop is used in either evaluator.
+
+Use the 10k/25k/50k development curves to check direction. Extend to 200k if, at 50k, the variant beats both its initialization and the control in each seed on the primary independent evaluation and the advantage over the control persists on average in the equal-update check. Report modest, mixed or negative effects directly. Runtime can vary by backend; independently seeded training runs are the replication unit.

@@ -1,0 +1,21 @@
+{
+  "tasks": [
+    {
+      "name": "catch_8x8",
+      "rows": 8,
+      "columns": 8
+    }
+  ],
+  "seeds": [
+    90
+  ],
+  "updates": 100,
+  "actor_streams": 2,
+  "training_transitions": 28,
+  "replay_batch": 64,
+  "replay_capacity": 1024,
+  "learning_rate": 0.01,
+  "evaluation_every": 50,
+  "evaluation_episodes": 1024,
+  "wall_limit_seconds_per_run": 7200
+}

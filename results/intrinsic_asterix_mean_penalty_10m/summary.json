@@ -1,0 +1,145 @@
+{
+  "passed": true,
+  "archive_sha256": "9575abce8e4170caf85dd53b87f8bd1aff1adeaba0079536a993a9998a373e1d",
+  "checked_files": 37,
+  "seed": 0,
+  "costed_steps": 30000000,
+  "discovery_steps": 10000000,
+  "fresh_steps_per_condition": 10000000,
+  "final_episodes": 256,
+  "coefficient": 1e-05,
+  "original_archive_reproduced": true,
+  "frozen_rule_sha256": "dac840a15b81e8805326363458c33979626172618f620d9e6e170315388530aa",
+  "constant_reward": 0.6862868902174782,
+  "scores": {
+    "learned": {
+      "sampled": {
+        "mean": 9.73046875,
+        "median": 10.0
+      },
+      "greedy": {
+        "mean": 12.54296875,
+        "median": 12.0
+      }
+    },
+    "constant": {
+      "sampled": {
+        "mean": 11.390625,
+        "median": 12.0
+      },
+      "greedy": {
+        "mean": 13.1015625,
+        "median": 13.0
+      }
+    },
+    "original": {
+      "sampled": {
+        "mean": 1.359375,
+        "median": 1.0
+      },
+      "greedy": {
+        "mean": 1.82421875,
+        "median": 1.0
+      }
+    }
+  },
+  "paired_learned_minus_constant": {
+    "sampled": {
+      "mean_difference": -1.66015625,
+      "wins": 108,
+      "ties": 13,
+      "losses": 135
+    },
+    "greedy": {
+      "mean_difference": -0.55859375,
+      "wins": 110,
+      "ties": 12,
+      "losses": 134
+    }
+  },
+  "discovery": {
+    "penalty": [
+      {
+        "steps": 5000540,
+        "game_score": 5.875,
+        "reward_mean": 0.6838894486427307,
+        "reward_std": 0.043180450797080994,
+        "saturated_fraction": 0.0
+      },
+      {
+        "steps": 10000000,
+        "game_score": 6.28125,
+        "reward_mean": 0.6912056803703308,
+        "reward_std": 0.07363361120223999,
+        "saturated_fraction": 0.0
+      }
+    ],
+    "unpenalized": [
+      {
+        "steps": 5000363,
+        "game_score": 1.53125,
+        "reward_mean": 0.9808731079101562,
+        "reward_std": 0.0021264429669827223,
+        "saturated_fraction": 0.0
+      },
+      {
+        "steps": 10000556,
+        "game_score": 9.65625,
+        "reward_mean": 0.9975837469100952,
+        "reward_std": 0.0003005455364473164,
+        "saturated_fraction": 1.0
+      }
+    ]
+  },
+  "reward_probe": {
+    "warm_learning": {
+      "count": 28621,
+      "mean": 0.6862868902174782,
+      "std": 0.08177330024476312,
+      "min": 0.2666177451610565,
+      "max": 0.848258912563324
+    },
+    "warm_logit": {
+      "count": 1022,
+      "mean": 0.8493561749064059,
+      "std": 0.14644925149799817,
+      "min": 0.319899320602417,
+      "max": 1.1854640245437622
+    },
+    "warm_tanh_slope": {
+      "count": 1022,
+      "mean": 0.5264665987489555,
+      "std": 0.10539287291334824,
+      "min": 0.31248245681491094,
+      "max": 0.9042618110289148
+    },
+    "game_point_input_output_abs_delta": {
+      "count": 1022,
+      "mean": 0.0034041394809454155,
+      "std": 0.0009559561895182507,
+      "min": 1.9073486328125e-06,
+      "max": 0.006581604480743408
+    },
+    "action_input_output_range": {
+      "count": 1022,
+      "mean": 0.02463969457056191,
+      "std": 0.004974551105000049,
+      "min": 0.011690080165863037,
+      "max": 0.03863760828971863
+    },
+    "constant_mean_policy_target_tv": {
+      "count": 28621,
+      "mean": 0.0015808955804859544,
+      "std": 0.002466707307318888,
+      "min": 3.203970422305247e-11,
+      "max": 0.03985169157385826
+    },
+    "constant_mean_policy_target_argmax_changed": {
+      "count": 28621,
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  }
+}

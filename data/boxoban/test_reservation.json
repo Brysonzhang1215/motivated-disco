@@ -1,0 +1,8 @@
+{
+  "source": "https://github.com/google-deepmind/boxoban-levels/blob/master/unfiltered/test/000.txt",
+  "file_sha256": "272928a4e7c185fdf84daa523b298750b6ff08703cb0c20d3be7eff93acc5256",
+  "purpose": "Untouched final test after selecting and freezing calibration using validation levels only",
+  "selection_seed": 2028,
+  "levels": 256,
+  "evaluate_during_tuning": false
+}

@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "from_steps": 40000000,
+  "checkpoint_sha256": "ab15a64e3623826b5758bbfe48d2bc1670de970ddbfb0cc7b4a3304c3cadefe7",
+  "restored_state_exact": true,
+  "next_collection_and_update_exact": true,
+  "preflight_actions_excluded_from_training": true,
+  "checks": [
+    "agent and target parameters",
+    "optimizer",
+    "learner recurrent state",
+    "actor state",
+    "JAX RNG",
+    "native environments and RNG",
+    "replay contents, cursor and RNG",
+    "training counters and evaluation history"
+  ]
+}

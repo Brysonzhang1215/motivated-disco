@@ -1,0 +1,32 @@
+{
+  "meta_seed": 8501,
+  "lifetimes": 128,
+  "windows_per_lifetime": 8,
+  "meta_streams": 4,
+  "inner_steps": 10,
+  "inner_length": 8,
+  "query_length": 32,
+  "hidden_size": 32,
+  "rule_learning_rate": 0.0001,
+  "reward_learning_rate": 0.0001,
+  "critic_learning_rate": 0.001,
+  "lifetime_discount": 0.999,
+  "outer_discount": 0.997,
+  "agent_learning_rate": 0.0003,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "actor_streams": 2,
+  "rollout_length": 28,
+  "replay_batch": 64,
+  "replay_capacity": 1024,
+  "collections": 450,
+  "evaluate_at": [
+    0,
+    180,
+    450
+  ],
+  "evaluation_episodes": 128
+}

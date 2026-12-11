@@ -1,0 +1,458 @@
+{
+  "config": {
+    "meta_seed": 8501,
+    "lifetimes": 128,
+    "windows_per_lifetime": 16,
+    "meta_streams": 32,
+    "inner_steps": 10,
+    "inner_length": 25,
+    "query_length": 32,
+    "hidden_size": 32,
+    "rule_learning_rate": 0.0001,
+    "reward_learning_rate": 0.0001,
+    "critic_learning_rate": 0.001,
+    "lifetime_discount": 0.999,
+    "outer_discount": 0.997,
+    "agent_learning_rate": 0.0003,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "actor_streams": 2,
+    "rollout_length": 28,
+    "replay_batch": 64,
+    "replay_capacity": 1024,
+    "collections": 450,
+    "evaluate_at": [
+      0,
+      180,
+      450
+    ],
+    "evaluation_episodes": 128,
+    "task": "randomized_two",
+    "training_steps": 10000000,
+    "training_evaluate_at": [
+      0,
+      25000,
+      100000,
+      250000,
+      500000,
+      1000000,
+      2000000,
+      5000000,
+      7500000,
+      10000000
+    ],
+    "train_levels": 256,
+    "validation_levels": 128,
+    "dataset_sha256": "6d55e9f8e12cc888a99a290f6490586cadefb87acee6a4e09072cb9391a6faf9",
+    "methods": [
+      "disco103_further",
+      "hybrid10"
+    ]
+  },
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "arms": [
+    "hybrid10"
+  ],
+  "training_moves": 30000000,
+  "discovery": {
+    "hybrid10": {
+      "physical_steps": 18328718,
+      "meta_updates": 2048,
+      "inner_updates": 20480,
+      "lifetimes": 128,
+      "seconds": 395.69438460700076
+    }
+  },
+  "discovery_sha256": {
+    "hybrid10": "172f3cc1f4411dead8a1ab51f0ed4f0c031e46ad05ed35c7a3cf106229b7a89b"
+  },
+  "final": {
+    "hybrid10": {
+      "train": {
+        "solves": 102,
+        "episodes": 6144,
+        "percent": 1.66015625
+      },
+      "heldout": {
+        "solves": 88,
+        "episodes": 3072,
+        "percent": 2.8645833333333335
+      }
+    },
+    "initial": {
+      "train": {
+        "solves": 109,
+        "episodes": 6144,
+        "percent": 1.7740885416666667
+      },
+      "heldout": {
+        "solves": 87,
+        "episodes": 3072,
+        "percent": 2.83203125
+      }
+    }
+  },
+  "paired_seed_evaluations": {
+    "0": {
+      "initial": {
+        "train": {
+          "solves": 36,
+          "episodes": 2048,
+          "mean_external_return": 0.17578125,
+          "solves_by_bank": [
+            4,
+            2,
+            7,
+            6,
+            4,
+            2,
+            3,
+            8
+          ]
+        },
+        "heldout": {
+          "solves": 30,
+          "episodes": 1024,
+          "mean_external_return": 0.29296875,
+          "solves_by_bank": [
+            3,
+            6,
+            5,
+            1,
+            3,
+            2,
+            6,
+            4
+          ]
+        }
+      },
+      "hybrid10": {
+        "train": {
+          "solves": 34,
+          "episodes": 2048,
+          "mean_external_return": 0.166015625,
+          "solves_by_bank": [
+            3,
+            4,
+            3,
+            6,
+            5,
+            4,
+            4,
+            5
+          ]
+        },
+        "heldout": {
+          "solves": 35,
+          "episodes": 1024,
+          "mean_external_return": 0.341796875,
+          "solves_by_bank": [
+            3,
+            6,
+            5,
+            4,
+            5,
+            3,
+            6,
+            3
+          ]
+        }
+      }
+    },
+    "1": {
+      "initial": {
+        "train": {
+          "solves": 37,
+          "episodes": 2048,
+          "mean_external_return": 0.1806640625,
+          "solves_by_bank": [
+            4,
+            9,
+            4,
+            3,
+            7,
+            3,
+            3,
+            4
+          ]
+        },
+        "heldout": {
+          "solves": 29,
+          "episodes": 1024,
+          "mean_external_return": 0.283203125,
+          "solves_by_bank": [
+            3,
+            5,
+            2,
+            5,
+            4,
+            2,
+            6,
+            2
+          ]
+        }
+      },
+      "hybrid10": {
+        "train": {
+          "solves": 29,
+          "episodes": 2048,
+          "mean_external_return": 0.1416015625,
+          "solves_by_bank": [
+            2,
+            3,
+            3,
+            0,
+            6,
+            5,
+            6,
+            4
+          ]
+        },
+        "heldout": {
+          "solves": 26,
+          "episodes": 1024,
+          "mean_external_return": 0.25390625,
+          "solves_by_bank": [
+            1,
+            3,
+            3,
+            6,
+            4,
+            3,
+            4,
+            2
+          ]
+        }
+      }
+    },
+    "2": {
+      "initial": {
+        "train": {
+          "solves": 36,
+          "episodes": 2048,
+          "mean_external_return": 0.17578125,
+          "solves_by_bank": [
+            8,
+            7,
+            2,
+            6,
+            2,
+            5,
+            5,
+            1
+          ]
+        },
+        "heldout": {
+          "solves": 28,
+          "episodes": 1024,
+          "mean_external_return": 0.2734375,
+          "solves_by_bank": [
+            4,
+            5,
+            4,
+            3,
+            2,
+            1,
+            6,
+            3
+          ]
+        }
+      },
+      "hybrid10": {
+        "train": {
+          "solves": 39,
+          "episodes": 2048,
+          "mean_external_return": 0.1904296875,
+          "solves_by_bank": [
+            9,
+            7,
+            2,
+            4,
+            2,
+            5,
+            5,
+            5
+          ]
+        },
+        "heldout": {
+          "solves": 27,
+          "episodes": 1024,
+          "mean_external_return": 0.263671875,
+          "solves_by_bank": [
+            4,
+            4,
+            2,
+            4,
+            3,
+            2,
+            4,
+            4
+          ]
+        }
+      }
+    }
+  },
+  "checkpoint_curve": {
+    "hybrid10": [
+      {
+        "threshold": 0,
+        "train": {
+          "solves": 12,
+          "episodes": 768,
+          "percent": 1.5625
+        },
+        "heldout": {
+          "solves": 9,
+          "episodes": 384,
+          "percent": 2.34375
+        }
+      },
+      {
+        "threshold": 25000,
+        "train": {
+          "solves": 9,
+          "episodes": 768,
+          "percent": 1.171875
+        },
+        "heldout": {
+          "solves": 7,
+          "episodes": 384,
+          "percent": 1.8229166666666667
+        }
+      },
+      {
+        "threshold": 100000,
+        "train": {
+          "solves": 8,
+          "episodes": 768,
+          "percent": 1.0416666666666667
+        },
+        "heldout": {
+          "solves": 11,
+          "episodes": 384,
+          "percent": 2.8645833333333335
+        }
+      },
+      {
+        "threshold": 250000,
+        "train": {
+          "solves": 13,
+          "episodes": 768,
+          "percent": 1.6927083333333333
+        },
+        "heldout": {
+          "solves": 8,
+          "episodes": 384,
+          "percent": 2.0833333333333335
+        }
+      },
+      {
+        "threshold": 500000,
+        "train": {
+          "solves": 10,
+          "episodes": 768,
+          "percent": 1.3020833333333333
+        },
+        "heldout": {
+          "solves": 9,
+          "episodes": 384,
+          "percent": 2.34375
+        }
+      },
+      {
+        "threshold": 1000000,
+        "train": {
+          "solves": 9,
+          "episodes": 768,
+          "percent": 1.171875
+        },
+        "heldout": {
+          "solves": 10,
+          "episodes": 384,
+          "percent": 2.6041666666666665
+        }
+      },
+      {
+        "threshold": 2000000,
+        "train": {
+          "solves": 9,
+          "episodes": 768,
+          "percent": 1.171875
+        },
+        "heldout": {
+          "solves": 9,
+          "episodes": 384,
+          "percent": 2.34375
+        }
+      },
+      {
+        "threshold": 5000000,
+        "train": {
+          "solves": 9,
+          "episodes": 768,
+          "percent": 1.171875
+        },
+        "heldout": {
+          "solves": 6,
+          "episodes": 384,
+          "percent": 1.5625
+        }
+      },
+      {
+        "threshold": 7500000,
+        "train": {
+          "solves": 8,
+          "episodes": 768,
+          "percent": 1.0416666666666667
+        },
+        "heldout": {
+          "solves": 7,
+          "episodes": 384,
+          "percent": 1.8229166666666667
+        }
+      },
+      {
+        "threshold": 10000000,
+        "train": {
+          "solves": 6,
+          "episodes": 768,
+          "percent": 0.78125
+        },
+        "heldout": {
+          "solves": 7,
+          "episodes": 384,
+          "percent": 1.8229166666666667
+        }
+      }
+    ]
+  },
+  "runs": {
+    "hybrid10_seed0": {
+      "physical_steps": 10000000,
+      "updates": 180042,
+      "training_solves": 1481,
+      "training_episodes": 84092,
+      "policy_sha256": "af74962831f4ee8554f1f291babdcdddcadca887ed6b83bd993298150930da61",
+      "seconds": 3036.865548537
+    },
+    "hybrid10_seed1": {
+      "physical_steps": 10000000,
+      "updates": 180041,
+      "training_solves": 1448,
+      "training_episodes": 84046,
+      "policy_sha256": "b6eb4b795ed41a19ea7bc1d37985f9362a2e3e4d84e5da412e627e410ce41be4",
+      "seconds": 3222.370027473
+    },
+    "hybrid10_seed2": {
+      "physical_steps": 10000000,
+      "updates": 180041,
+      "training_solves": 1479,
+      "training_episodes": 84080,
+      "policy_sha256": "b46b47f3659e08bb9426f8916e33de64881636d8a41df4bd5cd3db727bde6954",
+      "seconds": 2888.11742411
+    }
+  }
+}

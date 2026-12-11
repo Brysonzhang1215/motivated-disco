@@ -1,0 +1,18 @@
+{
+  "reason": "Process stopped making progress; no checkpoint existed",
+  "last_logged_physical_steps": 500000,
+  "last_logged_agent_updates": 8969,
+  "exact_discarded_steps": "Unknown; at least 500000; no later 550000 log",
+  "same_seed_restarted": 0,
+  "learning_settings_changed": false,
+  "runtime_change": "XLA_FLAGS=--xla_gpu_enable_command_buffer=",
+  "checkpoint_change": "Save after every checkpoint evaluation",
+  "restarted_at": "2026-11-20T12:42:00.708572+00:00",
+  "subsequent_recovery": {
+    "error": "CUDA_ERROR_ILLEGAL_ADDRESS in collect, fusion_212",
+    "resumed_saved_physical_steps": 250001,
+    "resumed_same_full_state": true,
+    "runtime_change": "Preallocate a 50 percent GPU memory pool; command buffers remain disabled",
+    "learning_settings_changed": false
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "environments": ["random_abc", "empty_rooms"],
+  "algorithms": ["random", "actor_critic", "disco"],
+  "seeds": [11, 22, 33],
+  "lifetimes_per_seed": 4,
+  "chunk_updates": 8,
+  "learning_rate": 0.0003,
+  "model_size": 32
+}

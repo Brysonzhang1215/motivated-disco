@@ -1,0 +1,38 @@
+{
+  "config": {
+    "env_id": "MiniGrid-DoorKey-5x5-v0",
+    "minigrid_version": "2.3.1",
+    "observation": "fully_observable_one_hot",
+    "seed": 0,
+    "training_steps": 20000000,
+    "actor_streams": 2,
+    "rollout_length": 28,
+    "replay_batch": 64,
+    "replay_capacity": 1024,
+    "learning_rate": 0.0003,
+    "evaluation_banks": 32,
+    "evaluation_every": 1000000,
+    "checkpoint_every": 1000000
+  },
+  "rule_sha256": "dac840a15b81e8805326363458c33979626172618f620d9e6e170315388530aa",
+  "source_hashes": {
+    "disco_experiments/doorkey_env.py": "9ec0cefe6f9e31c99d0cd828131fe30abc7e685a6e41bf8c6be053f02407862b",
+    "disco_experiments/doorkey_train.py": "3153a6589b8fb0676266d885f8778426520aecb120f861fd8d0103b085dcb925",
+    "disco_experiments/doorkey_verify.py": "37b561e02d072274b5e3aa8f9414751af65bf865eb790ad9745304c315f89aef",
+    "disco_experiments/release_train.py": "db3e9dbd66a37f4b5640a0d3fc800fa565905c55eeec2b2c74cc37429e19e568",
+    "disco_experiments/compact_replay.py": "78bc90874db393c6033b890e24cad0c69c12330bf32e189e3faf444cc15186dc",
+    "disco_experiments/agents.py": "226f7d1a4c05a18b2e3b1f77128ddb8d90215746a082fbb22d7501c06d3c8662",
+    "vendor/disco_rl/disco_rl/agent.py": "8125bd67b7479d2b28db02195ce91fa5616cf29610e89a7d48cff312fa0b9ed9",
+    "vendor/disco_rl/disco_rl/networks/nets.py": "a337aa38538a8006ac5fa8f5a76feaea1329b07e644f377e0270b8dbf76cace5",
+    "vendor/disco_rl/disco_rl/update_rules/disco.py": "b4161be1fe2977e57b13d49d4a25d914d0c9a6dabf544bbf3f10a14c3911ad47"
+  },
+  "device": "NVIDIA GeForce RTX 4090",
+  "jax": "0.6.2",
+  "xla_flags": "--xla_gpu_enable_command_buffer=",
+  "algorithm": "Unmodified released Disco103 settings, architecture, heads, optimizer and frozen rule",
+  "observation": "FullyObsWrapper image, lossless one-hot object/color/state, one frame; constant mission omitted",
+  "environment": "Native DoorKey5x5 dynamics and procedural uniform distribution, JAX adapter verified against MiniGrid",
+  "evaluation": "Every one of 48 native starting configurations; independent action banks. Same task distribution, no unseen-layout claim.",
+  "step_count": "Physical actions only; explicit reset transitions and evaluation are excluded",
+  "outer_updates": 0
+}

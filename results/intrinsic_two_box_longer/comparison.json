@@ -1,0 +1,470 @@
+{
+  "pairs": [
+    {
+      "seed": 0,
+      "hybrid": {
+        "collections": 450,
+        "physical_steps": 24983,
+        "updates": 419,
+        "fixed": {
+          "solves": 10,
+          "episodes": 128,
+          "mean_external_return": 0.78125
+        },
+        "training_solves": 13,
+        "heldout": {
+          "solves": 5,
+          "episodes": 128,
+          "mean_external_return": 0.390625
+        }
+      },
+      "disco103": {
+        "collections": 450,
+        "physical_steps": 24983,
+        "updates": 419,
+        "fixed": {
+          "solves": 11,
+          "episodes": 128,
+          "mean_external_return": 0.859375
+        },
+        "training_solves": 13,
+        "heldout": {
+          "solves": 3,
+          "episodes": 128,
+          "mean_external_return": 0.234375
+        }
+      },
+      "initial": {
+        "collections": 0,
+        "physical_steps": 0,
+        "updates": 0,
+        "fixed": {
+          "solves": 6,
+          "episodes": 128,
+          "mean_external_return": 0.46875
+        },
+        "training_solves": 0,
+        "heldout": {
+          "solves": 3,
+          "episodes": 128,
+          "mean_external_return": 0.234375
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "hybrid": {
+        "collections": 450,
+        "physical_steps": 24983,
+        "updates": 419,
+        "fixed": {
+          "solves": 8,
+          "episodes": 128,
+          "mean_external_return": 0.625
+        },
+        "training_solves": 14,
+        "heldout": {
+          "solves": 1,
+          "episodes": 128,
+          "mean_external_return": 0.078125
+        }
+      },
+      "disco103": {
+        "collections": 450,
+        "physical_steps": 24981,
+        "updates": 419,
+        "fixed": {
+          "solves": 10,
+          "episodes": 128,
+          "mean_external_return": 0.78125
+        },
+        "training_solves": 17,
+        "heldout": {
+          "solves": 1,
+          "episodes": 128,
+          "mean_external_return": 0.078125
+        }
+      },
+      "initial": {
+        "collections": 0,
+        "physical_steps": 0,
+        "updates": 0,
+        "fixed": {
+          "solves": 10,
+          "episodes": 128,
+          "mean_external_return": 0.78125
+        },
+        "training_solves": 0,
+        "heldout": {
+          "solves": 3,
+          "episodes": 128,
+          "mean_external_return": 0.234375
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "hybrid": {
+        "collections": 450,
+        "physical_steps": 24984,
+        "updates": 419,
+        "fixed": {
+          "solves": 12,
+          "episodes": 128,
+          "mean_external_return": 0.9375
+        },
+        "training_solves": 12,
+        "heldout": {
+          "solves": 2,
+          "episodes": 128,
+          "mean_external_return": 0.15625
+        }
+      },
+      "disco103": {
+        "collections": 450,
+        "physical_steps": 24988,
+        "updates": 419,
+        "fixed": {
+          "solves": 7,
+          "episodes": 128,
+          "mean_external_return": 0.546875
+        },
+        "training_solves": 8,
+        "heldout": {
+          "solves": 2,
+          "episodes": 128,
+          "mean_external_return": 0.15625
+        }
+      },
+      "initial": {
+        "collections": 0,
+        "physical_steps": 0,
+        "updates": 0,
+        "fixed": {
+          "solves": 12,
+          "episodes": 128,
+          "mean_external_return": 0.9375
+        },
+        "training_solves": 0,
+        "heldout": {
+          "solves": 3,
+          "episodes": 128,
+          "mean_external_return": 0.234375
+        }
+      }
+    }
+  ],
+  "confirmed": [
+    {
+      "seed": 0,
+      "policy_sha256": {
+        "hybrid": "70e053f6a9b7eeaad787687b84549c246ba3c50c6f27e43b54819574aff3793e",
+        "disco103": "fff99525886d15e4ff5a7474cb9949d06c5e1926109917f6fb4651b417609034"
+      },
+      "fixed": {
+        "hybrid": {
+          "solves": 71,
+          "episodes": 1024,
+          "mean_external_return": 0.693359375,
+          "solves_by_bank": [
+            11,
+            12,
+            8,
+            9,
+            6,
+            11,
+            6,
+            8
+          ]
+        },
+        "disco103": {
+          "solves": 67,
+          "episodes": 1024,
+          "mean_external_return": 0.654296875,
+          "solves_by_bank": [
+            11,
+            10,
+            9,
+            11,
+            6,
+            7,
+            5,
+            8
+          ]
+        },
+        "initial": {
+          "solves": 56,
+          "episodes": 1024,
+          "mean_external_return": 0.546875,
+          "solves_by_bank": [
+            9,
+            9,
+            7,
+            9,
+            4,
+            7,
+            4,
+            7
+          ]
+        }
+      },
+      "heldout": {
+        "hybrid": {
+          "solves": 39,
+          "episodes": 1024,
+          "mean_external_return": 0.380859375,
+          "solves_by_bank": [
+            6,
+            6,
+            4,
+            4,
+            7,
+            4,
+            4,
+            4
+          ]
+        },
+        "disco103": {
+          "solves": 36,
+          "episodes": 1024,
+          "mean_external_return": 0.3515625,
+          "solves_by_bank": [
+            4,
+            6,
+            4,
+            4,
+            5,
+            4,
+            4,
+            5
+          ]
+        },
+        "initial": {
+          "solves": 30,
+          "episodes": 1024,
+          "mean_external_return": 0.29296875,
+          "solves_by_bank": [
+            3,
+            6,
+            5,
+            1,
+            3,
+            2,
+            6,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "policy_sha256": {
+        "hybrid": "d400d3e550895833d2ee5968b542f029fe6f9517a69726d71ceb9b22e1967218",
+        "disco103": "caeeea46aa3d7bfa57b3684bf0d0274cb4b05f688eb6e5b58b996179e325035d"
+      },
+      "fixed": {
+        "hybrid": {
+          "solves": 52,
+          "episodes": 1024,
+          "mean_external_return": 0.5078125,
+          "solves_by_bank": [
+            6,
+            11,
+            2,
+            4,
+            7,
+            9,
+            11,
+            2
+          ]
+        },
+        "disco103": {
+          "solves": 54,
+          "episodes": 1024,
+          "mean_external_return": 0.52734375,
+          "solves_by_bank": [
+            7,
+            10,
+            3,
+            5,
+            7,
+            10,
+            8,
+            4
+          ]
+        },
+        "initial": {
+          "solves": 45,
+          "episodes": 1024,
+          "mean_external_return": 0.439453125,
+          "solves_by_bank": [
+            7,
+            8,
+            2,
+            3,
+            6,
+            7,
+            8,
+            4
+          ]
+        }
+      },
+      "heldout": {
+        "hybrid": {
+          "solves": 31,
+          "episodes": 1024,
+          "mean_external_return": 0.302734375,
+          "solves_by_bank": [
+            3,
+            4,
+            3,
+            7,
+            6,
+            2,
+            4,
+            2
+          ]
+        },
+        "disco103": {
+          "solves": 29,
+          "episodes": 1024,
+          "mean_external_return": 0.283203125,
+          "solves_by_bank": [
+            3,
+            4,
+            2,
+            7,
+            5,
+            1,
+            5,
+            2
+          ]
+        },
+        "initial": {
+          "solves": 29,
+          "episodes": 1024,
+          "mean_external_return": 0.283203125,
+          "solves_by_bank": [
+            3,
+            5,
+            2,
+            5,
+            4,
+            2,
+            6,
+            2
+          ]
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "policy_sha256": {
+        "hybrid": "26b6cf44e815261e6124518cc524f596d014ef7b3d95c0f9ce76baf807cdbc2c",
+        "disco103": "14c194afb85919eae806093fba77e2d7b9a11e2abb9a09eaa630829920238d3e"
+      },
+      "fixed": {
+        "hybrid": {
+          "solves": 67,
+          "episodes": 1024,
+          "mean_external_return": 0.654296875,
+          "solves_by_bank": [
+            8,
+            7,
+            8,
+            9,
+            6,
+            8,
+            8,
+            13
+          ]
+        },
+        "disco103": {
+          "solves": 55,
+          "episodes": 1024,
+          "mean_external_return": 0.537109375,
+          "solves_by_bank": [
+            6,
+            5,
+            10,
+            8,
+            9,
+            3,
+            6,
+            8
+          ]
+        },
+        "initial": {
+          "solves": 67,
+          "episodes": 1024,
+          "mean_external_return": 0.654296875,
+          "solves_by_bank": [
+            9,
+            7,
+            8,
+            10,
+            6,
+            6,
+            8,
+            13
+          ]
+        }
+      },
+      "heldout": {
+        "hybrid": {
+          "solves": 29,
+          "episodes": 1024,
+          "mean_external_return": 0.283203125,
+          "solves_by_bank": [
+            6,
+            6,
+            3,
+            2,
+            2,
+            2,
+            5,
+            3
+          ]
+        },
+        "disco103": {
+          "solves": 20,
+          "episodes": 1024,
+          "mean_external_return": 0.1953125,
+          "solves_by_bank": [
+            2,
+            4,
+            4,
+            2,
+            2,
+            1,
+            3,
+            2
+          ]
+        },
+        "initial": {
+          "solves": 28,
+          "episodes": 1024,
+          "mean_external_return": 0.2734375,
+          "solves_by_bank": [
+            4,
+            5,
+            4,
+            3,
+            2,
+            1,
+            6,
+            3
+          ]
+        }
+      }
+    }
+  ],
+  "control_directory": "intrinsic_two_box",
+  "control_path": "../intrinsic_two_box",
+  "discovery_steps": 195033,
+  "discovery_seconds": 271.4945929579553,
+  "training_seconds": {
+    "hybrid": 270.65182688017376,
+    "disco103": 322.61667325667804
+  }
+}

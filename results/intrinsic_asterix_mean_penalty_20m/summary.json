@@ -1,0 +1,77 @@
+{
+  "verified": true,
+  "checked_files": 15,
+  "archive_sha256": "f410290ee198bc5472cfffb919769124532da8fa16ec59bab80361d3ed140ba2",
+  "seed": 0,
+  "resumed_at": 10000000,
+  "stopped_at": 20000000,
+  "added_discovery_steps": 10000000,
+  "penalty": 1e-05,
+  "frozen_rule_sha256": "dac840a15b81e8805326363458c33979626172618f620d9e6e170315388530aa",
+  "meta_updates": 35783,
+  "agent_updates": 357830,
+  "runtime_extension_seconds": 8159.168148007942,
+  "replay": {
+    "count": 28641,
+    "mean": 0.8344546585982707,
+    "std": 0.03139264489357201,
+    "min": 0.6303913593292236,
+    "max": 0.8997513055801392
+  },
+  "saturation": {
+    "count": 28641,
+    "above_positive_099": 0,
+    "below_negative_099": 0,
+    "fraction": 0.0
+  },
+  "penalty_development": [
+    {
+      "steps": 5000540,
+      "mean_game_points": 5.875
+    },
+    {
+      "steps": 10000000,
+      "mean_game_points": 6.28125
+    },
+    {
+      "steps": 15000088,
+      "mean_game_points": 10.375
+    },
+    {
+      "steps": 20000000,
+      "mean_game_points": 15.9375
+    }
+  ],
+  "unpenalized_development": [
+    {
+      "steps": 5000363,
+      "mean_game_points": 1.53125
+    },
+    {
+      "steps": 10000556,
+      "mean_game_points": 9.65625
+    },
+    {
+      "steps": 15000548,
+      "mean_game_points": 10.375
+    },
+    {
+      "steps": 20000513,
+      "mean_game_points": 11.75
+    }
+  ],
+  "game_point_toggle": {
+    "count": 1024,
+    "mean": 0.000423306948505342,
+    "std": 0.0003829333897071142,
+    "min": 5.960464477539063e-08,
+    "max": 0.0030930638313293457
+  },
+  "action_range": {
+    "count": 1024,
+    "mean": 0.017367916996590793,
+    "std": 0.0034647557653469264,
+    "min": 0.009405434131622314,
+    "max": 0.034791648387908936
+  }
+}

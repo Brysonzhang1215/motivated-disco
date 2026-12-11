@@ -1,0 +1,130 @@
+{
+  "config": {
+    "task": "randomized_one",
+    "methods": [
+      "disco103"
+    ],
+    "seeds": [
+      0
+    ],
+    "agent_learning_rate": 0.0003,
+    "actor_streams": 2,
+    "rollout_length": 28,
+    "replay_batch": 64,
+    "replay_capacity": 1024,
+    "hidden_size": 32,
+    "evaluation_episodes": 128,
+    "training_steps": 8000000,
+    "training_evaluate_at": [
+      0,
+      25000,
+      100000,
+      250000,
+      500000,
+      1000000,
+      2000000,
+      3000000,
+      4000000,
+      5000000,
+      6000000,
+      7000000,
+      8000000
+    ],
+    "train_levels": 256,
+    "validation_levels": 128,
+    "source_dataset_sha256": "6d55e9f8e12cc888a99a290f6490586cadefb87acee6a4e09072cb9391a6faf9",
+    "dataset_sha256": "e96f941a61033e01047fe4e6e94ed62fa263ce1ff75c7be968f432115ad33508"
+  },
+  "device": "NVIDIA GeForce RTX 4090",
+  "parent_directory": "results/disco103_one_box_random_3m",
+  "starting_moves_per_seed": 3000000,
+  "target_moves_per_seed": 8000000,
+  "added_moves_per_seed": 5000000,
+  "checkpoints": [
+    {
+      "seed": 0,
+      "starting_moves": 3000000,
+      "added_moves": 5000000,
+      "parent_checkpoint_sha256": "1b17f1069fc0825b6abc39fc11eb58537b2e50f8afe6b6adbf35302e767d3384",
+      "resumed_checkpoint_sha256": "b7dbe39e35f796b6b558bbb3ae42ee81dee02c0217276ec06b79dac477deb4e4",
+      "unchanged_training_payload_sha256": "e4600d973ea5e824951d7c5823249fdf658ca4e96cc94656e4ae9d424cfa3ede",
+      "parent_tail_moves": 31,
+      "parent_updates": 54047,
+      "parent_protocol": {
+        "arm": "disco103",
+        "seed": 0,
+        "target": 3000000,
+        "source_sha256": "dac840a15b81e8805326363458c33979626172618f620d9e6e170315388530aa",
+        "config": {
+          "task": "randomized_one",
+          "methods": [
+            "disco103"
+          ],
+          "seeds": [
+            0,
+            1
+          ],
+          "agent_learning_rate": 0.0003,
+          "actor_streams": 2,
+          "rollout_length": 28,
+          "replay_batch": 64,
+          "replay_capacity": 1024,
+          "hidden_size": 32,
+          "evaluation_episodes": 128,
+          "training_steps": 3000000,
+          "training_evaluate_at": [
+            0,
+            25000,
+            100000,
+            250000,
+            500000,
+            1000000,
+            2000000,
+            3000000
+          ],
+          "train_levels": 256,
+          "validation_levels": 128,
+          "source_dataset_sha256": "6d55e9f8e12cc888a99a290f6490586cadefb87acee6a4e09072cb9391a6faf9",
+          "dataset_sha256": "e96f941a61033e01047fe4e6e94ed62fa263ce1ff75c7be968f432115ad33508"
+        },
+        "device": "NVIDIA GeForce RTX 4090",
+        "jax": "0.6.2",
+        "runner_sha256": "d02fa0a9b558a26896b4ee441ff115337b17ef1d8aaa60e78400a5f55af0c8d5"
+      },
+      "parent_evaluation": {
+        "train": {
+          "solves": 396,
+          "episodes": 2048,
+          "mean_external_return": 1.93359375,
+          "solves_by_bank": [
+            50,
+            57,
+            48,
+            52,
+            45,
+            46,
+            53,
+            45
+          ]
+        },
+        "heldout": {
+          "solves": 203,
+          "episodes": 1024,
+          "mean_external_return": 1.982421875,
+          "solves_by_bank": [
+            23,
+            28,
+            22,
+            27,
+            21,
+            27,
+            24,
+            31
+          ]
+        }
+      }
+    }
+  ],
+  "preserved": "Agent, optimizer, rule memory, replay, environment, actor, RNG, counters and history",
+  "parent_verification_sha256": "04ae3d99493b1841da3ba966123613833d419623c8caae07a803bf87dd39e63e"
+}

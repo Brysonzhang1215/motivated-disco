@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "physical_steps": 10000000,
+  "discovery_steps": 10000000,
+  "reproduced_final_evaluations": true,
+  "native_policy_episodes": 32,
+  "native_policy_trajectories_match": true,
+  "original_reproduced": true,
+  "fresh_seed0_initialization_verified": true,
+  "frozen_rule_verified": true,
+  "frozen_reward_verified": true,
+  "same_agent_settings": true,
+  "policy_sha256": "68f07402521f3fb4a8865494aba138d340bd0a500df04c8801b861b5fa971850",
+  "checkpoint_sha256": "0ec1fdf109a85fbf92edf46d6c902e6f93d7ee9d657e6db2e78a090152a153d1"
+}

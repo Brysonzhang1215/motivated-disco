@@ -1,0 +1,14 @@
+{
+  "stage": "two-box stepping stone explicitly requested by user",
+  "status_file": "results/two_box/stage.json",
+  "log": "results/two_box_training.log",
+  "runtime": "/private/tmp/disco-runtime-source",
+  "python": "/private/tmp/disco-sokoban-native/bin/python",
+  "portable_source": "results/two_box/runtime_source.tar.gz",
+  "source_archive_sha256": "66061e1acda8db0303fd956f94606b8653f203d70e4e1bbe15cae2d96bd4f5c5",
+  "preflight": "All384 puzzles verified solvable through actual push dynamics; full official heads and frozen weights checked",
+  "four_box": "5,000,127 steps, zero validation/training solves; preserved in results/sokoban_5m",
+  "success": "Two-box demonstration and three-seed improvement are intermediate evidence; four-box success remains unproven",
+  "next_audit": "After each completed seed, copy its checkpoint/policy/result/manifest to local temporary storage immediately so cloud eviction cannot block comparison. Evaluate improvement over the5.5% random control, not merely nonzero solves.",
+  "candidate_if_mlp_fails": "Keep this runtime frozen; create a separate copied runtime for a labelled small IMPALA-family encoder adaptation. Retain all frozen Disco103 heads/meta-memory and the same two-box dataset/budget."
+}
